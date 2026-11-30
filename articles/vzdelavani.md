@@ -1,7 +1,7 @@
 ---
 title: Vzdělávání
 topic: Společnost
-order: 3
+order: 4
 status: tbd
 description: "Vzdělanostní struktura obyvatel, výsledky žáků a výdaje na vzdělávání v Česku."
 ---

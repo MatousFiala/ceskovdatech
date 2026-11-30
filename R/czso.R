@@ -134,3 +134,80 @@ hfcs[7:12, 1:7] |>
   pivot_longer(-kvintil, names_to = c("statistika", "rok"), names_sep = "_", values_transform = as.numeric) |>
   mutate(rok = as.integer(rok)) |>
   write_csv("data/czso_hfcs_jmeni_kvintily.csv")
+
+# ---------- Bydlení ----------
+walk(c(
+  "STA09A",  # zahájené a dokončené byty v ČR, 1990–2025 (měsíční kumulace, čtvrtletí, roky)
+  "STAV799", # dokončené byty v obcích, od 2002
+  "CEN0402", # průměrné kupní ceny bytů a rodinných domů (ČÚZK), ČR, kraje, okresy, od 2019
+  "CEN0403", # indexy cen nemovitostí (daňová přiznání, MF), 2006–2019
+  "CEN0404", # průměrné ceny nemovitostí (MF), tříletá období 2006–2019
+  "SLD054"   # obydlené byty podle právního důvodu užívání, sčítání 1980–2021
+), \(id) write_csv(czso_csv(id), str_glue("data/czso_{id}.csv")))
+
+# Index spotřebitelských cen, třída "Nájemné z bytu": roční bazický index (2015 = 100), 1996–2017 (COICOP)
+# a od 2018 (ECOICOP), Česko a Praha; ukládá se jen tato řada
+map(c("CEN0101B", "CEN0101A"), \(id) czso_csv(id) |>
+      filter(if_any(contains("Skupina a třída"), \(x) x == "Nájemné z bytu"), Území %in% c("Česko", "Praha"),
+             `Skupiny domácností` == "Domácnosti celkem", `Typ indexu` == "Bazický index (2015 = 100)",
+             str_detect(CASMKMQRM12, "^\\d{4}$")) |>
+      transmute(uzemi = Území, year = as.integer(CASMKMQRM12), index = Hodnota, sada = id)) |>
+  list_rbind() |>
+  arrange(uzemi, year) |>
+  write_csv("data/czso_cpi_najemne.csv")
+
+# Dokončené byty 1948–2012 (tabulka 2 publikace "Dlouhodobý vývoj bytové výstavby v České republice - 1948 až 2012")
+retro_page <- "https://csu.gov.cz/produkty/dlouhodoby-vyvoj-bytove-vystavby-v-ceske-republice-n-pbpadno8io"
+retro_xlsx <- readLines(retro_page, warn = FALSE) |> # base readLines: the page is one line longer than readr's buffer
+  str_extract("/docs/[^\"]*retro tabulka 2\\.xlsx") |>
+  discard(is.na) |>
+  first()
+xlsx <- tempfile(fileext = ".xlsx")
+download.file(str_c("https://csu.gov.cz", str_replace_all(retro_xlsx, " ", "%20")), xlsx, mode = "wb", quiet = TRUE)
+readxl::read_excel(xlsx, col_names = FALSE, .name_repair = "minimal", col_types = "text")[, 1:6] |>
+  set_names("rok", "dokoncene", "komunalni", "druzstevni", "podnikove", "rodinne_domy") |>
+  mutate(rok = str_sub(rok, 1, 4)) |>               # "19954)" = 1995 s poznámkou 4)
+  filter(str_detect(rok, "^(19|20)\\d{2}$")) |>
+  mutate(across(everything(), \(x) suppressWarnings(as.numeric(str_remove_all(x, "\\s"))))) |>
+  write_csv("data/czso_byty_dokoncene_1948.csv")
+
+# Sčítání 2021, otevřená data: odkazy se čtou ze stránky (mění se s verzí souboru).
+sldb_page <- readLines("https://csu.gov.cz/produkty/vysledky-scitani-2021-otevrena-data", warn = FALSE) |> str_c(collapse = "")
+# large files: downloaded to disk first, with a few retries (the server sometimes closes the connection)
+download_retry <- function(url, file = tempfile(), tries = 4) {
+  for (i in seq_len(tries)) {
+    ok <- tryCatch({ download.file(url, file, mode = "wb", quiet = TRUE); TRUE }, error = \(e) FALSE)
+    if (ok) return(file)
+    Sys.sleep(5 * i)
+  }
+  stop("Download failed: ", url)
+}
+sldb21 <- function(name) {
+  path <- str_extract(sldb_page, str_glue("/docs/107508/[0-9a-f-]+/sldb2021_{name}\\.csv\\?version(&#x3D;|=)[0-9.]+")) |>
+    str_replace("&#x3D;", "=")
+  read_csv(download_retry(str_c("https://csu.gov.cz", path)), col_types = cols(.default = "c"), show_col_types = FALSE) |>
+    mutate(hodnota = as.numeric(hodnota))
+}
+walk(c("obybyty_obdobi_druhdomu"), \(name) { # jen ČR
+  sldb21(name) |> filter(uzemi_cis == "97") |> write_csv(str_glue("data/czso_sldb2021_{name}.csv"))
+})
+# Obyvatelé dílů základních sídelních jednotek (váhy katastrálních území u nájemného)
+sldb21("obyv_byt_cob_zsj") |>
+  filter(uzemi_cis == "53", ukaz_kod == "3162") |>
+  select(zsj_dil = uzemi_kod, obyvatele = hodnota) |>
+  write_csv("data/czso_sldb2021_obyvatele_zsj_dil.csv")
+
+# Číselníky ČSÚ (iSMS): díl ZSJ -> katastrální území a obec, obec -> SO ORP, okresy (kód LAU)
+cis_export <- function(kodcis, cisvaz = NULL) {
+  str_glue("https://apl.czso.cz/iSMS/do_cis_export?kodcis={kodcis}&typdat={if (is.null(cisvaz)) 0 else 1}",
+           "{if (is.null(cisvaz)) '' else str_c('&cisvaz=', cisvaz)}&cisjaz=203&format=2&separator=%2C") |>
+    read_csv(col_types = cols(.default = "c"), show_col_types = FALSE)
+}
+cis_export(53, "63_1167") |> select(zsj_dil = chodnota1, ku = chodnota2, ku_nazev = text2) |>
+  inner_join(cis_export(53, "43_1177") |> select(zsj_dil = chodnota1, obec = chodnota2, obec_nazev = text2), by = "zsj_dil") |>
+  write_csv("data/czso_cis_zsj_dil.csv")
+cis_export(43, "65_1182") |> select(obec = chodnota1, obec_nazev = text1, orp = chodnota2, orp_nazev = text2) |>
+  write_csv("data/czso_cis_obec_orp.csv")
+cis_export(43, "101_333") |> select(obec = chodnota1, okres = chodnota2) |>
+  left_join(cis_export(101) |> select(okres = chodnota, okres_lau = okres_lau, okres_nazev = text), by = "okres") |>
+  write_csv("data/czso_cis_obec_okres.csv")

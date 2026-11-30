@@ -1,0 +1,57 @@
+{
+  "id": "bydleni-najem-srovnani",
+  "data": "bydleni-najem-srovnani.csv",
+  "type": "bar",
+  "title": "Nájemné v evropských městech",
+  "subtitle": "Srovnání průměrného [nabízeného::Vystavené na realitních portálech apod. Typicky vyšší než průměrné nájemné – nezahrnuje starší smlouvy, snížené nájemné apod.] měsíčního nájemného v roce 2025",
+  "tabs": [
+    {
+      "id": "podil",
+      "label": "Podíl průměrné mzdy"
+    },
+    {
+      "id": "kc",
+      "label": "Měsíční nájemné bytu 54 m²"
+    }
+  ],
+  "aes": [
+    {
+      "type": "x",
+      "field": "mesto",
+      "label": "Město"
+    },
+    {
+      "type": "y",
+      "field": "najem_podil",
+      "label": "Podíl průměrné mzdy",
+      "format": "percent",
+      "tab": "podil"
+    },
+    {
+      "type": "y",
+      "field": "najem_byt",
+      "label": "Měsíční nájemné bytu 54 m²",
+      "unit": "Kč",
+      "tab": "kc"
+    },
+    {
+      "type": "highlight",
+      "field": "cesko"
+    }
+  ],
+  "source": [
+    {
+      "name": "Deloitte",
+      "dataset": "Property Index 2026 (údaje za rok 2025)",
+      "url": "https://www.deloitte.com/cz-sk/cs/Industries/real-estate/research/property-index.html",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "data_note": "Deloitte Property Index z údajů národních kanceláří Deloitte. Průměrné nabídkové nájemné za m², přepočtené z eur na koruny kurzem 24,69 Kč/€ (průměrný kurz ČNB za rok 2025). Průměrné hrubé mzdy dopočteny z uvedených ročních mezd nutných pro koupi 70 m² bytu v novostavbě v daných městech. Podíl je počítaný z průměrné hrubé mzdy, ne z mediánové jako ostatní grafy v článku; průměrná mzda bývá vyšší.",
+  "options": {
+    "sort": "desc",
+    "horizontal": true
+  },
+  "last_updated": "2026-11-30",
+  "rows": 14
+}

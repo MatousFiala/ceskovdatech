@@ -1,0 +1,67 @@
+{
+  "id": "bydleni-najem-mzda",
+  "data": "bydleni-najem-mzda.csv",
+  "type": "line",
+  "title": "Nájemné a mzdy",
+  "subtitle": "Průměrné nájemné bytu o velikosti 54 m² jako podíl mediánové hrubé mzdy",
+  "aes": [
+    {
+      "type": "x",
+      "field": "year",
+      "label": "Rok",
+      "format": "year"
+    },
+    {
+      "type": "y",
+      "field": "podil",
+      "label": "Podíl mediánové mzdy",
+      "format": "percent"
+    },
+    {
+      "type": "linetype",
+      "field": "zdroj",
+      "label": "Zdroj"
+    }
+  ],
+  "source": [
+    {
+      "name": "MF ČR",
+      "dataset": "Cenová mapa nájemného (čtvrtletní tabulky od roku 2019)",
+      "url": "https://mf.gov.cz/cenova-mapa-najemneho",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "name": "ČSÚ",
+      "dataset": "Indexy spotřebitelských cen – nájemné z bytu (do roku 2017) (CEN0101BT01)",
+      "url": "https://data.csu.gov.cz/datastat/data/VYBER/CEN0101BT01",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "name": "ČSÚ",
+      "dataset": "Indexy spotřebitelských cen – nájemné z bytu (od roku 2018) (CEN0101AT01)",
+      "url": "https://data.csu.gov.cz/datastat/data/VYBER/CEN0101AT01",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "name": "ČSÚ",
+      "dataset": "Průměrné hrubé měsíční mzdy a mediány mezd (ZAMG08T1)",
+      "url": "https://data.csu.gov.cz/datastat/data/VYBER/ZAMG08T1",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "name": "ČSÚ",
+      "dataset": "Počet obyvatel obcí k 1. 7. (OBY01B01T01)",
+      "url": "https://data.csu.gov.cz/datastat/data/VYBER/OBY01B01T01",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "name": "ČSÚ",
+      "dataset": "Číselníky dílů ZSJ, katastrálních území a obcí (iSMS)",
+      "url": "https://apl.czso.cz/iSMS/cisdet.jsp?kodcis=53",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "data_note": "Nájemné referenčního bytu z cenové mapy MF ČR: nezařízený byt starší 5 let v dobrém stavu, bez balkonu a parkování, bez služeb a energií. Odhad z inzerovaných nájmů, očištěný o rozdíly ve velikosti, stavu a poloze bytů. Měsíční nájemné = nájemné za m² × medián výměry nájemních bytů dané velikosti v kraji (přibližně 36, 54, 70 a 85 m²). V letech 2012–2018 vývoj podle indexu spotřebitelských cen „Nájemné z bytu“ (ČSÚ), navázaný na úroveň roku 2019. Index sleduje nájemné placené ve všech nájemních smlouvách včetně obecních bytů a starších smluv, proto roste pomaleji než tržní nájemné. Dřívější roky graf nezobrazuje: do roku 2012 index zachycuje hlavně deregulaci nájemného. Mediánová hrubá mzda zaměstnanců (ČSÚ, ISPV), tedy před zdaněním; čistá mzda je zhruba o pětinu nižší.",
+  "last_updated": "2026-11-30",
+  "rows": 14
+}

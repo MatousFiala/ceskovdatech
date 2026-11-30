@@ -1,0 +1,42 @@
+{
+  "id": "bydleni-cena-okresy",
+  "data": "bydleni-cena-okresy.csv",
+  "type": "map",
+  "title": "Cena bytů podle okresu",
+  "subtitle": "Průměrná kupní cena bytu o velikosti 54 m² v roce 2025",
+  "aes": [
+    {
+      "type": "geometry",
+      "field": "okres_kod",
+      "label": "Okres",
+      "labeller": "okres_nazev"
+    },
+    {
+      "type": "fill",
+      "field": "cena",
+      "label": "Průměrná cena",
+      "unit": "mil. Kč"
+    }
+  ],
+  "source": [
+    {
+      "name": "ČSÚ",
+      "dataset": "Průměrné kupní ceny nemovitostí – zdroj dat ČÚZK (CEN0402T02)",
+      "url": "https://data.csu.gov.cz/datastat/data/VYBER/CEN0402T02",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "name": "ČÚZK",
+      "dataset": "Hranice okresů (RÚIAN, přes balíček RCzechia)",
+      "url": "https://cuzk.gov.cz/ruian/",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "data_note": "Vypočteno podle všech kupních smluv v katastru nemovitostí.",
+  "options": {
+    "geo": "okresy.geojson",
+    "geo_key": "KOD_LAU1"
+  },
+  "last_updated": "2026-11-30",
+  "rows": 77
+}

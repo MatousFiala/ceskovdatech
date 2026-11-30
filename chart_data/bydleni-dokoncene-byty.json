@@ -1,0 +1,37 @@
+{
+  "id": "bydleni-dokoncene-byty",
+  "data": "bydleni-dokoncene-byty.csv",
+  "type": "line",
+  "title": "Dokončené byty",
+  "subtitle": "Počet bytů dokončených za rok",
+  "aes": [
+    {
+      "type": "x",
+      "field": "year",
+      "label": "Rok",
+      "format": "year"
+    },
+    {
+      "type": "y",
+      "field": "byty",
+      "label": "Dokončené byty"
+    }
+  ],
+  "source": [
+    {
+      "name": "ČSÚ",
+      "dataset": "Dlouhodobý vývoj bytové výstavby v České republice – 1948 až 2012",
+      "url": "https://csu.gov.cz/produkty/dlouhodoby-vyvoj-bytove-vystavby-v-ceske-republice-n-pbpadno8io",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "name": "ČSÚ",
+      "dataset": "Zahájené a dokončené byty v ČR (STA09AT1)",
+      "url": "https://data.csu.gov.cz/datastat/data/VYBER/STA09AT1",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "data_note": "Dokončené byty včetně nástaveb, přístaveb a jiných stavebních úprav.",
+  "last_updated": "2026-11-30",
+  "rows": 78
+}

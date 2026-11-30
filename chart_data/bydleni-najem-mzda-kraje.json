@@ -1,0 +1,57 @@
+{
+  "id": "bydleni-najem-mzda-kraje",
+  "data": "bydleni-najem-mzda-kraje.csv",
+  "type": "map",
+  "title": "Nájemné a mzdy v krajích",
+  "subtitle": "Průměrné nájemné bytu o velikosti 54 m² jako podíl mediánové hrubé mzdy podle kraje v roce 2024",
+  "aes": [
+    {
+      "type": "geometry",
+      "field": "kraj_kod",
+      "label": "Kraj",
+      "labeller": "kraj_nazev"
+    },
+    {
+      "type": "fill",
+      "field": "podil",
+      "label": "Podíl mediánové mzdy",
+      "format": "percent",
+      "scheme": "oranges"
+    }
+  ],
+  "source": [
+    {
+      "name": "MF ČR",
+      "dataset": "Cenová mapa nájemného (čtvrtletní tabulky od roku 2019)",
+      "url": "https://mf.gov.cz/cenova-mapa-najemneho",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "name": "ČSÚ",
+      "dataset": "Medián mezd podle krajů (WREG0404)",
+      "url": "https://data.csu.gov.cz/datastat/data/VYBER/WREG0404",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "name": "ČSÚ",
+      "dataset": "Počet obyvatel obcí k 1. 7. (OBY01B01T01)",
+      "url": "https://data.csu.gov.cz/datastat/data/VYBER/OBY01B01T01",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "name": "ČSÚ",
+      "dataset": "Číselníky dílů ZSJ, katastrálních území a obcí (iSMS)",
+      "url": "https://apl.czso.cz/iSMS/cisdet.jsp?kodcis=53",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "name": "Eurostat GISCO",
+      "dataset": "Hranice krajů (NUTS 2021) © EuroGeographics",
+      "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "data_note": "Nájemné referenčního bytu z cenové mapy MF ČR: nezařízený byt starší 5 let v dobrém stavu, bez balkonu a parkování, bez služeb a energií. Odhad z inzerovaných nájmů, očištěný o rozdíly ve velikosti, stavu a poloze bytů. Měsíční nájemné = nájemné za m² × medián výměry nájemních bytů dané velikosti v kraji (přibližně 36, 54, 70 a 85 m²). Medián hrubých mezd zaměstnanců podle kraje pracoviště (ČSÚ, ISPV); mediány za menší území se nezveřejňují.",
+  "last_updated": "2026-11-30",
+  "rows": 14
+}

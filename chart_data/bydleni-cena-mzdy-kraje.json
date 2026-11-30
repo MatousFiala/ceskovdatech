@@ -1,0 +1,44 @@
+{
+  "id": "bydleni-cena-mzdy-kraje",
+  "data": "bydleni-cena-mzdy-kraje.csv",
+  "type": "map",
+  "title": "Dostupnost vlastního bydlení v krajích",
+  "subtitle": "Počet mediánových hrubých ročních mezd potřebných pro koupi průměrného bytu o velikosti 54 m² podle kraje v roce 2024",
+  "aes": [
+    {
+      "type": "geometry",
+      "field": "kraj_kod",
+      "label": "Kraj",
+      "labeller": "kraj_nazev"
+    },
+    {
+      "type": "fill",
+      "field": "rocnich_mezd",
+      "label": "Ročních mezd",
+      "scheme": "oranges"
+    }
+  ],
+  "source": [
+    {
+      "name": "ČSÚ",
+      "dataset": "Průměrné kupní ceny nemovitostí – zdroj dat ČÚZK (CEN0402T02)",
+      "url": "https://data.csu.gov.cz/datastat/data/VYBER/CEN0402T02",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "name": "ČSÚ",
+      "dataset": "Medián mezd podle krajů (WREG0404)",
+      "url": "https://data.csu.gov.cz/datastat/data/VYBER/WREG0404",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "name": "Eurostat GISCO",
+      "dataset": "Hranice krajů (NUTS 2021) © EuroGeographics",
+      "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "data_note": "Průměrná kupní cena za m² ze všech kupních smluv na byty v katastru nemovitostí (ČÚZK) × 54 m², děleno ročním mediánem hrubých mezd zaměstnanců podle kraje pracoviště (ČSÚ, ISPV).",
+  "last_updated": "2026-11-30",
+  "rows": 14
+}

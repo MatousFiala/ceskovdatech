@@ -1,0 +1,57 @@
+{
+  "id": "bydleni-stari",
+  "data": "bydleni-stari.csv",
+  "type": "bar",
+  "title": "Stáří bytového fondu",
+  "subtitle": "[Obydlené::Trvale obydlené, např. rekreační chalupy se nezahrnují] byty podle období výstavby nebo rekonstrukce v roce 2021",
+  "tabs": [
+    {
+      "id": "pocet",
+      "label": "Počet bytů"
+    },
+    {
+      "id": "podil",
+      "label": "Podíl bytů"
+    }
+  ],
+  "aes": [
+    {
+      "type": "x",
+      "field": "obdobi",
+      "label": "Období výstavby"
+    },
+    {
+      "type": "y",
+      "field": "byty",
+      "label": "Počet bytů",
+      "tab": "pocet"
+    },
+    {
+      "type": "y",
+      "field": "podil",
+      "label": "Podíl bytů",
+      "format": "percent",
+      "tab": "podil"
+    },
+    {
+      "type": "fill",
+      "field": "druh",
+      "label": "Druh domu"
+    }
+  ],
+  "source": [
+    {
+      "name": "ČSÚ",
+      "dataset": "Sčítání 2021, otevřená data",
+      "url": "https://csu.gov.cz/produkty/vysledky-scitani-2021-otevrena-data",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "data_note": "Období výstavby domu, nebo jeho rekonstrukce, pokud dům prošel rozsáhlou rekonstrukcí. Bez bytů s nezjištěným obdobím. Pozor: období mají různou délku (1946–1970 je 25 let, 2001–2010 deset let, poslední období 2011 až březen 2021), výška sloupců proto neukazuje tempo výstavby.",
+  "options": {
+    "horizontal": false,
+    "facet": true
+  },
+  "last_updated": "2026-11-30",
+  "rows": 24
+}

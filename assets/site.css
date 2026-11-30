@@ -105,6 +105,7 @@ a:hover { color: var(--hover); }
 .topic li { border-bottom: 1px solid var(--line); font-size: 13px; line-height: 1.4; }
 .topic li a { display: block; padding: 9px 0; text-decoration: none; }
 /* upcoming articles (status: tbd): grey, no link */
+.topic-new { display: inline-block; width: 6px; height: 6px; margin-left: 6px; border-radius: 50%; background: var(--accent); vertical-align: middle; position: relative; top: -1px; }
 .topic li.topic-tbd { padding: 9px 0; color: var(--text-muted); cursor: default; }
 .article-tbd { color: var(--text-secondary); }
 

@@ -1,0 +1,48 @@
+{
+  "id": "bydleni-cena-mzdy",
+  "data": "bydleni-cena-mzdy.csv",
+  "type": "line",
+  "title": "Dostupnost vlastního bydlení",
+  "subtitle": "Počet mediánových hrubých ročních mezd potřebných na koupi průměrného bytu o velikosti 54 m²",
+  "aes": [
+    {
+      "type": "x",
+      "field": "year",
+      "label": "Rok",
+      "format": "year"
+    },
+    {
+      "type": "y",
+      "field": "rocnich_mezd",
+      "label": "Ročních mezd"
+    },
+    {
+      "type": "linetype",
+      "field": "zdroj",
+      "label": "Zdroj ceny"
+    }
+  ],
+  "source": [
+    {
+      "name": "ČSÚ",
+      "dataset": "Průměrné kupní ceny nemovitostí – zdroj dat ČÚZK (CEN0402T02)",
+      "url": "https://data.csu.gov.cz/datastat/data/VYBER/CEN0402T02",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "name": "ČSÚ",
+      "dataset": "Indexy cen nemovitostí – data MF ČR (do roku 2019) (CEN0403T01)",
+      "url": "https://data.csu.gov.cz/datastat/data/VYBER/CEN0403T01",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "name": "ČSÚ",
+      "dataset": "Průměrné hrubé měsíční mzdy a mediány mezd (ZAMG08T1)",
+      "url": "https://data.csu.gov.cz/datastat/data/VYBER/ZAMG08T1",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "data_note": "Od roku 2019 průměrná kupní cena za m² ze všech kupních smluv na byty v katastru nemovitostí (ČÚZK), nové i starší byty. Do roku 2019 vývoj podle indexu cen bytů z daňových přiznání k dani z nabytí nemovitostí (MF ČR), navázaný na úroveň roku 2019. Mediánová hrubá mzda zaměstnanců.",
+  "last_updated": "2026-11-30",
+  "rows": 15
+}

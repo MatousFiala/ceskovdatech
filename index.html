@@ -59,7 +59,8 @@
                     {% if article.status == "tbd" %}
                     <li class="topic-tbd" title="Připravujeme">{{ article.title }}</li>
                     {% else %}
-                    <li><a href="{{ article.url | relative_url }}">{{ article.title }}</a></li>
+                    {% comment %} new: true = a recently added article: a small blue dot after its title {% endcomment %}
+                    <li><a href="{{ article.url | relative_url }}">{{ article.title }}{% if article.new %}<span class="topic-new" role="img" aria-label="nový článek" title="Nový článek"></span>{% endif %}</a></li>
                     {% endif %}
                     {% endfor %}
                 </ul>
