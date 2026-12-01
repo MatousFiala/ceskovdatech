@@ -1,0 +1,37 @@
+{
+  "id": "energetika-prumysl-odvetvi",
+  "data": "energetika-prumysl-odvetvi.csv",
+  "type": "bar",
+  "title": "Energie v průmyslu",
+  "subtitle": "Konečná spotřeba energie v průmyslu podle odvětví (PJ)",
+  "aes": [
+    {
+      "type": "x",
+      "field": "year",
+      "label": "Rok",
+      "format": "year"
+    },
+    {
+      "type": "y",
+      "field": "pj",
+      "label": "Konečná spotřeba",
+      "unit": "PJ"
+    },
+    {
+      "type": "fill",
+      "field": "odvetvi",
+      "label": "Odvětví"
+    }
+  ],
+  "source": [
+    {
+      "name": "Eurostat",
+      "dataset": "Complete energy balances (nrg_bal_c)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_c/default/table",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "data_note": "Bez paliv použitých jako surovina (neenergetické využití) a bez koksu spotřebovaného ve vysokých pecích, který bilance vede jako přeměnu.",
+  "last_updated": "2026-11-30",
+  "rows": 280
+}

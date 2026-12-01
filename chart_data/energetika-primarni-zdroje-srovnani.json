@@ -1,0 +1,62 @@
+{
+  "id": "energetika-primarni-zdroje-srovnani",
+  "data": "energetika-primarni-zdroje-srovnani.csv",
+  "type": "bar",
+  "title": "Zdroje primární energie ve srovnání zemí",
+  "subtitle": "Podíl zdrojů na spotřebě primární energie, 2024",
+  "aes": [
+    {
+      "type": "x",
+      "field": "zeme",
+      "label": "Země"
+    },
+    {
+      "type": "y",
+      "field": "podil",
+      "label": "Podíl",
+      "format": "percent"
+    },
+    {
+      "type": "fill",
+      "field": "zdroj",
+      "label": "Zdroj",
+      "colours": {
+        "Uhlí": "#5b4a3f",
+        "Hnědé uhlí": "#5b4a3f",
+        "Černé uhlí": "#2b2b2b",
+        "Ropa": "#8c6d9e",
+        "Ropné produkty": "#8c6d9e",
+        "Zemní plyn": "#e08a2c",
+        "Jádro": "#c43d5c",
+        "Voda": "#2f6db5",
+        "Vítr": "#4fb3bf",
+        "Slunce": "#f2c12e",
+        "Biomasa a biopaliva": "#3f8f4a",
+        "Obnovitelné zdroje": "#3f8f4a",
+        "Ostatní obnovitelné": "#8cc084",
+        "Elektřina": "#2f6db5",
+        "Teplo (dálkové)": "#d6453d",
+        "Odpady a ostatní": "#a8a29a",
+        "Ostatní": "#a8a29a"
+      }
+    },
+    {
+      "type": "highlight",
+      "field": "cesko"
+    }
+  ],
+  "source": [
+    {
+      "name": "Our World in Data",
+      "dataset": "Energy dataset (Energy Institute – Statistical Review of World Energy, Ember, EIA)",
+      "url": "https://github.com/owid/energy-data",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "data_note": "Primární energie podle Energy Institute a Our World in Data, tzv. substituční metodou: elektřina z jádra, vody, větru a slunce se přepočítává na množství fosilních paliv, které by bylo potřeba na její výrobu v tepelné elektrárně (účinnost asi 40 %).",
+  "options": {
+    "horizontal": true
+  },
+  "last_updated": "2026-11-30",
+  "rows": 117
+}

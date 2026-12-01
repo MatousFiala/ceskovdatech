@@ -1,0 +1,53 @@
+source,target,value
+Uhlí,Elektrárny a teplárny,300.29423299999996
+Uhlí,Uhlí a koks,39.342655
+Uhlí,Neenergetické využití,11.016164000000002
+Uhlí,"Rafinerie, vlastní spotřeba a ztráty",50.78033300000008
+Ropa,Elektrárny a teplárny,1.44168
+Ropa,Ropné produkty,308.62839399999996
+Ropa,Neenergetické využití,88.738015
+Ropa,"Rafinerie, vlastní spotřeba a ztráty",18.427728000000016
+Zemní plyn,Elektrárny a teplárny,53.966288999999996
+Zemní plyn,Zemní plyn ,178.078132
+Zemní plyn,Neenergetické využití,2.583241
+Zemní plyn,"Rafinerie, vlastní spotřeba a ztráty",5.921853000000014
+Jádro,Elektrárny a teplárny,310.311948
+Obnovitelné zdroje,Elektrárny a teplárny,84.098665
+Obnovitelné zdroje,Biomasa a ost. OZE,141.24008300000003
+Obnovitelné zdroje,"Rafinerie, vlastní spotřeba a ztráty",2.032974999999965
+Odpady a ostatní,Elektrárny a teplárny,4.07015
+Odpady a ostatní,Odpady,10.2887
+Elektrárny a teplárny,Elektřina,266.041416
+Elektrárny a teplárny,Teplo (dálkové),96.643723
+Elektrárny a teplárny,Ztráty přeměny v elektrárnách,391.4978259999999
+Elektřina,Vývoz elektřiny (saldo),23.973955000000004
+Elektřina,Vlastní spotřeba a ztráty v sítích,44.235862000000054
+Teplo (dálkové),Vlastní spotřeba a ztráty v sítích,26.113925999999992
+Elektřina,Průmysl,79.626326
+Elektřina,Doprava,6.7925699999999996
+Elektřina,Domácnosti,56.284492
+Elektřina,Služby,51.464261
+Elektřina,Zemědělství a ostatní,3.6639499999999714
+Teplo (dálkové),Průmysl,17.356274000000003
+Teplo (dálkové),Domácnosti,34.742452
+Teplo (dálkové),Služby,17.836543000000002
+Teplo (dálkové),Zemědělství a ostatní,0.5945279999999968
+Uhlí a koks,Průmysl,25.012235
+Uhlí a koks,Domácnosti,13.68872
+Ropné produkty,Průmysl,9.359020000000001
+Ropné produkty,Doprava,281.955238
+Ropné produkty,Domácnosti,2.2776
+Ropné produkty,Služby,1.149172
+Ropné produkty,Zemědělství a ostatní,13.887363999999934
+Zemní plyn ,Průmysl,73.430727
+Zemní plyn ,Doprava,3.279485
+Zemní plyn ,Domácnosti,61.128864
+Zemní plyn ,Služby,38.491689
+Zemní plyn ,Zemědělství a ostatní,1.747366999999997
+Biomasa a ost. OZE,Průmysl,23.56314
+Biomasa a ost. OZE,Doprava,14.145494000000001
+Biomasa a ost. OZE,Domácnosti,92.69084600000001
+Biomasa a ost. OZE,Služby,4.475853
+Biomasa a ost. OZE,Zemědělství a ostatní,6.364750000000015
+Odpady,Průmysl,9.12214
+Odpady,Služby,1.16656

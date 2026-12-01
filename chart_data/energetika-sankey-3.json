@@ -1,0 +1,595 @@
+{
+  "id": "energetika-sankey-3",
+  "type": "sankey",
+  "title": "Od primární ke konečné energii",
+  "subtitle": "Energetická bilance Česka, 2024 (PJ): podrobně, včetně účelu spotřeby",
+  "unit": "PJ",
+  "nodes": [
+    {
+      "id": "Uhlí",
+      "col": 0,
+      "colour": "#5b4a3f",
+      "loss": false
+    },
+    {
+      "id": "Ropa",
+      "col": 0,
+      "colour": "#8c6d9e",
+      "loss": false
+    },
+    {
+      "id": "Zemní plyn",
+      "col": 0,
+      "colour": "#e08a2c",
+      "loss": false
+    },
+    {
+      "id": "Jádro",
+      "col": 0,
+      "colour": "#c43d5c",
+      "loss": false
+    },
+    {
+      "id": "Obnovitelné zdroje",
+      "col": 0,
+      "colour": "#3f8f4a",
+      "loss": false
+    },
+    {
+      "id": "Odpady a ostatní",
+      "col": 0,
+      "colour": "#a8a29a",
+      "loss": false
+    },
+    {
+      "id": "Elektrárny a teplárny",
+      "col": 1,
+      "colour": "#6b7a8f",
+      "loss": false
+    },
+    {
+      "id": "Rafinerie, vlastní spotřeba a ztráty",
+      "col": 1,
+      "colour": "#c9c5bc",
+      "loss": true
+    },
+    {
+      "id": "Neenergetické využití",
+      "col": 1,
+      "colour": "#c9c5bc",
+      "loss": true
+    },
+    {
+      "id": "Elektřina",
+      "col": 2,
+      "colour": "#2f6db5",
+      "loss": false
+    },
+    {
+      "id": "Teplo (dálkové)",
+      "col": 2,
+      "colour": "#d6453d",
+      "loss": false
+    },
+    {
+      "id": "Uhlí a koks",
+      "col": 2,
+      "colour": "#6b7a8f",
+      "loss": false
+    },
+    {
+      "id": "Ropné produkty",
+      "col": 2,
+      "colour": "#8c6d9e",
+      "loss": false
+    },
+    {
+      "id": "Zemní plyn ",
+      "col": 2,
+      "colour": "#6b7a8f",
+      "loss": false
+    },
+    {
+      "id": "Biomasa a ost. OZE",
+      "col": 2,
+      "colour": "#6b7a8f",
+      "loss": false
+    },
+    {
+      "id": "Odpady",
+      "col": 2,
+      "colour": "#6b7a8f",
+      "loss": false
+    },
+    {
+      "id": "Ztráty přeměny v elektrárnách",
+      "col": 2,
+      "colour": "#c9c5bc",
+      "loss": true
+    },
+    {
+      "id": "Průmysl",
+      "col": 3,
+      "colour": "#6b7a8f",
+      "loss": false
+    },
+    {
+      "id": "Doprava",
+      "col": 3,
+      "colour": "#6b7a8f",
+      "loss": false
+    },
+    {
+      "id": "Domácnosti",
+      "col": 3,
+      "colour": "#6b7a8f",
+      "loss": false
+    },
+    {
+      "id": "Služby",
+      "col": 3,
+      "colour": "#6b7a8f",
+      "loss": false
+    },
+    {
+      "id": "Zemědělství a ostatní",
+      "col": 3,
+      "colour": "#6b7a8f",
+      "loss": false
+    },
+    {
+      "id": "Vývoz elektřiny (saldo)",
+      "col": 3,
+      "colour": "#c9c5bc",
+      "loss": true
+    },
+    {
+      "id": "Vlastní spotřeba a ztráty v sítích",
+      "col": 3,
+      "colour": "#c9c5bc",
+      "loss": true
+    },
+    {
+      "id": "Vytápění",
+      "col": 4,
+      "colour": "#6b7a8f",
+      "loss": false
+    },
+    {
+      "id": "Ohřev vody",
+      "col": 4,
+      "colour": "#6b7a8f",
+      "loss": false
+    },
+    {
+      "id": "Vaření",
+      "col": 4,
+      "colour": "#6b7a8f",
+      "loss": false
+    },
+    {
+      "id": "Osvětlení a spotřebiče",
+      "col": 4,
+      "colour": "#6b7a8f",
+      "loss": false
+    },
+    {
+      "id": "Ostatní (domácnosti)",
+      "col": 4,
+      "colour": "#6b7a8f",
+      "loss": false
+    },
+    {
+      "id": "Silniční doprava",
+      "col": 4,
+      "colour": "#6b7a8f",
+      "loss": false
+    },
+    {
+      "id": "Železnice",
+      "col": 4,
+      "colour": "#6b7a8f",
+      "loss": false
+    },
+    {
+      "id": "Ostatní doprava",
+      "col": 4,
+      "colour": "#6b7a8f",
+      "loss": false
+    },
+    {
+      "id": "Železo a ocel",
+      "col": 4,
+      "colour": "#6b7a8f",
+      "loss": false
+    },
+    {
+      "id": "Chemie",
+      "col": 4,
+      "colour": "#6b7a8f",
+      "loss": false
+    },
+    {
+      "id": "Cement, sklo, keramika",
+      "col": 4,
+      "colour": "#6b7a8f",
+      "loss": false
+    },
+    {
+      "id": "Potraviny",
+      "col": 4,
+      "colour": "#6b7a8f",
+      "loss": false
+    },
+    {
+      "id": "Strojírenství",
+      "col": 4,
+      "colour": "#6b7a8f",
+      "loss": false
+    },
+    {
+      "id": "Papír a tisk",
+      "col": 4,
+      "colour": "#6b7a8f",
+      "loss": false
+    },
+    {
+      "id": "Ostatní průmysl",
+      "col": 4,
+      "colour": "#6b7a8f",
+      "loss": false
+    }
+  ],
+  "links": [
+    {
+      "source": "Uhlí",
+      "target": "Elektrárny a teplárny",
+      "value": 300.3
+    },
+    {
+      "source": "Uhlí",
+      "target": "Uhlí a koks",
+      "value": 39.3
+    },
+    {
+      "source": "Uhlí",
+      "target": "Neenergetické využití",
+      "value": 11
+    },
+    {
+      "source": "Uhlí",
+      "target": "Rafinerie, vlastní spotřeba a ztráty",
+      "value": 50.8
+    },
+    {
+      "source": "Ropa",
+      "target": "Elektrárny a teplárny",
+      "value": 1.4
+    },
+    {
+      "source": "Ropa",
+      "target": "Ropné produkty",
+      "value": 308.6
+    },
+    {
+      "source": "Ropa",
+      "target": "Neenergetické využití",
+      "value": 88.7
+    },
+    {
+      "source": "Ropa",
+      "target": "Rafinerie, vlastní spotřeba a ztráty",
+      "value": 18.4
+    },
+    {
+      "source": "Zemní plyn",
+      "target": "Elektrárny a teplárny",
+      "value": 54
+    },
+    {
+      "source": "Zemní plyn",
+      "target": "Zemní plyn ",
+      "value": 178.1
+    },
+    {
+      "source": "Zemní plyn",
+      "target": "Neenergetické využití",
+      "value": 2.6
+    },
+    {
+      "source": "Zemní plyn",
+      "target": "Rafinerie, vlastní spotřeba a ztráty",
+      "value": 5.9
+    },
+    {
+      "source": "Jádro",
+      "target": "Elektrárny a teplárny",
+      "value": 310.3
+    },
+    {
+      "source": "Obnovitelné zdroje",
+      "target": "Elektrárny a teplárny",
+      "value": 84.1
+    },
+    {
+      "source": "Obnovitelné zdroje",
+      "target": "Biomasa a ost. OZE",
+      "value": 141.2
+    },
+    {
+      "source": "Obnovitelné zdroje",
+      "target": "Rafinerie, vlastní spotřeba a ztráty",
+      "value": 2
+    },
+    {
+      "source": "Odpady a ostatní",
+      "target": "Elektrárny a teplárny",
+      "value": 4.1
+    },
+    {
+      "source": "Odpady a ostatní",
+      "target": "Odpady",
+      "value": 10.3
+    },
+    {
+      "source": "Elektrárny a teplárny",
+      "target": "Elektřina",
+      "value": 266
+    },
+    {
+      "source": "Elektrárny a teplárny",
+      "target": "Teplo (dálkové)",
+      "value": 96.6
+    },
+    {
+      "source": "Elektrárny a teplárny",
+      "target": "Ztráty přeměny v elektrárnách",
+      "value": 391.5
+    },
+    {
+      "source": "Elektřina",
+      "target": "Vývoz elektřiny (saldo)",
+      "value": 24
+    },
+    {
+      "source": "Elektřina",
+      "target": "Vlastní spotřeba a ztráty v sítích",
+      "value": 44.2
+    },
+    {
+      "source": "Teplo (dálkové)",
+      "target": "Vlastní spotřeba a ztráty v sítích",
+      "value": 26.1
+    },
+    {
+      "source": "Elektřina",
+      "target": "Průmysl",
+      "value": 79.6
+    },
+    {
+      "source": "Elektřina",
+      "target": "Doprava",
+      "value": 6.8
+    },
+    {
+      "source": "Elektřina",
+      "target": "Domácnosti",
+      "value": 56.3
+    },
+    {
+      "source": "Elektřina",
+      "target": "Služby",
+      "value": 51.5
+    },
+    {
+      "source": "Elektřina",
+      "target": "Zemědělství a ostatní",
+      "value": 3.7
+    },
+    {
+      "source": "Teplo (dálkové)",
+      "target": "Průmysl",
+      "value": 17.4
+    },
+    {
+      "source": "Teplo (dálkové)",
+      "target": "Domácnosti",
+      "value": 34.7
+    },
+    {
+      "source": "Teplo (dálkové)",
+      "target": "Služby",
+      "value": 17.8
+    },
+    {
+      "source": "Teplo (dálkové)",
+      "target": "Zemědělství a ostatní",
+      "value": 0.6
+    },
+    {
+      "source": "Uhlí a koks",
+      "target": "Průmysl",
+      "value": 25
+    },
+    {
+      "source": "Uhlí a koks",
+      "target": "Domácnosti",
+      "value": 13.7
+    },
+    {
+      "source": "Ropné produkty",
+      "target": "Průmysl",
+      "value": 9.4
+    },
+    {
+      "source": "Ropné produkty",
+      "target": "Doprava",
+      "value": 282
+    },
+    {
+      "source": "Ropné produkty",
+      "target": "Domácnosti",
+      "value": 2.3
+    },
+    {
+      "source": "Ropné produkty",
+      "target": "Služby",
+      "value": 1.1
+    },
+    {
+      "source": "Ropné produkty",
+      "target": "Zemědělství a ostatní",
+      "value": 13.9
+    },
+    {
+      "source": "Zemní plyn ",
+      "target": "Průmysl",
+      "value": 73.4
+    },
+    {
+      "source": "Zemní plyn ",
+      "target": "Doprava",
+      "value": 3.3
+    },
+    {
+      "source": "Zemní plyn ",
+      "target": "Domácnosti",
+      "value": 61.1
+    },
+    {
+      "source": "Zemní plyn ",
+      "target": "Služby",
+      "value": 38.5
+    },
+    {
+      "source": "Zemní plyn ",
+      "target": "Zemědělství a ostatní",
+      "value": 1.7
+    },
+    {
+      "source": "Biomasa a ost. OZE",
+      "target": "Průmysl",
+      "value": 23.6
+    },
+    {
+      "source": "Biomasa a ost. OZE",
+      "target": "Doprava",
+      "value": 14.1
+    },
+    {
+      "source": "Biomasa a ost. OZE",
+      "target": "Domácnosti",
+      "value": 92.7
+    },
+    {
+      "source": "Biomasa a ost. OZE",
+      "target": "Služby",
+      "value": 4.5
+    },
+    {
+      "source": "Biomasa a ost. OZE",
+      "target": "Zemědělství a ostatní",
+      "value": 6.4
+    },
+    {
+      "source": "Odpady",
+      "target": "Průmysl",
+      "value": 9.1
+    },
+    {
+      "source": "Odpady",
+      "target": "Služby",
+      "value": 1.2
+    },
+    {
+      "source": "Domácnosti",
+      "target": "Vytápění",
+      "value": 167.1
+    },
+    {
+      "source": "Domácnosti",
+      "target": "Ostatní (domácnosti)",
+      "value": 6.6
+    },
+    {
+      "source": "Domácnosti",
+      "target": "Ohřev vody",
+      "value": 47.4
+    },
+    {
+      "source": "Domácnosti",
+      "target": "Vaření",
+      "value": 19
+    },
+    {
+      "source": "Domácnosti",
+      "target": "Osvětlení a spotřebiče",
+      "value": 20.6
+    },
+    {
+      "source": "Doprava",
+      "target": "Silniční doprava",
+      "value": 296.4
+    },
+    {
+      "source": "Doprava",
+      "target": "Železnice",
+      "value": 9.1
+    },
+    {
+      "source": "Doprava",
+      "target": "Ostatní doprava",
+      "value": 0.7
+    },
+    {
+      "source": "Průmysl",
+      "target": "Železo a ocel",
+      "value": 17.8
+    },
+    {
+      "source": "Průmysl",
+      "target": "Chemie",
+      "value": 39.6
+    },
+    {
+      "source": "Průmysl",
+      "target": "Cement, sklo, keramika",
+      "value": 39.8
+    },
+    {
+      "source": "Průmysl",
+      "target": "Potraviny",
+      "value": 21.9
+    },
+    {
+      "source": "Průmysl",
+      "target": "Strojírenství",
+      "value": 46.9
+    },
+    {
+      "source": "Průmysl",
+      "target": "Papír a tisk",
+      "value": 28.2
+    },
+    {
+      "source": "Průmysl",
+      "target": "Ostatní průmysl",
+      "value": 43.3
+    }
+  ],
+  "source": [
+    {
+      "name": "Eurostat",
+      "dataset": "Complete energy balances (nrg_bal_c)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_c/default/table",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "name": "Eurostat",
+      "dataset": "Households energy consumption by end use (nrg_d_hhq)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_d_hhq/default/table",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "data_note": "Energetická bilance Eurostatu (metoda fyzikálního obsahu): jádro se počítá jako teplo z reaktoru, voda, vítr a slunce jako vyrobená elektřina. Elektrárny a teplárny zahrnují i závodní a výtopny. Rafinerie, vlastní spotřeba a ztráty: zbytek bilance paliva po odečtení vstupu do elektráren, konečné a neenergetické spotřeby (zpracování ropy a uhlí, vlastní spotřeba těžby a rafinerií, ztráty v rozvodech, změna zásob a statistický rozdíl). Domácnosti podle účelu: podíly z datové sady nrg_d_hhq."
+}

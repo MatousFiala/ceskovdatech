@@ -1,0 +1,121 @@
+year,ukazatel,index
+1995,HDP (stálé ceny),100
+1996,HDP (stálé ceny),104.16855835547432
+1997,HDP (stálé ceny),103.54787387337593
+1998,HDP (stálé ceny),103.14076928239527
+1999,HDP (stálé ceny),104.5623980955464
+2000,HDP (stálé ceny),108.756064918812
+2001,HDP (stálé ceny),111.92873300934461
+2002,HDP (stálé ceny),113.62276501079742
+2003,HDP (stálé ceny),117.3732436903131
+2004,HDP (stálé ceny),122.93240058270595
+2005,HDP (stálé ceny),130.7694008314219
+2006,HDP (stálé ceny),139.4304799428348
+2007,HDP (stálé ceny),147.08358830008567
+2008,HDP (stálé ceny),150.92581553171917
+2009,HDP (stálé ceny),143.68391755263502
+2010,HDP (stálé ceny),147.58441537933132
+2011,HDP (stálé ceny),150.20019660404026
+2012,HDP (stálé ceny),149.04268044737287
+2013,HDP (stálé ceny),148.9803040651241
+2014,HDP (stálé ceny),152.32525730257677
+2015,HDP (stálé ceny),159.87872136312134
+2016,HDP (stálé ceny),164.00495852760156
+2017,HDP (stálé ceny),172.48988357724605
+2018,HDP (stálé ceny),177.37182245628716
+2019,HDP (stálé ceny),183.69655074397653
+2020,HDP (stálé ceny),173.95162277290655
+2021,HDP (stálé ceny),180.9602014994019
+2022,HDP (stálé ceny),186.1124117157058
+2023,HDP (stálé ceny),186.20100196998828
+2024,HDP (stálé ceny),188.64655094137015
+1995,Primární energie,100
+1996,Primární energie,102.78832675328582
+1997,Primární energie,103.66387822569432
+1998,Primární energie,100.39329431506899
+1999,Primární energie,93.73364824735219
+2000,Primární energie,98.59481729578117
+2001,Primární energie,101.1585947367873
+2002,Primární energie,102.53004446686049
+2003,Primární energie,107.07318596187629
+2004,Primární energie,109.8078123713164
+2005,Primární energie,108.73189162139776
+2006,Primární energie,111.19434244197078
+2007,Primární energie,110.95689762825103
+2008,Primární energie,108.91245601763622
+2009,Primární energie,102.30079365542241
+2010,Primární energie,108.5655448770893
+2011,Primární energie,104.15180696491517
+2012,Primární energie,103.25535066324304
+2013,Primární energie,103.74206966499335
+2014,Primární energie,100.3191734704024
+2015,Primární energie,100.41368704057759
+2016,Primární energie,99.47679963699504
+2017,Primární energie,103.78228124498001
+2018,Primární energie,104.2029240906545
+2019,Primární energie,102.52064802739567
+2020,Primární energie,96.2769851117471
+2021,Primární energie,102.02696489365815
+2022,Primární energie,99.9281573583065
+2023,Primární energie,91.78904126093128
+2024,Primární energie,90.5593027709029
+1995,Konečná spotřeba energie,100
+1996,Konečná spotřeba energie,101.60170196065967
+1997,Konečná spotřeba energie,100.29833315328477
+1998,Konečná spotřeba energie,96.52860872028027
+1999,Konečná spotřeba energie,93.07100050557354
+2000,Konečná spotřeba energie,95.75929316504158
+2001,Konečná spotřeba energie,97.75613387100861
+2002,Konečná spotřeba energie,95.33084934999734
+2003,Konečná spotřeba energie,99.56221198455425
+2004,Konečná spotřeba energie,100.21078109865724
+2005,Konečná spotřeba energie,99.34367896050551
+2006,Konečná spotřeba energie,100.40187421541462
+2007,Konečná spotřeba energie,98.2421403057521
+2008,Konečná spotřeba energie,98.18075325159583
+2009,Konečná spotřeba energie,94.97811133806924
+2010,Konečná spotřeba energie,96.2785904646976
+2011,Konečná spotřeba energie,93.14894399753143
+2012,Konečná spotřeba energie,93.10571585696668
+2013,Konečná spotřeba energie,92.32797264616822
+2014,Konečná spotřeba energie,89.59069364887735
+2015,Konečná spotřeba energie,92.20311014267129
+2016,Konečná spotřeba energie,94.57775513217348
+2017,Konečná spotřeba energie,97.57282766736446
+2018,Konečná spotřeba energie,96.55727233982336
+2019,Konečná spotřeba energie,96.70316236875776
+2020,Konečná spotřeba energie,94.85712169890034
+2021,Konečná spotřeba energie,100.97168348916368
+2022,Konečná spotřeba energie,96.36742991495053
+2023,Konečná spotřeba energie,90.72592395432596
+2024,Konečná spotřeba energie,90.18055346121785
+1995,Emise skleníkových plynů,100
+1996,Emise skleníkových plynů,102.05809675302821
+1997,Emise skleníkových plynů,99.02640767877007
+1998,Emise skleníkových plynů,95.24176461958504
+1999,Emise skleníkových plynů,88.76093588245865
+2000,Emise skleníkových plynů,95.06976668863528
+2001,Emise skleníkových plynů,95.37547632243852
+2002,Emise skleníkových plynů,92.90592853794234
+2003,Emise skleníkových plynů,94.0041344025764
+2004,Emise skleníkových plynů,95.08767609991295
+2005,Emise skleníkových plynů,93.89824636323868
+2006,Emise skleníkových plynů,94.62525114777395
+2007,Emise skleníkových plynů,95.6404578255042
+2008,Emise skleníkových plynů,92.09088774382288
+2009,Emise skleníkových plynů,86.56182722155282
+2010,Emise skleníkových plynů,88.57177450004595
+2011,Emise skleníkových plynů,86.53407369101107
+2012,Emise skleníkových plynů,84.22130498209984
+2013,Emise skleníkových plynů,81.46148319381228
+2014,Emise skleníkových plynů,79.75231073804053
+2015,Emise skleníkových plynů,79.85089857235405
+2016,Emise skleníkových plynů,81.35265594529015
+2017,Emise skleníkových plynů,82.0739480803043
+2018,Emise skleníkových plynů,80.46907610836718
+2019,Emise skleníkových plynů,77.13963430499594
+2020,Emise skleníkových plynů,71.17208967763123
+2021,Emise skleníkových plynů,74.61663244283795
+2022,Emise skleníkových plynů,73.04814035724844
+2023,Emise skleníkových plynů,65.18533499110683
+2024,Emise skleníkových plynů,61.58769194358938

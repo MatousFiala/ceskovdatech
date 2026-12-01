@@ -1,0 +1,87 @@
+{
+  "id": "energetika-ceny",
+  "data": "energetika-ceny.csv",
+  "type": "line",
+  "title": "Ceny energií pro domácnosti",
+  "subtitle": "Cena elektřiny a zemního plynu pro domácnosti včetně daní a poplatků (eurocenty za kWh)",
+  "tabs": [
+    {
+      "id": "el_pps",
+      "label": "Elektřina (PPS)"
+    },
+    {
+      "id": "el_eur",
+      "label": "Elektřina (EUR)"
+    },
+    {
+      "id": "plyn_pps",
+      "label": "Plyn (PPS)"
+    },
+    {
+      "id": "plyn_eur",
+      "label": "Plyn (EUR)"
+    }
+  ],
+  "aes": [
+    {
+      "type": "x",
+      "field": "year",
+      "label": "Rok",
+      "format": "year"
+    },
+    {
+      "type": "y",
+      "field": "elektrina_pps",
+      "label": "Cena elektřiny",
+      "unit": "c PPS/kWh",
+      "tab": "el_pps"
+    },
+    {
+      "type": "y",
+      "field": "elektrina_eur",
+      "label": "Cena elektřiny",
+      "unit": "c €/kWh",
+      "tab": "el_eur"
+    },
+    {
+      "type": "y",
+      "field": "plyn_pps",
+      "label": "Cena plynu",
+      "unit": "c PPS/kWh",
+      "tab": "plyn_pps"
+    },
+    {
+      "type": "y",
+      "field": "plyn_eur",
+      "label": "Cena plynu",
+      "unit": "c €/kWh",
+      "tab": "plyn_eur"
+    },
+    {
+      "type": "colour",
+      "field": "zeme",
+      "label": "Země"
+    },
+    {
+      "type": "highlight",
+      "field": "cesko"
+    }
+  ],
+  "source": [
+    {
+      "name": "Eurostat",
+      "dataset": "Electricity prices for household consumers (nrg_pc_204)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "name": "Eurostat",
+      "dataset": "Gas prices for household consumers (nrg_pc_202)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_202/default/table",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "data_note": "Průměr dvou pololetí. Typická domácnost: elektřina 2 500–5 000 kWh ročně, plyn 20–200 GJ ročně. Ceny nezahrnují státní kompenzace (např. úsporný tarif v roce 2022). PPS = standard kupní síly, očištěno o rozdíly v cenových hladinách.",
+  "last_updated": "2026-11-30",
+  "rows": 160
+}

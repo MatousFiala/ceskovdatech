@@ -1,0 +1,64 @@
+{
+  "id": "energetika-domacnosti-vytapeni",
+  "data": "energetika-domacnosti-vytapeni.csv",
+  "type": "bar",
+  "title": "Čím topíme",
+  "subtitle": "Spotřeba energie na vytápění domácností podle paliva",
+  "tabs": [
+    {
+      "id": "pj",
+      "label": "PJ"
+    },
+    {
+      "id": "podil",
+      "label": "Podíl"
+    }
+  ],
+  "aes": [
+    {
+      "type": "x",
+      "field": "year",
+      "label": "Rok",
+      "format": "year"
+    },
+    {
+      "type": "y",
+      "field": "pj",
+      "label": "Spotřeba",
+      "unit": "PJ",
+      "tab": "pj"
+    },
+    {
+      "type": "y",
+      "field": "podil",
+      "label": "Podíl",
+      "format": "percent",
+      "tab": "podil"
+    },
+    {
+      "type": "fill",
+      "field": "palivo",
+      "label": "Palivo",
+      "colours": {
+        "Zemní plyn": "#e08a2c",
+        "Teplo (dálkové)": "#d6453d",
+        "Elektřina": "#2f6db5",
+        "Dřevo a jiná biomasa": "#3f8f4a",
+        "Uhlí": "#5b4a3f",
+        "Tepelná čerpadla (teplo z okolí)": "#4fb3bf",
+        "Ostatní": "#a8a29a"
+      }
+    }
+  ],
+  "source": [
+    {
+      "name": "Eurostat",
+      "dataset": "Disaggregated final energy consumption in households (nrg_d_hhq)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_d_hhq/default/table",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "data_note": "Tepelná čerpadla: jen teplo odebrané z okolí (vzduch, země); elektřina, kterou spotřebují, je v Elektřině. Ostatní: solární teplo, bioplyn, LPG a topné oleje.",
+  "last_updated": "2026-11-30",
+  "rows": 67
+}

@@ -1,0 +1,48 @@
+{
+  "id": "energetika-oddeleni",
+  "data": "energetika-oddeleni.csv",
+  "type": "line",
+  "title": "Ekonomika roste, spotřeba energie ne",
+  "subtitle": "HDP, spotřeba energie a emise skleníkových plynů v Česku (1995 = 100)",
+  "aes": [
+    {
+      "type": "x",
+      "field": "year",
+      "label": "Rok",
+      "format": "year"
+    },
+    {
+      "type": "y",
+      "field": "index",
+      "label": "Index (1995 = 100)"
+    },
+    {
+      "type": "colour",
+      "field": "ukazatel",
+      "label": "Ukazatel"
+    }
+  ],
+  "source": [
+    {
+      "name": "Eurostat",
+      "dataset": "Complete energy balances (nrg_bal_c)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_c/default/table",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "name": "Eurostat",
+      "dataset": "GDP and main components (nama_10_gdp)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "name": "Eurostat",
+      "dataset": "Greenhouse gas emissions by source sector (env_air_gge)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/env_air_gge/default/table",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "data_note": "Emise bez sektoru využívání půdy a lesnictví (LULUCF).",
+  "last_updated": "2026-11-30",
+  "rows": 120
+}

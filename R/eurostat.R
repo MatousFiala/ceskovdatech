@@ -57,3 +57,40 @@ get_eurostat("gov_10dd_edpt1", filters = list(geo = "CZ", sector = "S1", na_item
              time_format = "num", cache = FALSE) |>
   filter(!is.na(values)) |>
   write_csv("data/eurostat_gov_10dd_edpt1_cz.csv")
+
+# Energetika
+# Úplná energetická bilance Česka (TJ, všechny položky a paliva), od 1990
+get_eurostat("nrg_bal_c", filters = list(geo = "CZ", unit = "TJ"), time_format = "num", cache = FALSE) |>
+  filter(!is.na(values), values != 0) |>
+  write_csv("data/eurostat_nrg_bal_c_cz.csv")
+# Všechny země: hrubá domácí spotřeba a konečná spotřeba podle sektorů (všechna paliva celkem, TJ)
+get_eurostat("nrg_bal_c", filters = list(siec = "TOTAL", unit = "TJ",
+                                         nrg_bal = c("GIC", "FC_E", "FC_IND_E", "FC_TRA_E", "FC_OTH_E", "FC_OTH_HH_E", "FC_OTH_CP_E")),
+             time_format = "num", cache = FALSE) |>
+  filter(!is.na(values)) |>
+  write_csv("data/eurostat_nrg_bal_c_sektory.csv")
+# Spotřeba domácností podle účelu užití (TJ), Česko a EU27
+get_eurostat("nrg_d_hhq", filters = list(geo = c("CZ", "EU27_2020"), unit = "TJ"), time_format = "num", cache = FALSE) |>
+  filter(!is.na(values)) |>
+  write_csv("data/eurostat_nrg_d_hhq.csv")
+# Energetická náročnost HDP (všechny země): kgoe na 1 000 EUR v PPS a v řetězených objemech
+get_eurostat("nrg_ind_ei", filters = list(nrg_bal = c("EI_GDP_PPS", "EI_GDP_CLV15")), time_format = "num", cache = FALSE) |>
+  filter(!is.na(values)) |>
+  write_csv("data/eurostat_nrg_ind_ei.csv")
+# Ceny elektřiny a plynu pro domácnosti (pololetní, od 2007), typické pásmo spotřeby, všechny daně a poplatky
+get_eurostat("nrg_pc_204", filters = list(nrg_cons = "KWH2500-4999", tax = "I_TAX", currency = c("EUR", "PPS")),
+             time_format = "raw", cache = FALSE) |>
+  filter(!is.na(values)) |>
+  write_csv("data/eurostat_nrg_pc_204.csv")
+get_eurostat("nrg_pc_202", filters = list(nrg_cons = "GJ20-199", tax = "I_TAX", currency = c("EUR", "PPS"), unit = "KWH"),
+             time_format = "raw", cache = FALSE) |>
+  filter(!is.na(values)) |>
+  write_csv("data/eurostat_nrg_pc_202.csv")
+# HDP Česka ve stálých cenách (řetězené objemy 2020) a emise skleníkových plynů (bez LULUCF), pro oddělení růstu
+get_eurostat("nama_10_gdp", filters = list(geo = "CZ", na_item = "B1GQ", unit = "CLV20_MEUR"), time_format = "num", cache = FALSE) |>
+  filter(!is.na(values)) |>
+  write_csv("data/eurostat_nama_10_gdp_cz.csv")
+get_eurostat("env_air_gge", filters = list(geo = "CZ", airpol = "GHG", src_crf = "TOTX4_MEMO", unit = "MIO_T"),
+             time_format = "num", cache = FALSE) |>
+  filter(!is.na(values)) |>
+  write_csv("data/eurostat_env_air_gge_cz.csv")

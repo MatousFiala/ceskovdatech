@@ -1,0 +1,20 @@
+x_cz,x_srov,ukazatel,gj_cz,gj_srov,cesko
+Energo 1997,,Celkem,94.63781736024366,,FALSE
+Energo 2004,,Celkem,78.3,,FALSE
+Energo 2015,,Celkem,64.7,,FALSE
+Energo 2021,,Celkem,64.5561034374374,,FALSE
+,EU,Celkem,,54.38,FALSE
+,Rakousko,Celkem,,75.65,FALSE
+,Německo,Celkem,,63.9,FALSE
+,Polsko,Celkem,,61.64,FALSE
+,Slovensko,Celkem,,67.96,FALSE
+Energo 1997,,Z toho vytápění,73.45,,FALSE
+Energo 2004,,Z toho vytápění,59.4,,FALSE
+Energo 2015,,Z toho vytápění,45.7,,FALSE
+Energo 2021,,Z toho vytápění,45.54143076134068,,FALSE
+,EU,Z toho vytápění,,35.36,FALSE
+,Rakousko,Z toho vytápění,,57.29,FALSE
+,Německo,Z toho vytápění,,43,FALSE
+,Polsko,Z toho vytápění,,41.92,FALSE
+,Česko (Energo 2021),Celkem,,64.5561034374374,TRUE
+,Česko (Energo 2021),Z toho vytápění,,45.54143076134068,TRUE

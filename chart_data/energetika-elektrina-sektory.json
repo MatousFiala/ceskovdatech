@@ -1,0 +1,55 @@
+{
+  "id": "energetika-elektrina-sektory",
+  "data": "energetika-elektrina-sektory.csv",
+  "type": "bar",
+  "title": "Kdo spotřebovává elektřinu",
+  "subtitle": "Konečná spotřeba elektřiny v Česku podle sektorů",
+  "tabs": [
+    {
+      "id": "twh",
+      "label": "TWh"
+    },
+    {
+      "id": "podil",
+      "label": "Podíl"
+    }
+  ],
+  "aes": [
+    {
+      "type": "x",
+      "field": "year",
+      "label": "Rok",
+      "format": "year"
+    },
+    {
+      "type": "y",
+      "field": "twh",
+      "label": "Spotřeba elektřiny",
+      "unit": "TWh",
+      "tab": "twh"
+    },
+    {
+      "type": "y",
+      "field": "podil",
+      "label": "Podíl",
+      "format": "percent",
+      "tab": "podil"
+    },
+    {
+      "type": "fill",
+      "field": "sektor",
+      "label": "Sektor"
+    }
+  ],
+  "source": [
+    {
+      "name": "Eurostat",
+      "dataset": "Complete energy balances (nrg_bal_c)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_c/default/table",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "data_note": "Konečná spotřeba, bez vlastní spotřeby elektráren, ztrát v sítích a přečerpávacích elektráren.",
+  "last_updated": "2026-11-30",
+  "rows": 175
+}

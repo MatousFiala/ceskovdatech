@@ -1,0 +1,83 @@
+{
+  "id": "energetika-uzitecna",
+  "data": "energetika-uzitecna.csv",
+  "type": "line",
+  "title": "Kolik energie se opravdu využije",
+  "subtitle": "Primární, konečná a [užitečná::Energie, která skutečně vykoná práci: teplo v místnosti, pohyb auta, světlo. Měřeno jako exergie, tedy schopnost konat práci] exergie v Česku a účinnost přeměny",
+  "tabs": [
+    {
+      "id": "pj",
+      "label": "Česko (PJ)"
+    },
+    {
+      "id": "eta_pu",
+      "label": "Účinnost primární → užitečná"
+    },
+    {
+      "id": "eta_fu",
+      "label": "Účinnost konečná → užitečná"
+    }
+  ],
+  "aes": [
+    {
+      "type": "x",
+      "field": "year",
+      "label": "Rok",
+      "format": "year"
+    },
+    {
+      "type": "y",
+      "field": "pj",
+      "label": "Exergie",
+      "unit": "PJ",
+      "tab": "pj"
+    },
+    {
+      "type": "colour",
+      "field": "stupen",
+      "label": "Stupeň",
+      "tab": "pj"
+    },
+    {
+      "type": "y",
+      "field": "eta_pu",
+      "label": "Účinnost primární → užitečná",
+      "format": "percent",
+      "tab": "eta_pu"
+    },
+    {
+      "type": "y",
+      "field": "eta_fu",
+      "label": "Účinnost konečná → užitečná",
+      "format": "percent",
+      "tab": "eta_fu"
+    },
+    {
+      "type": "colour",
+      "field": "zeme",
+      "label": "Země",
+      "tab": "eta_pu"
+    },
+    {
+      "type": "colour",
+      "field": "zeme",
+      "label": "Země",
+      "tab": "eta_fu"
+    },
+    {
+      "type": "highlight",
+      "field": "cesko"
+    }
+  ],
+  "source": [
+    {
+      "name": "University of Leeds",
+      "dataset": "Country-Level Primary-Final-Useful energy and exergy database v1.2",
+      "url": "https://doi.org/10.5518/1199",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "data_note": "Exergie je část energie, která může konat práci; u paliv a elektřiny se téměř rovná energii, u nízkoteplotního tepla (vytápění) je mnohem menší. Proto je užitečná exergie jen asi desetina primární. Databáze vychází z energetických bilancí IEA, metoda fyzikálního obsahu.",
+  "last_updated": "2026-11-30",
+  "rows": 2678
+}

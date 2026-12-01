@@ -1,0 +1,197 @@
+{
+  "id": "energetika-sankey-1",
+  "type": "sankey",
+  "title": "Od primární ke konečné energii",
+  "subtitle": "Energetická bilance Česka, 2024 (PJ): zjednodušená",
+  "unit": "PJ",
+  "nodes": [
+    {
+      "id": "Uhlí",
+      "col": 0,
+      "colour": "#5b4a3f",
+      "loss": false
+    },
+    {
+      "id": "Ropa",
+      "col": 0,
+      "colour": "#8c6d9e",
+      "loss": false
+    },
+    {
+      "id": "Zemní plyn",
+      "col": 0,
+      "colour": "#e08a2c",
+      "loss": false
+    },
+    {
+      "id": "Jádro",
+      "col": 0,
+      "colour": "#c43d5c",
+      "loss": false
+    },
+    {
+      "id": "Obnovitelné zdroje",
+      "col": 0,
+      "colour": "#3f8f4a",
+      "loss": false
+    },
+    {
+      "id": "Odpady a ostatní",
+      "col": 0,
+      "colour": "#a8a29a",
+      "loss": false
+    },
+    {
+      "id": "Hrubá domácí spotřeba",
+      "col": 1,
+      "colour": "#6b7a8f",
+      "loss": false
+    },
+    {
+      "id": "Konečná spotřeba",
+      "col": 2,
+      "colour": "#6b7a8f",
+      "loss": false
+    },
+    {
+      "id": "Ztráty přeměny a vlastní spotřeba energetiky",
+      "col": 2,
+      "colour": "#c9c5bc",
+      "loss": true
+    },
+    {
+      "id": "Neenergetické využití",
+      "col": 2,
+      "colour": "#c9c5bc",
+      "loss": true
+    },
+    {
+      "id": "Vývoz elektřiny (saldo)",
+      "col": 2,
+      "colour": "#c9c5bc",
+      "loss": true
+    },
+    {
+      "id": "Průmysl",
+      "col": 3,
+      "colour": "#6b7a8f",
+      "loss": false
+    },
+    {
+      "id": "Doprava",
+      "col": 3,
+      "colour": "#6b7a8f",
+      "loss": false
+    },
+    {
+      "id": "Domácnosti",
+      "col": 3,
+      "colour": "#6b7a8f",
+      "loss": false
+    },
+    {
+      "id": "Služby",
+      "col": 3,
+      "colour": "#6b7a8f",
+      "loss": false
+    },
+    {
+      "id": "Zemědělství a ostatní",
+      "col": 3,
+      "colour": "#6b7a8f",
+      "loss": false
+    }
+  ],
+  "links": [
+    {
+      "source": "Uhlí",
+      "target": "Hrubá domácí spotřeba",
+      "value": 401.4
+    },
+    {
+      "source": "Ropa",
+      "target": "Hrubá domácí spotřeba",
+      "value": 417.2
+    },
+    {
+      "source": "Zemní plyn",
+      "target": "Hrubá domácí spotřeba",
+      "value": 240.5
+    },
+    {
+      "source": "Jádro",
+      "target": "Hrubá domácí spotřeba",
+      "value": 310.3
+    },
+    {
+      "source": "Obnovitelné zdroje",
+      "target": "Hrubá domácí spotřeba",
+      "value": 227.4
+    },
+    {
+      "source": "Odpady a ostatní",
+      "target": "Hrubá domácí spotřeba",
+      "value": 14.4
+    },
+    {
+      "source": "Hrubá domácí spotřeba",
+      "target": "Konečná spotřeba",
+      "value": 945.9
+    },
+    {
+      "source": "Hrubá domácí spotřeba",
+      "target": "Neenergetické využití",
+      "value": 102.3
+    },
+    {
+      "source": "Hrubá domácí spotřeba",
+      "target": "Vývoz elektřiny (saldo)",
+      "value": 24
+    },
+    {
+      "source": "Hrubá domácí spotřeba",
+      "target": "Ztráty přeměny a vlastní spotřeba energetiky",
+      "value": 515.6
+    },
+    {
+      "source": "Konečná spotřeba",
+      "target": "Průmysl",
+      "value": 237.5
+    },
+    {
+      "source": "Konečná spotřeba",
+      "target": "Doprava",
+      "value": 306.2
+    },
+    {
+      "source": "Konečná spotřeba",
+      "target": "Domácnosti",
+      "value": 260.8
+    },
+    {
+      "source": "Konečná spotřeba",
+      "target": "Služby",
+      "value": 115
+    },
+    {
+      "source": "Konečná spotřeba",
+      "target": "Zemědělství a ostatní",
+      "value": 26.5
+    }
+  ],
+  "source": [
+    {
+      "name": "Eurostat",
+      "dataset": "Complete energy balances (nrg_bal_c)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_c/default/table",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "name": "Eurostat",
+      "dataset": "Households energy consumption by end use (nrg_d_hhq)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_d_hhq/default/table",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "data_note": "Energetická bilance Eurostatu (metoda fyzikálního obsahu): jádro se počítá jako teplo z reaktoru, voda, vítr a slunce jako vyrobená elektřina. Elektrárny a teplárny zahrnují i závodní a výtopny. Rafinerie, vlastní spotřeba a ztráty: zbytek bilance paliva po odečtení vstupu do elektráren, konečné a neenergetické spotřeby (zpracování ropy a uhlí, vlastní spotřeba těžby a rafinerií, ztráty v rozvodech, změna zásob a statistický rozdíl)."
+}

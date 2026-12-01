@@ -1,0 +1,61 @@
+{
+  "id": "energetika-byty-vytapeni",
+  "data": "energetika-byty-vytapeni.csv",
+  "type": "bar",
+  "title": "Jak se topí v bytech a domech",
+  "subtitle": "Obydlené byty podle hlavní energie a způsobu vytápění, Sčítání 2021",
+  "tabs": [
+    {
+      "id": "energie",
+      "label": "Energie k vytápění"
+    },
+    {
+      "id": "zpusob",
+      "label": "Způsob vytápění"
+    }
+  ],
+  "aes": [
+    {
+      "type": "x",
+      "field": "energie",
+      "label": "Energie",
+      "tab": "energie"
+    },
+    {
+      "type": "x",
+      "field": "zpusob",
+      "label": "Způsob vytápění",
+      "tab": "zpusob"
+    },
+    {
+      "type": "y",
+      "field": "podil_e",
+      "label": "Podíl bytů",
+      "format": "percent",
+      "tab": "energie"
+    },
+    {
+      "type": "y",
+      "field": "podil_v",
+      "label": "Podíl bytů",
+      "format": "percent",
+      "tab": "zpusob"
+    }
+  ],
+  "source": [
+    {
+      "name": "ČSÚ",
+      "dataset": "Sčítání 2021, otevřená data (obydlené byty podle vytápění a energie)",
+      "url": "https://csu.gov.cz/produkty/vysledky-scitani-2021-otevrena-data",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "data_note": "Podíl z bytů se zjištěnou energií, resp. způsobem vytápění. Hlavní energie k vytápění; mnoho domácností přitápí ještě dalším zdrojem (typicky dřevem).",
+  "options": {
+    "sort": "desc",
+    "sort_last": "Ostatní",
+    "horizontal": true
+  },
+  "last_updated": "2026-11-30",
+  "rows": 13
+}

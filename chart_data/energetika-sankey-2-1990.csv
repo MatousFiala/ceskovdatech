@@ -1,0 +1,43 @@
+source,target,value
+Uhlí,Elektrárny a teplárny,633.499781
+Uhlí,Uhlí a koks,515.866096
+Uhlí,"Rafinerie, vlastní spotřeba a ztráty",168.24279800000022
+Ropa,Elektrárny a teplárny,21.848491000000003
+Ropa,Ropné produkty,270.763964
+Ropa,Neenergetické využití,74.847684
+Ropa,"Rafinerie, vlastní spotřeba a ztráty",6.662531999999956
+Zemní plyn,Elektrárny a teplárny,27.567
+Zemní plyn,Zemní plyn ,177.6834
+Zemní plyn,"Rafinerie, vlastní spotřeba a ztráty",14.46029999999999
+Jádro,Elektrárny a teplárny,135.918
+Obnovitelné zdroje,Elektrárny a teplárny,4.506600000000001
+Obnovitelné zdroje,Biomasa a ost. OZE,43.251
+Elektrárny a teplárny,Elektřina,225.2124
+Elektrárny a teplárny,Teplo (dálkové),154.981
+Elektrárny a teplárny,Ztráty přeměny v elektrárnách,443.373472
+Elektřina,Vývoz elektřiny (saldo),2.4912
+Elektřina,Vlastní spotřeba a ztráty v sítích,49.28399999999999
+Teplo (dálkové),Vlastní spotřeba a ztráty v sítích,31.078999999999994
+Elektřina,Průmysl,96.9192
+Elektřina,Doprava,11.401200000000001
+Elektřina,Domácnosti,34.6428
+Elektřina,Služby,13.1184
+Elektřina,Zemědělství a ostatní,17.35560000000001
+Teplo (dálkové),Průmysl,45.097
+Teplo (dálkové),Domácnosti,52.277
+Teplo (dálkové),Služby,19.695
+Teplo (dálkové),Zemědělství a ostatní,6.832999999999998
+Uhlí a koks,Průmysl,301.68716099999995
+Uhlí a koks,Domácnosti,135.266298
+Uhlí a koks,Služby,61.18593
+Uhlí a koks,Zemědělství a ostatní,17.726707000000033
+Ropné produkty,Průmysl,121.677099
+Ropné produkty,Doprava,96.20154
+Ropné produkty,Domácnosti,3.63795
+Ropné produkty,Služby,2.12425
+Ropné produkty,Zemědělství a ostatní,47.12312499999999
+Zemní plyn ,Průmysl,101.1996
+Zemní plyn ,Domácnosti,38.4471
+Zemní plyn ,Služby,30.6063
+Zemní plyn ,Zemědělství a ostatní,7.430399999999992
+Biomasa a ost. OZE,Domácnosti,43.184

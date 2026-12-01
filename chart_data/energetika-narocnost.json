@@ -1,0 +1,52 @@
+{
+  "id": "energetika-narocnost",
+  "data": "energetika-narocnost.csv",
+  "type": "line",
+  "title": "Energetická náročnost ekonomiky",
+  "subtitle": "Primární energie na 1 dolar HDP ([v paritě kupní síly::Přepočet podle cenových hladin], stálé ceny 2021)",
+  "aes": [
+    {
+      "type": "x",
+      "field": "year",
+      "label": "Rok",
+      "format": "year"
+    },
+    {
+      "type": "y",
+      "field": "kwh_usd",
+      "label": "Primární energie na dolar HDP",
+      "unit": "kWh"
+    },
+    {
+      "type": "colour",
+      "field": "zeme",
+      "label": "Země"
+    },
+    {
+      "type": "highlight",
+      "field": "cesko"
+    }
+  ],
+  "source": [
+    {
+      "name": "Our World in Data",
+      "dataset": "Energy dataset (Energy Institute – Statistical Review of World Energy, Ember, EIA)",
+      "url": "https://github.com/owid/energy-data",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "name": "Světová banka",
+      "dataset": "GDP per capita, PPP (constant 2021 international $)",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "data_note": "Primární energie podle Energy Institute a Our World in Data, tzv. substituční metodou: elektřina z jádra, vody, větru a slunce se přepočítává na množství fosilních paliv, které by bylo potřeba na její výrobu v tepelné elektrárně (účinnost asi 40 %).",
+  "options": {
+    "facet": true,
+    "facet_scale": "shared",
+    "y_zero": true
+  },
+  "last_updated": "2026-11-30",
+  "rows": 420
+}

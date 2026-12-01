@@ -1,0 +1,63 @@
+{
+  "id": "energetika-elektrina-osoba",
+  "data": "energetika-elektrina-osoba.csv",
+  "type": "line",
+  "title": "Elektřina na obyvatele",
+  "subtitle": "Spotřeba a výroba elektřiny na obyvatele (MWh za rok)",
+  "tabs": [
+    {
+      "id": "spotreba",
+      "label": "Spotřeba"
+    },
+    {
+      "id": "vyroba",
+      "label": "Výroba"
+    }
+  ],
+  "aes": [
+    {
+      "type": "x",
+      "field": "year",
+      "label": "Rok",
+      "format": "year"
+    },
+    {
+      "type": "y",
+      "field": "spotreba",
+      "label": "Spotřeba elektřiny na obyvatele",
+      "unit": "MWh",
+      "tab": "spotreba"
+    },
+    {
+      "type": "y",
+      "field": "vyroba",
+      "label": "Výroba elektřiny na obyvatele",
+      "unit": "MWh",
+      "tab": "vyroba"
+    },
+    {
+      "type": "colour",
+      "field": "zeme",
+      "label": "Země"
+    },
+    {
+      "type": "highlight",
+      "field": "cesko"
+    }
+  ],
+  "source": [
+    {
+      "name": "Our World in Data",
+      "dataset": "Energy dataset (Energy Institute – Statistical Review of World Energy, Ember, EIA)",
+      "url": "https://github.com/owid/energy-data",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "data_note": "Spotřeba = výroba + dovoz − vývoz (podle Ember), včetně vlastní spotřeby elektráren a ztrát v sítích.",
+  "options": {
+    "facet": true,
+    "facet_scale": "shared"
+  },
+  "last_updated": "2026-11-30",
+  "rows": 468
+}

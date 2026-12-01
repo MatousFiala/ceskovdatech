@@ -1,0 +1,62 @@
+{
+  "id": "energetika-domacnosti-ucel",
+  "data": "energetika-domacnosti-ucel.csv",
+  "type": "bar",
+  "title": "Na co domácnosti spotřebují energii",
+  "subtitle": "Konečná spotřeba energie v domácnostech podle účelu",
+  "tabs": [
+    {
+      "id": "pj",
+      "label": "PJ"
+    },
+    {
+      "id": "podil",
+      "label": "Podíl"
+    }
+  ],
+  "aes": [
+    {
+      "type": "x",
+      "field": "year",
+      "label": "Rok",
+      "format": "year"
+    },
+    {
+      "type": "y",
+      "field": "pj",
+      "label": "Spotřeba",
+      "unit": "PJ",
+      "tab": "pj"
+    },
+    {
+      "type": "y",
+      "field": "podil",
+      "label": "Podíl",
+      "format": "percent",
+      "tab": "podil"
+    },
+    {
+      "type": "fill",
+      "field": "ucel",
+      "label": "Účel",
+      "colours": {
+        "Vytápění": "#d6453d",
+        "Ohřev vody": "#e08a2c",
+        "Vaření": "#f2c12e",
+        "Osvětlení a spotřebiče": "#2f6db5",
+        "Ostatní": "#a8a29a"
+      }
+    }
+  ],
+  "source": [
+    {
+      "name": "Eurostat",
+      "dataset": "Disaggregated final energy consumption in households (nrg_d_hhq)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_d_hhq/default/table",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "data_note": "Ostatní: chlazení a jiné účely. Spotřeba na vytápění kolísá s teplotou zimy.",
+  "last_updated": "2026-11-30",
+  "rows": 50
+}

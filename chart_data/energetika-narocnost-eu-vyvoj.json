@@ -1,0 +1,41 @@
+{
+  "id": "energetika-narocnost-eu-vyvoj",
+  "data": "energetika-narocnost-eu-vyvoj.csv",
+  "type": "line",
+  "title": "Energetická náročnost v EU",
+  "subtitle": "Hrubá domácí spotřeba energie na 1 000 eur HDP ve stálých cenách 2015 (kg ropného ekvivalentu)",
+  "aes": [
+    {
+      "type": "x",
+      "field": "year",
+      "label": "Rok",
+      "format": "year"
+    },
+    {
+      "type": "y",
+      "field": "kgoe_clv",
+      "label": "Na 1 000 eur HDP (stálé ceny 2015)",
+      "unit": "kgoe"
+    },
+    {
+      "type": "colour",
+      "field": "zeme",
+      "label": "Země"
+    },
+    {
+      "type": "highlight",
+      "field": "cesko"
+    }
+  ],
+  "source": [
+    {
+      "name": "Eurostat",
+      "dataset": "Energy intensity (nrg_ind_ei)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ei/default/table",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "data_note": "PPS (standard kupní síly) srovnává země bez vlivu rozdílných cenových hladin. Ve stálých cenách v eurech vycházejí chudší země hůře, protože jejich HDP v eurech je nízký.",
+  "last_updated": "2026-11-30",
+  "rows": 214
+}

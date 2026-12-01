@@ -1,0 +1,106 @@
+year,ukazatel,pj,podil
+1990,Hrubá domácí spotřeba (primární),2093.172446,
+1991,Hrubá domácí spotřeba (primární),1899.099902,
+1992,Hrubá domácí spotřeba (primární),1848.881896,
+1993,Hrubá domácí spotřeba (primární),1789.020701,
+1994,Hrubá domácí spotřeba (primární),1727.52345,
+1995,Hrubá domácí spotřeba (primární),1753.355626,
+1996,Hrubá domácí spotřeba (primární),1802.24491,
+1997,Hrubá domácí spotřeba (primární),1817.5964410000001,
+1998,Hrubá domácí spotřeba (primární),1760.251474,
+1999,Hrubá domácí spotřeba (primární),1643.484195,
+2000,Hrubá domácí spotřeba (primární),1728.7177760000002,
+2001,Hrubá domácí spotřeba (primární),1773.669912,
+2002,Hrubá domácí spotřeba (primární),1797.7163030000002,
+2003,Hrubá domácí spotřeba (primární),1877.37373,
+2004,Hrubá domácí spotřeba (primární),1925.3214560000001,
+2005,Hrubá domácí spotřeba (primární),1906.4567390000002,
+2006,Hrubá domácí spotřeba (primární),1949.6322590000002,
+2007,Hrubá domácí spotřeba (primární),1945.469007,
+2008,Hrubá domácí spotřeba (primární),1909.622675,
+2009,Hrubá domácí spotřeba (primární),1793.696721,
+2010,Hrubá domácí spotřeba (primární),1903.5400889999999,
+2011,Hrubá domácí spotřeba (primární),1826.1515670000001,
+2012,Hrubá domácí spotřeba (primární),1810.4335,
+2013,Hrubá domácí spotřeba (primární),1818.967415,
+2014,Hrubá domácí spotřeba (primární),1758.951872,
+2015,Hrubá domácí spotřeba (primární),1760.609031,
+2016,Hrubá domácí spotřeba (primární),1744.1820630000002,
+2017,Hrubá domácí spotřeba (primární),1819.672467,
+2018,Hrubá domácí spotřeba (primární),1827.047832,
+2019,Hrubá domácí spotřeba (primární),1797.5515500000001,
+2020,Hrubá domácí spotřeba (primární),1688.077935,
+2021,Hrubá domácí spotřeba (primární),1788.8955290000001,
+2022,Hrubá domácí spotřeba (primární),1752.095969,
+2023,Hrubá domácí spotřeba (primární),1609.388319,
+2024,Hrubá domácí spotřeba (primární),1587.82663,
+1990,Neenergetické využití,74.847684,0.03575801131102793
+1991,Neenergetické využití,49.835046000000006,0.02624140307074799
+1992,Neenergetické využití,55.124747000000006,0.029815180255299552
+1993,Neenergetické využití,47.366125999999994,0.026476007780974243
+1994,Neenergetické využití,64.160314,0.03714005387307478
+1995,Neenergetické využití,102.603155,0.05851816566960387
+1996,Neenergetické využití,107.715895,0.059767623369234545
+1997,Neenergetické využití,96.932904,0.05333026727686027
+1998,Neenergetické využití,93.406661,0.05306438448123692
+1999,Neenergetické využití,95.21254300000001,0.05793334872928304
+2000,Neenergetické využití,89.689726,0.05188222580063293
+2001,Neenergetické využití,89.83154300000001,0.050647272298093765
+2002,Neenergetické využití,93.88126600000001,0.052222514666709345
+2003,Neenergetické využití,96.9859,0.051660411803035086
+2004,Neenergetické využití,122.301875,0.06352283387216352
+2005,Neenergetické využití,125.928924,0.06605391112417998
+2006,Neenergetické využití,127.648318,0.06547302313589795
+2007,Neenergetické využití,116.25173699999999,0.05975512155768822
+2008,Neenergetické využití,127.472047,0.06675247873248048
+2009,Neenergetické využití,109.959203,0.06130311870041045
+2010,Neenergetické využití,120.407497,0.06325451073807146
+2011,Neenergetické využití,112.425842,0.06156435425822461
+2012,Neenergetické využití,116.761654,0.06449375467256875
+2013,Neenergetické využití,112.47938,0.06183694060291894
+2014,Neenergetické využití,122.695328,0.06975479542853574
+2015,Neenergetické využití,104.765101,0.05950503442578332
+2016,Neenergetické využití,74.646557,0.04279745709092296
+2017,Neenergetické využití,123.50910300000001,0.06787435939151351
+2018,Neenergetické využití,124.032649,0.06788691944875147
+2019,Neenergetické využití,124.281547,0.06913935069066586
+2020,Neenergetické využití,103.913067,0.06155703172555241
+2021,Neenergetické využití,121.685279,0.06802257427968561
+2022,Neenergetické využití,118.206321,0.06746566574630365
+2023,Neenergetické využití,103.490091,0.06430399039077406
+2024,Neenergetické využití,102.33742,0.06445125561346707
+1990,Konečná spotřeba (energetická),1305.22266,0.6235619346577238
+1991,Konečná spotřeba (energetická),1175.207169,0.6188232476671467
+1992,Konečná spotřeba (energetická),1161.1843589999999,0.6280468003457587
+1993,Konečná spotřeba (energetická),1132.843791,0.6332200574128516
+1994,Konečná spotřeba (energetická),1060.903599,0.6141182042999185
+1995,Konečná spotřeba (energetická),1048.9394040000002,0.5982468065494434
+1996,Konečná spotřeba (energetická),1065.740287,0.5913404338592362
+1997,Konečná spotřeba (energetická),1052.068738,0.5788241626514056
+1998,Konečná spotřeba (energetická),1012.526613,0.5752170232240351
+1999,Konečná spotřeba (energetická),976.258398,0.5940175153312016
+2000,Konečná spotřeba (energetická),1004.4569590000001,0.581041609535691
+2001,Konečná spotřeba (energetická),1025.402608,0.5781248252916183
+2002,Konečná spotřeba (energetická),999.962843,0.5562406266947004
+2003,Konečná spotřeba (energetická),1044.347273,0.5562809664967455
+2004,Konečná spotřeba (energetická),1051.15037,0.5459609701664282
+2005,Konečná spotřeba (energetická),1042.054994,0.5465925203981248
+2006,Konečná spotřeba (energetická),1053.154821,0.5401812655378309
+2007,Konečná spotřeba (energetická),1030.500521,0.5296925920136234
+2008,Konečná spotřeba (energetická),1029.856608,0.5392984810467859
+2009,Konečná spotřeba (energetická),996.262835,0.555424349800102
+2010,Konečná spotřeba (energetická),1009.904073,0.5305399549165997
+2011,Konečná spotřeba (energetická),977.0759780000001,0.5350464855472755
+2012,Konečná spotřeba (energetická),976.622541,0.539441266967276
+2013,Konečná spotřeba (energetická),968.4644860000001,0.5324254178571968
+2014,Konečná spotřeba (energetická),939.752088,0.5342682212967337
+2015,Konečná spotřeba (energetická),967.154754,0.5493296563693476
+2016,Konečná spotřeba (energetická),992.063341,0.5687842812083774
+2017,Konečná spotřeba (energetická),1023.4798370000001,0.562452779585855
+2018,Konečná spotřeba (energetická),1012.827277,0.5543518123941487
+2019,Konečná spotřeba (energetická),1014.357575,0.5642995746074709
+2020,Konečná spotřeba (energetická),994.9937269999999,0.5894240463489027
+2021,Konečná spotřeba (energetická),1059.1317749999998,0.5920590430409644
+2022,Konečná spotřeba (energetická),1010.8359449999999,0.5769295534518748
+2023,Konečná spotřeba (energetická),951.659966,0.5913178036431369
+2024,Konečná spotřeba (energetická),945.93936,0.5957447382023061

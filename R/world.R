@@ -126,3 +126,23 @@ c("CZ", "SK", "PL", "HU", "SI", "DE", "SE", "US", "BR", "QY-MER", "WO") |>
   filter(variable %in% c("gdiinc992j", "gdiincj992"), percentile == "p0p100") |>
   write_csv("data/wid_gini.csv")
 unlink(wid_zip)
+
+# Energetika
+# Our World in Data, energy dataset (Energy Institute Statistical Review, Ember, EIA): všechny země, od 1900/1965
+read_csv("https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-data.csv", guess_max = 1e5, show_col_types = FALSE) |>
+  write_csv("data/owid_energy.csv")
+# Primární, konečná a užitečná exergie (Country-Level Primary-Final-Useful database v1.2, University of Leeds), 1960–2020
+read_csv("https://archive.researchdata.leeds.ac.uk/1234/2/agg_eta_pfu_X.csv", show_col_types = FALSE) |>
+  filter(IEAMW == "Both", GrossNet == "Gross") |>
+  write_csv("data/clpfu_agg_eta_pfu.csv")
+# Výroba elektřiny podle zdrojů a zatížení v Česku po 15 minutách (Energy-Charts, Fraunhofer ISE; data ENTSO-E),
+# jeden zimní a jeden letní měsíc posledního celého roku
+rok_ec <- year(Sys.Date()) - 1
+map(c("01", "06"), \(m) {
+  od <- ymd(str_glue("{rok_ec}-{m}-01"))
+  d <- jsonlite::fromJSON(str_glue("https://api.energy-charts.info/public_power?country=cz&start={od}&end={od + months(1) - days(1)}"))
+  map2(d$production_types$name, d$production_types$data, \(n, v) tibble(cas = as_datetime(d$unix_seconds), zdroj = n, mw = v)) |>
+    list_rbind()
+}) |>
+  list_rbind() |>
+  write_csv("data/energycharts_public_power_cz.csv")

@@ -1,0 +1,55 @@
+{
+  "id": "energetika-konecna-sektory",
+  "data": "energetika-konecna-sektory.csv",
+  "type": "bar",
+  "title": "Kdo spotřebovává energii",
+  "subtitle": "Konečná spotřeba energie v Česku podle sektorů",
+  "tabs": [
+    {
+      "id": "pj",
+      "label": "PJ"
+    },
+    {
+      "id": "podil",
+      "label": "Podíl"
+    }
+  ],
+  "aes": [
+    {
+      "type": "x",
+      "field": "year",
+      "label": "Rok",
+      "format": "year"
+    },
+    {
+      "type": "y",
+      "field": "pj",
+      "label": "Konečná spotřeba",
+      "unit": "PJ",
+      "tab": "pj"
+    },
+    {
+      "type": "y",
+      "field": "podil",
+      "label": "Podíl",
+      "format": "percent",
+      "tab": "podil"
+    },
+    {
+      "type": "fill",
+      "field": "sektor",
+      "label": "Sektor"
+    }
+  ],
+  "source": [
+    {
+      "name": "Eurostat",
+      "dataset": "Complete energy balances (nrg_bal_c)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_c/default/table",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "data_note": "Konečná spotřeba pro energetické účely (bez neenergetického využití). Doprava bez mezinárodní letecké dopravy.",
+  "last_updated": "2026-11-30",
+  "rows": 175
+}

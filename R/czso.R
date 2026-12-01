@@ -211,3 +211,22 @@ cis_export(43, "65_1182") |> select(obec = chodnota1, obec_nazev = text1, orp = 
 cis_export(43, "101_333") |> select(obec = chodnota1, okres = chodnota2) |>
   left_join(cis_export(101) |> select(okres = chodnota, okres_lau = okres_lau, okres_nazev = text), by = "okres") |>
   write_csv("data/czso_cis_obec_okres.csv")
+
+# Sčítání 2021: obydlené byty podle způsobu vytápění a podle energie k vytápění, ČR a SO ORP (Praha jako obec)
+walk(c("byty_vytapeni", "byty_energie"), \(name) {
+  sldb21(name) |> filter(uzemi_cis %in% c("97", "65") | uzemi_kod == "554782") |>
+    write_csv(str_glue("data/czso_sldb2021_{name}.csv"))
+})
+# Šetření ENERGO (spotřeba energie v domácnostech): tab. 2-1, srovnání šetření 1997, 2004, 2015, 2021 (a ODYSSEE 2019)
+energo_zip <- download_retry("https://csu.gov.cz/docs/107508/55e90e67-e096-0d05-3bf8-5aa458da5979/15018922_data.zip")
+energo_dir <- tempfile()
+unzip(energo_zip, files = "15018922021.xlsx", exdir = energo_dir)
+readxl::read_excel(file.path(energo_dir, "15018922021.xlsx"), col_names = FALSE, .name_repair = "minimal", col_types = "text") |>
+  (\(d) d[, 1:11])() |>
+  set_names("ukazatel", "mj", "Energo 1997", "Energo 2004", "Energo 2015", "Energo 2021", "ODYSSEE EU 2019",
+            "ODYSSEE Rakousko 2019", "ODYSSEE Německo 2019", "ODYSSEE Polsko 2019", "ODYSSEE Slovensko 2019") |>
+  filter(!is.na(mj)) |>
+  pivot_longer(-c(ukazatel, mj), names_to = "zdroj", values_to = "hodnota") |>
+  mutate(hodnota = suppressWarnings(as.numeric(hodnota))) |>
+  filter(!is.na(hodnota)) |>
+  write_csv("data/czso_energo_srovnani.csv")

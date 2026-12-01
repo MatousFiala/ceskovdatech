@@ -1,0 +1,44 @@
+{
+  "id": "energetika-sektory-srovnani",
+  "data": "energetika-sektory-srovnani.csv",
+  "type": "bar",
+  "title": "Spotřeba podle sektorů v Evropě",
+  "subtitle": "Podíl sektorů na konečné spotřebě energie, 2024; seřazeno podle podílu průmyslu",
+  "aes": [
+    {
+      "type": "x",
+      "field": "zeme",
+      "label": "Země"
+    },
+    {
+      "type": "y",
+      "field": "podil",
+      "label": "Podíl",
+      "format": "percent"
+    },
+    {
+      "type": "fill",
+      "field": "sektor",
+      "label": "Sektor"
+    },
+    {
+      "type": "highlight",
+      "field": "cesko"
+    }
+  ],
+  "source": [
+    {
+      "name": "Eurostat",
+      "dataset": "Complete energy balances (nrg_bal_c)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_c/default/table",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "data_note": "Konečná spotřeba pro energetické účely. Doprava bez mezinárodní letecké dopravy.",
+  "options": {
+    "horizontal": true,
+    "height": 760
+  },
+  "last_updated": "2026-11-30",
+  "rows": 195
+}

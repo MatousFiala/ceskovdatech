@@ -1,0 +1,75 @@
+{
+  "id": "energetika-energo",
+  "data": "energetika-energo.csv",
+  "type": "bar",
+  "title": "Spotřeba energie na byt",
+  "subtitle": "Průměrná roční spotřeba energie na jeden byt (GJ)",
+  "tabs": [
+    {
+      "id": "cz",
+      "label": "Česko 1997–2021"
+    },
+    {
+      "id": "srov",
+      "label": "Srovnání (ODYSSEE 2019)"
+    }
+  ],
+  "aes": [
+    {
+      "type": "x",
+      "field": "x_cz",
+      "label": "Šetření",
+      "tab": "cz"
+    },
+    {
+      "type": "x",
+      "field": "x_srov",
+      "label": "Země",
+      "tab": "srov"
+    },
+    {
+      "type": "y",
+      "field": "gj_cz",
+      "label": "Spotřeba na byt",
+      "unit": "GJ",
+      "tab": "cz"
+    },
+    {
+      "type": "y",
+      "field": "gj_srov",
+      "label": "Spotřeba na byt",
+      "unit": "GJ",
+      "tab": "srov"
+    },
+    {
+      "type": "fill",
+      "field": "ukazatel",
+      "label": "Ukazatel"
+    },
+    {
+      "type": "highlight",
+      "field": "cesko"
+    }
+  ],
+  "source": [
+    {
+      "name": "ČSÚ",
+      "dataset": "Spotřeba paliv a energií v domácnostech – ENERGO 2021, tab. 2-1",
+      "url": "https://csu.gov.cz/produkty/spotreba-paliv-a-energii-v-domacnostech-energo-2021",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "name": "ODYSSEE-MURE",
+      "dataset": "Energy efficiency database (převzato v publikaci ČSÚ)",
+      "url": "https://www.odyssee-mure.eu/",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "data_note": "Šetření ČSÚ ENERGO 1997, 2004, 2015 a 2021. Data za Slovensko bez rozdělení na vytápění.",
+  "options": {
+    "stack": false,
+    "horizontal": false
+  },
+  "last_updated": "2026-11-30",
+  "rows": 19
+}

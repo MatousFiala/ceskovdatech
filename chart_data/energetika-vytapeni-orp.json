@@ -1,0 +1,110 @@
+{
+  "id": "energetika-vytapeni-orp",
+  "data": "energetika-vytapeni-orp.csv",
+  "type": "map",
+  "title": "Čím se topí v regionech",
+  "subtitle": "Podíl obydlených bytů podle hlavní energie k vytápění v [SO ORP::Správní obvod obce s rozšířenou působností: území, pro které jedno větší město vykonává část státní správy. Česko se dělí na 206 SO ORP včetně Prahy], Sčítání 2021",
+  "tabs": [
+    {
+      "id": "uhli",
+      "label": "Uhlí"
+    },
+    {
+      "id": "drevo",
+      "label": "Dřevo"
+    },
+    {
+      "id": "plyn",
+      "label": "Zemní plyn"
+    },
+    {
+      "id": "dalkove",
+      "label": "Dálkové teplo (z kotelny mimo dům)"
+    },
+    {
+      "id": "elektrina",
+      "label": "Elektřina"
+    },
+    {
+      "id": "cerpadlo",
+      "label": "Tepelné čerpadlo"
+    }
+  ],
+  "aes": [
+    {
+      "type": "geometry",
+      "field": "orp_kod",
+      "labeller": "orp_nazev",
+      "label": "SO ORP"
+    },
+    {
+      "type": "fill",
+      "field": "uhli",
+      "label": "Uhlí",
+      "format": "percent",
+      "tab": "uhli",
+      "scheme": "greys"
+    },
+    {
+      "type": "fill",
+      "field": "drevo",
+      "label": "Dřevo",
+      "format": "percent",
+      "tab": "drevo",
+      "scheme": "greens"
+    },
+    {
+      "type": "fill",
+      "field": "plyn",
+      "label": "Zemní plyn",
+      "format": "percent",
+      "tab": "plyn",
+      "scheme": "oranges"
+    },
+    {
+      "type": "fill",
+      "field": "dalkove",
+      "label": "Dálkové teplo (z kotelny mimo dům)",
+      "format": "percent",
+      "tab": "dalkove",
+      "scheme": "reds"
+    },
+    {
+      "type": "fill",
+      "field": "elektrina",
+      "label": "Elektřina",
+      "format": "percent",
+      "tab": "elektrina",
+      "scheme": "blues"
+    },
+    {
+      "type": "fill",
+      "field": "cerpadlo",
+      "label": "Tepelné čerpadlo",
+      "format": "percent",
+      "tab": "cerpadlo",
+      "scheme": "purples"
+    }
+  ],
+  "source": [
+    {
+      "name": "ČSÚ",
+      "dataset": "Sčítání 2021, otevřená data (obydlené byty podle vytápění a energie)",
+      "url": "https://csu.gov.cz/produkty/vysledky-scitani-2021-otevrena-data",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "name": "ČÚZK",
+      "dataset": "Hranice správních obvodů ORP (RÚIAN, přes balíček RCzechia)",
+      "url": "https://cuzk.gov.cz/ruian/",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "data_note": "Podíl z obydlených bytů se zjištěnou hlavní energií k vytápění. Dálkové teplo: byty vytápěné z kotelny mimo dům.",
+  "options": {
+    "geo": "orp.geojson",
+    "geo_key": "KOD_ORP"
+  },
+  "last_updated": "2026-11-30",
+  "rows": 206
+}

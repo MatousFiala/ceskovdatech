@@ -1,0 +1,58 @@
+{
+  "id": "energetika-primarni-konecna",
+  "data": "energetika-primarni-konecna.csv",
+  "type": "line",
+  "title": "Primární a konečná energie",
+  "subtitle": "Hrubá domácí spotřeba a konečná spotřeba energie v Česku (PJ)",
+  "tabs": [
+    {
+      "id": "pj",
+      "label": "PJ"
+    },
+    {
+      "id": "podil",
+      "label": "Podíl na primární"
+    }
+  ],
+  "aes": [
+    {
+      "type": "x",
+      "field": "year",
+      "label": "Rok",
+      "format": "year"
+    },
+    {
+      "type": "y",
+      "field": "pj",
+      "label": "Energie",
+      "unit": "PJ",
+      "tab": "pj"
+    },
+    {
+      "type": "y",
+      "field": "podil",
+      "label": "Podíl na hrubé domácí spotřebě",
+      "format": "percent",
+      "tab": "podil"
+    },
+    {
+      "type": "colour",
+      "field": "ukazatel",
+      "label": "Ukazatel",
+      "colours": {
+        "Hrubá domácí spotřeba (primární)": "#5b4a3f"
+      }
+    }
+  ],
+  "source": [
+    {
+      "name": "Eurostat",
+      "dataset": "Complete energy balances (nrg_bal_c)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_c/default/table",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "data_note": "Rozdíl mezi primární a konečnou spotřebou tvoří hlavně ztráty při výrobě elektřiny a tepla, vlastní spotřeba energetiky, ztráty v sítích a neenergetické využití (např. ropa a plyn jako surovina pro chemii).",
+  "last_updated": "2026-11-30",
+  "rows": 105
+}

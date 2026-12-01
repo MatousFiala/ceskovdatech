@@ -1,0 +1,66 @@
+{
+  "id": "energetika-obnovitelne",
+  "data": "energetika-obnovitelne.csv",
+  "type": "bar",
+  "title": "Obnovitelné zdroje: hlavně dřevo",
+  "subtitle": "Hrubá domácí spotřeba obnovitelné energie v Česku podle druhu",
+  "tabs": [
+    {
+      "id": "pj",
+      "label": "PJ"
+    },
+    {
+      "id": "podil",
+      "label": "Podíl"
+    }
+  ],
+  "aes": [
+    {
+      "type": "x",
+      "field": "year",
+      "label": "Rok",
+      "format": "year"
+    },
+    {
+      "type": "y",
+      "field": "pj",
+      "label": "Obnovitelná energie",
+      "unit": "PJ",
+      "tab": "pj"
+    },
+    {
+      "type": "y",
+      "field": "podil",
+      "label": "Podíl",
+      "format": "percent",
+      "tab": "podil"
+    },
+    {
+      "type": "fill",
+      "field": "druh",
+      "label": "Druh",
+      "colours": {
+        "Pevná biomasa (dřevo)": "#3f8f4a",
+        "Bioplyn": "#8cc084",
+        "Biopaliva": "#b5a33a",
+        "Obnovitelný odpad": "#a8a29a",
+        "Voda": "#2f6db5",
+        "Vítr": "#4fb3bf",
+        "Fotovoltaika": "#f2c12e",
+        "Solární teplo": "#e08a2c",
+        "Tepelná čerpadla": "#8c6d9e"
+      }
+    }
+  ],
+  "source": [
+    {
+      "name": "Eurostat",
+      "dataset": "Complete energy balances (nrg_bal_c)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_c/default/table",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "data_note": "Metoda fyzikálního obsahu: voda, vítr a fotovoltaika se počítají jako vyrobená elektřina, biomasa jako energie v palivu. Proto biomasa v primární energii převažuje víc, než by odpovídalo užitku.",
+  "last_updated": "2026-11-30",
+  "rows": 275
+}
