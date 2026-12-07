@@ -48,7 +48,7 @@
       "name": "OECD",
       "dataset": "Taxing Wages",
       "url": "https://www.oecd.org/en/topics/sub-issues/tax-policy/taxing-wages.html",
-      "retrieved": "2026-11-23"
+      "retrieved": "2026-12-02"
     }
   ],
   "data_note": "Náklady práce = hrubá mzda + odvody placené zaměstnavatelem. Počítá se se svobodným pracovníkem bez dětí.",
@@ -66,6 +66,6 @@
       }
     ]
   },
-  "last_updated": "2026-11-23",
+  "last_updated": "2026-12-02",
   "rows": 130
 }

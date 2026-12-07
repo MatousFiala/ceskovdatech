@@ -57,25 +57,25 @@
       "name": "OECD",
       "dataset": "Global Revenue Statistics Database (DF_RSGLOBAL)",
       "url": "https://www.oecd.org/en/data/datasets/global-revenue-statistics-database.html",
-      "retrieved": "2026-11-23"
+      "retrieved": "2026-12-02"
     },
     {
       "name": "ČSÚ",
       "dataset": "Míra inflace (CEN0101H)",
       "url": "https://data.csu.gov.cz/datastat/data/VYBER/CEN0101HT01",
-      "retrieved": "2026-11-23"
+      "retrieved": "2026-12-02"
     },
     {
       "name": "Světová banka",
       "dataset": "Inflation, consumer prices (FP.CPI.TOTL.ZG)",
       "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CZ",
-      "retrieved": "2026-11-23"
+      "retrieved": "2026-12-02"
     }
   ],
   "data_note": "Daně vybrané v celém veřejném sektoru, včetně těch, které plynou mimo státní rozpočet. Reálné částky jsou přepočtené na ceny roku 2020 (inflace podle ČSÚ, před rokem 1997 podle Světové banky).",
   "options": {
     "facet": true
   },
-  "last_updated": "2026-11-23",
+  "last_updated": "2026-12-02",
   "rows": 224
 }

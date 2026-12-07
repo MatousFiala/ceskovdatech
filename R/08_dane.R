@@ -129,9 +129,12 @@ klin_mzda <- taxing_wages |>
     mutate(naklady_prace = GWE - ERSSC, mzda_mesicne = round(GWE / 12)) |>
     pivot_longer(names(slozky_klinu), names_to = "slozka", values_to = "kc") |>
     transmute(year = rok, mzda = factor(urovne_mzdy[mzda], urovne_mzdy),
-              mzda_kc = paste(formatC(round(mzda_mesicne, -3), format = "d", big.mark = "\u00a0"), "Kč"), # záložka Mzda: hrubá měsíční mzda, na tisíce
-              slozka = factor(slozky_klinu[slozka], slozky_klinu), podil = round(-kc / naklady_prace, 4)) |>
-    arrange(mzda, slozka)
+              # popisek osy x: hrubá měsíční mzda (na tisíce) a podíl na průměrné mzdě, např. „25 000 Kč (50 % PM)“
+              mzda_popis = paste0(formatC(round(mzda_mesicne, -3), format = "d", big.mark = "\u00a0"), "\u00a0Kč (", sub(" ", "\u00a0", mzda), "\u00a0PM)"),
+              slozka = factor(slozky_klinu[slozka], slozky_klinu), podil = round(-kc / naklady_prace, 4),
+              castka = round(-kc / 12)) |> # zaplaceno měsíčně v Kč
+    arrange(mzda, slozka) |>
+    mutate(mzda_popis = factor(mzda_popis, unique(mzda_popis)))
 # kontrola: svobodný bez dětí nedostává dávky, složky tedy dávají celkový klín OECD
 klin_kontrola <- taxing_wages |> filter(kod == "CZE", ukazatel == "AV_TW", domacnost == "S_C0") |>
     transmute(mzda = factor(urovne_mzdy[mzda], urovne_mzdy), klin = hodnota / 100) |>
@@ -144,15 +147,15 @@ write_chart(
     id = "dane-klin-mzda",
     type = "bar",
     title = "Zdanění práce podle výše mzdy", # "Kolik ze mzdy si vezme stát"
-    subtitle = str_glue("Daň z příjmů a odvody jako podíl na [nákladech práce::Vše, co zaměstnavatel platí za zaměstnance: hrubá mzda a odvody] při hrubé mzdě od 50 % do 250 % průměrné mzdy v roce {max(klin_mzda$year)}. Odvody zaměstnavatele jsou nad rámec hrubé mzdy, jedná se však stále o danění práce."), # "Daň z příjmů a pojistné jako podíl na celkových nákladech zaměstnavatele"
+    subtitle = str_glue("Daň z příjmů a odvody jako podíl na [nákladech práce::Vše, co zaměstnavatel platí za zaměstnance: hrubá mzda a odvody] a v korunách za měsíc při hrubé měsíční mzdě od 50 % do 250 % průměrné mzdy (PM) v roce {max(klin_mzda$year)}. Odvody zaměstnavatele jsou nad rámec hrubé mzdy, jedná se však stále o danění práce."), # "Daň z příjmů a pojistné jako podíl na celkových nákladech zaměstnavatele"
     aes = list(
-        list(type = "x", field = "mzda_kc", label = "Hrubá mzda", tab = "kc"),
-        list(type = "x", field = "mzda", label = "% průměrné mzdy", tab = "procenta"),
-        list(type = "y", field = "podil", label = "Celková sazba", format = "percent"),
+        list(type = "x", field = "mzda_popis", label = "Hrubá mzda"),
+        list(type = "y", field = "podil", label = "% nákladů práce", format = "percent", tab = "podil"),
+        list(type = "y", field = "castka", label = "Zaplacená částka", format = "number", unit = "Kč", tab = "castka"),
         list(type = "fill", field = "slozka", label = "Složka")
     ),
     source = oecd_tw_source,
-    tabs = list(list(id = "kc", label = "Hrubá mzda"), list(id = "procenta", label = "% průměrné mzdy")),
+    tabs = list(list(id = "podil", label = "% nákladů práce"), list(id = "castka", label = "Zaplacená částka")),
     data_note = str_glue("Náklady práce = hrubá mzda + odvody placené zaměstnavatelem. Počítá se se svobodným pracovníkem bez dětí.") # návrh
 )
 

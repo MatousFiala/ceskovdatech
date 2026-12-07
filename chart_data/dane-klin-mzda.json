@@ -3,35 +3,37 @@
   "data": "dane-klin-mzda.csv",
   "type": "bar",
   "title": "Zdanění práce podle výše mzdy",
-  "subtitle": "Daň z příjmů a odvody jako podíl na [nákladech práce::Vše, co zaměstnavatel platí za zaměstnance: hrubá mzda a odvody] při hrubé mzdě od 50 % do 250 % průměrné mzdy v roce 2025. Odvody zaměstnavatele jsou nad rámec hrubé mzdy, jedná se však stále o danění práce.",
+  "subtitle": "Daň z příjmů a odvody jako podíl na [nákladech práce::Vše, co zaměstnavatel platí za zaměstnance: hrubá mzda a odvody] a v korunách za měsíc při hrubé měsíční mzdě od 50 % do 250 % průměrné mzdy (PM) v roce 2025. Odvody zaměstnavatele jsou nad rámec hrubé mzdy, jedná se však stále o danění práce.",
   "tabs": [
     {
-      "id": "kc",
-      "label": "Hrubá mzda"
+      "id": "podil",
+      "label": "% nákladů práce"
     },
     {
-      "id": "procenta",
-      "label": "% průměrné mzdy"
+      "id": "castka",
+      "label": "Zaplacená částka"
     }
   ],
   "aes": [
     {
       "type": "x",
-      "field": "mzda_kc",
-      "label": "Hrubá mzda",
-      "tab": "kc"
-    },
-    {
-      "type": "x",
-      "field": "mzda",
-      "label": "% průměrné mzdy",
-      "tab": "procenta"
+      "field": "mzda_popis",
+      "label": "Hrubá mzda"
     },
     {
       "type": "y",
       "field": "podil",
-      "label": "Celková sazba",
-      "format": "percent"
+      "label": "% nákladů práce",
+      "format": "percent",
+      "tab": "podil"
+    },
+    {
+      "type": "y",
+      "field": "castka",
+      "label": "Zaplacená částka",
+      "format": "number",
+      "unit": "Kč",
+      "tab": "castka"
     },
     {
       "type": "fill",
@@ -44,10 +46,10 @@
       "name": "OECD",
       "dataset": "Taxing Wages",
       "url": "https://www.oecd.org/en/topics/sub-issues/tax-policy/taxing-wages.html",
-      "retrieved": "2026-11-23"
+      "retrieved": "2026-12-02"
     }
   ],
   "data_note": "Náklady práce = hrubá mzda + odvody placené zaměstnavatelem. Počítá se se svobodným pracovníkem bez dětí.",
-  "last_updated": "2026-11-23",
+  "last_updated": "2026-12-02",
   "rows": 21
 }

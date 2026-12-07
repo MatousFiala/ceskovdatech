@@ -1,22 +1,22 @@
-year,mzda,mzda_kc,slozka,podil
-2025,50 %,24 000 Kč,Pojistné zaměstnavatele,0.2526
-2025,50 %,24 000 Kč,Pojistné zaměstnance,0.0867
-2025,50 %,24 000 Kč,Daň z příjmů,0.0333
-2025,67 %,33 000 Kč,Pojistné zaměstnavatele,0.2526
-2025,67 %,33 000 Kč,Pojistné zaměstnance,0.0867
-2025,67 %,33 000 Kč,Daň z příjmů,0.0533
-2025,100 %,49 000 Kč,Pojistné zaměstnavatele,0.2526
-2025,100 %,49 000 Kč,Pojistné zaměstnance,0.0867
-2025,100 %,49 000 Kč,Daň z příjmů,0.0727
-2025,133 %,65 000 Kč,Pojistné zaměstnavatele,0.2526
-2025,133 %,65 000 Kč,Pojistné zaměstnance,0.0867
-2025,133 %,65 000 Kč,Daň z příjmů,0.0825
-2025,167 %,81 000 Kč,Pojistné zaměstnavatele,0.2526
-2025,167 %,81 000 Kč,Pojistné zaměstnance,0.0867
-2025,167 %,81 000 Kč,Daň z příjmů,0.0885
-2025,200 %,97 000 Kč,Pojistné zaměstnavatele,0.2526
-2025,200 %,97 000 Kč,Pojistné zaměstnance,0.0867
-2025,200 %,97 000 Kč,Daň z příjmů,0.0924
-2025,250 %,122 000 Kč,Pojistné zaměstnavatele,0.2526
-2025,250 %,122 000 Kč,Pojistné zaměstnance,0.0867
-2025,250 %,122 000 Kč,Daň z příjmů,0.0963
+year,mzda,mzda_popis,slozka,podil,castka
+2025,50 %,24 000 Kč (50 % PM),Pojistné zaměstnavatele,0.2526,8235
+2025,50 %,24 000 Kč (50 % PM),Pojistné zaměstnance,0.0867,2826
+2025,50 %,24 000 Kč (50 % PM),Daň z příjmů,0.0333,1085
+2025,67 %,33 000 Kč (67 % PM),Pojistné zaměstnavatele,0.2526,11035
+2025,67 %,33 000 Kč (67 % PM),Pojistné zaměstnance,0.0867,3787
+2025,67 %,33 000 Kč (67 % PM),Daň z příjmů,0.0533,2327
+2025,100 %,49 000 Kč (100 % PM),Pojistné zaměstnavatele,0.2526,16470
+2025,100 %,49 000 Kč (100 % PM),Pojistné zaměstnance,0.0867,5653
+2025,100 %,49 000 Kč (100 % PM),Daň z příjmů,0.0727,4739
+2025,133 %,65 000 Kč (133 % PM),Pojistné zaměstnavatele,0.2526,21905
+2025,133 %,65 000 Kč (133 % PM),Pojistné zaměstnance,0.0867,7518
+2025,133 %,65 000 Kč (133 % PM),Daň z příjmů,0.0825,7151
+2025,167 %,81 000 Kč (167 % PM),Pojistné zaměstnavatele,0.2526,27505
+2025,167 %,81 000 Kč (167 % PM),Pojistné zaměstnance,0.0867,9440
+2025,167 %,81 000 Kč (167 % PM),Daň z příjmů,0.0885,9637
+2025,200 %,97 000 Kč (200 % PM),Pojistné zaměstnavatele,0.2526,32941
+2025,200 %,97 000 Kč (200 % PM),Pojistné zaměstnance,0.0867,11305
+2025,200 %,97 000 Kč (200 % PM),Daň z příjmů,0.0924,12049
+2025,250 %,122 000 Kč (250 % PM),Pojistné zaměstnavatele,0.2526,41176
+2025,250 %,122 000 Kč (250 % PM),Pojistné zaměstnance,0.0867,14131
+2025,250 %,122 000 Kč (250 % PM),Daň z příjmů,0.0963,15703
