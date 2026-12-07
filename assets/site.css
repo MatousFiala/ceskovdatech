@@ -167,7 +167,13 @@ a:hover { color: var(--hover); }
   padding-top: 3.5rem; padding-bottom: 19px; /* starts a little below the top of the article */
 }
 .sidenav-back { display: inline-block; margin-bottom: 20px; font-size: 13px; font-weight: 500; text-decoration: none; }
-.sidenav-sections { list-style: none; margin: 0; padding: 0; border-left: 1px solid var(--line); }
+.sidenav-topic { margin: 0 0 4px; font-size: 11px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-muted); }
+.sidenav-articles + .sidenav-topic { margin-top: 18px; }
+.sidenav-articles { list-style: none; margin: 0; padding: 0; }
+.sidenav-articles > li > a { display: block; padding: 4px 0; font-size: 13px; line-height: 1.4; color: var(--text-secondary); text-decoration: none; }
+.sidenav-articles > li > a:hover { color: var(--text-primary); }
+.sidenav-articles > li > a.current { color: var(--text-primary); font-weight: 600; }
+.sidenav-sections { list-style: none; margin: 2px 0 8px; padding: 0; border-left: 1px solid var(--line); }
 .sidenav-sections a {
   display: block; padding: 7px 0 7px 11px; margin-left: -1px;
   border-left: 2px solid transparent;
@@ -191,7 +197,7 @@ a:hover { color: var(--hover); }
   .article-page main > :not(figure, .next-article) { max-width: none; margin-left: 0; }
   .article-page main > figure.chart-card { width: auto; }
   .sidenav { position: static; max-height: none; padding: 0; }
-  .sidenav-sections { display: none; }
+  .sidenav-sections, .sidenav-topic, .sidenav-articles { display: none; }
 }
 
 @media (max-width: 560px) {

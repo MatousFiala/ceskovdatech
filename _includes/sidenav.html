@@ -1,5 +1,18 @@
-{% comment %} Side navigation of an article: back to the topics, and the sections of this article (filled by nav.js) {% endcomment %}
+{% comment %} Side navigation of an article: back to the topics, then every article by topic (in the order of the home page);
+   nav.js adds the sections of the open one. Upcoming articles (status: tbd) are left out {% endcomment %}
+{% assign articles = site.pages | where_exp: "p", "p.path contains 'articles/'" | where_exp: "p", "p.status != 'tbd'" | sort: "order" %}
+{% assign columns = site.topics %}{% if columns == nil or columns.size == 0 %}{% assign columns = articles | map: "topic" | uniq %}{% endif %}
 <nav class="sidenav" aria-label="Obsah">
     <a class="sidenav-back" href="{{ '/#temata' | relative_url }}">← Všechna témata</a>
-    <ul class="sidenav-sections" data-sections></ul>
+    {% for column in columns %}{% for topic in column %}{% assign items = articles | where: "topic", topic %}{% if items.size > 0 %}
+    <p class="sidenav-topic">{{ topic }}</p>
+    <ul class="sidenav-articles">
+        {% for article in items %}
+        <li>
+            <a href="{{ article.url | relative_url }}" class="{% if article.url == page.url %}current{% endif %}"{% if article.url == page.url %} aria-current="page"{% endif %}>{{ article.title }}</a>
+            {% if article.url == page.url %}<ul class="sidenav-sections" data-sections></ul>{% endif %}
+        </li>
+        {% endfor %}
+    </ul>
+    {% endif %}{% endfor %}{% endfor %}
 </nav>
