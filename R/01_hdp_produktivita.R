@@ -83,13 +83,19 @@ write_chart(
 )
 # Srovnání HDP s jinými zeměmi
 srov <- read_csv("./data/wdi_gdp_pc_ppp.csv")
-kody <- enframe(c("Česko" = "CZE", "Polsko" = "POL", "Slovensko" = "SVK", "Německo" = "DEU", "Spojené království" = "GBR", "USA" = "USA", "Čína" = "CHN", "Indie" = "IND", "Norsko" = "NOR", "Ukrajina" = "UKR", "Subsaharská Afrika" = "SSF", "Středoafrická republika" = "CAF", "Vietnam" = "VNM", "Estonsko" = "EST", "Slovinsko" = "SVN", "EU" = "EUU", "Evropa a střední Asie" = "ECS", "Blízký východ a severní Afrika" = "MEA", "Latinská Amerika a Karibik" = "LCN", "Svět" = "WLD"))
+# všechny země a pět souhrnů Světové banky; v grafech jsou na začátku vidět jen země z vychozi_*
+kody <- enframe(c(nazvy_iso3, SSF = "Subsaharská Afrika", EUU = "EU", ECS = "Evropa a střední Asie", MEA = "Blízký východ a severní Afrika",
+                  LCN = "Latinská Amerika a Karibik", WLD = "Svět"), name = "iso3c", value = "name")
+vychozi_hdp <- c("Česko", "Polsko", "Slovensko", "Německo", "Spojené království", "USA", "Čína", "Indie", "Norsko", "Ukrajina",
+                 "Subsaharská Afrika", "Středoafrická republika", "Vietnam", "Estonsko", "Slovinsko", "EU", "Evropa a střední Asie",
+                 "Blízký východ a severní Afrika", "Latinská Amerika a Karibik", "Svět")
+vychozi_hdp_cas <- c("Česko", "Polsko", "Německo", "EU", "USA", "Svět")
 srov_nyni <- srov |> 
-    filter(year == max(srov$year)) |> 
-    inner_join(kody, by = c("iso3c" = "value")) |> 
+    filter(year == max(srov$year), !is.na(gdp_pc_ppp)) |> 
+    inner_join(kody, by = "iso3c") |> 
     mutate(czechia = iso3c == "CZE", gdp_pc_ppp = gdp_pc_ppp*12.07) |> 
     select(country = name, gdp_pc_ppp, czechia) |> 
-    arrange(desc(gdp_pc_ppp))
+    arrange(country, .locale = "cs") # pořadí v nabídce Výběr; sloupce řadí options$sort
 
 write_chart(
     df = srov_nyni,
@@ -106,15 +112,17 @@ write_chart(
                   dataset = "World Development Indicators",
                   url = "https://databank.worldbank.org/source/world-development-indicators",
                   retrieved = format(Sys.Date()))),
+    options = list(sort = "desc", select_default = vychozi_hdp),
     data_note = "Mezinárodní dolary v cenách roku 2021 (Světová banka), pro představu přepočtené na koruny v poměru $1 PPP = 12,07 Kč. Regiony (např. Evropa a střední Asie) jsou souhrny podle členění Světové banky."
 )
 
 # Srovnání HDP s jinými zeměmi
 srov_cas <- srov  |> 
-    inner_join(kody, by = c("iso3c" = "value")) |> 
-    filter(iso3c %in% c("CZE", "POL", "DEU", "EUU", "USA", "WLD")) |>
+    inner_join(kody, by = "iso3c") |> 
+    filter(!is.na(gdp_pc_ppp)) |>
     mutate(gdp_pc_ppp = gdp_pc_ppp*12.07, czechia = iso3c == "CZE") |> 
-    select(country = name, year, gdp_pc_ppp, czechia) 
+    select(country = name, year, gdp_pc_ppp, czechia) |>
+    arrange(country, year, .locale = "cs")
 
 write_chart(
     df = srov_cas,
@@ -132,6 +140,7 @@ write_chart(
                   dataset = "World Development Indicators",
                   url = "https://databank.worldbank.org/source/world-development-indicators",
                   retrieved = format(Sys.Date()))),
+    options = list(select_default = vychozi_hdp_cas),
     data_note = "Mezinárodní dolary v cenách roku 2021 (Světová banka), pro představu přepočtené na koruny v poměru $1 PPP = 12,07 Kč."
 )
 

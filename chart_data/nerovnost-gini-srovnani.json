@@ -25,14 +25,15 @@
       "name": "WID",
       "dataset": "Gini coefficient of post-tax disposable income, bulk download",
       "url": "https://wid.world/data/",
-      "retrieved": "2026-11-23"
+      "retrieved": "2026-12-20"
     }
   ],
-  "data_note": "0 = všichni mají stejně, 100 = veškerý příjem má jeden člověk.",
+  "data_note": "0 = všichni mají stejně, 100 = veškerý příjem má jeden člověk. Evropa a svět jsou počítány jako jeden celek, zahrnují tedy i rozdíly mezi zeměmi.",
   "options": {
     "horizontal": true,
-    "sort": "desc"
+    "sort": "desc",
+    "select_default": ["Česko", "Slovensko", "Polsko", "Maďarsko", "Slovinsko", "Německo", "Švédsko", "USA", "Brazílie", "Evropa", "Svět"]
   },
-  "last_updated": "2026-11-23",
-  "rows": 11
+  "last_updated": "2026-12-20",
+  "rows": 217
 }

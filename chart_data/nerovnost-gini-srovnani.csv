@@ -1,12 +1,218 @@
 year,zeme,gini,cesko
-2023,Česko,27.9,TRUE
-2023,Slovensko,29.1,FALSE
-2023,Polsko,39.5,FALSE
-2023,Maďarsko,35.8,FALSE
-2023,Slovinsko,32.3,FALSE
-2023,Německo,36.5,FALSE
-2023,Švédsko,25.4,FALSE
-2023,USA,46.7,FALSE
-2023,Brazílie,64.7,FALSE
-2023,EU,37.4,FALSE
-2023,Svět,63.6,FALSE
+2023,Afghánistán,49.9,FALSE
+2023,Albánie,39.8,FALSE
+2023,Alžírsko,51.7,FALSE
+2023,Andorra,41.2,FALSE
+2023,Angola,64.6,FALSE
+2023,Anguilla,52.4,FALSE
+2023,Antigua a Barbuda,52.4,FALSE
+2023,Argentina,50,FALSE
+2023,Arménie,44,FALSE
+2023,Aruba,52.4,FALSE
+2023,Austrálie,34.5,FALSE
+2023,Ázerbájdžán,44,FALSE
+2023,Bahamy,60.2,FALSE
+2023,Bahrajn,64.1,FALSE
+2023,Bangladéš,50.8,FALSE
+2023,Barbados,55.4,FALSE
+2023,Belgie,29.8,FALSE
+2023,Belize,57.7,FALSE
+2023,Bělorusko,36.1,FALSE
+2023,Benin,52.5,FALSE
+2023,Bermudy,49.5,FALSE
+2023,Bhútán,48.6,FALSE
+2023,Bolívie,56,FALSE
+2023,Bosna a Hercegovina,40.8,FALSE
+2023,Botswana,60.5,FALSE
+2023,Brazílie,54.3,FALSE
+2023,Britské Panenské ostrovy,52.4,FALSE
+2023,Brunej,37,FALSE
+2023,Bulharsko,46.5,FALSE
+2023,Burkina Faso,53.4,FALSE
+2023,Burundi,52.3,FALSE
+2023,Curaçao,52.4,FALSE
+2023,Čad,51.7,FALSE
+2023,Černá Hora,41.7,FALSE
+2023,Česko,27.3,TRUE
+2023,Čína,50.7,FALSE
+2023,Dánsko,26,FALSE
+2023,Demokratická republika Kongo,59.9,FALSE
+2023,Dominika,52.4,FALSE
+2023,Dominikánská republika,52.2,FALSE
+2023,Džibutsko,57.2,FALSE
+2023,Egypt,53.3,FALSE
+2023,Ekvádor,53.9,FALSE
+2023,Eritrea,48.8,FALSE
+2023,Estonsko,42.4,FALSE
+2023,Eswatini,61.9,FALSE
+2023,Etiopie,49.9,FALSE
+2023,Evropa,37.3,FALSE
+2023,Fidži,50.3,FALSE
+2023,Filipíny,50.8,FALSE
+2023,Finsko,26.4,FALSE
+2023,Francie,29.4,FALSE
+2023,Francouzská Polynésie,49.5,FALSE
+2023,Gabon,52.6,FALSE
+2023,Gambie,56.7,FALSE
+2023,Ghana,57.2,FALSE
+2023,Gibraltar,41.2,FALSE
+2023,Grenada,52.4,FALSE
+2023,Grónsko,49.5,FALSE
+2023,Gruzie,46.1,FALSE
+2023,Guatemala,60.3,FALSE
+2023,Guernsey,41.2,FALSE
+2023,Guinea,48.3,FALSE
+2023,Guinea-Bissau,50.5,FALSE
+2023,Guyana,59.2,FALSE
+2023,Haiti,64.7,FALSE
+2023,Honduras,58.8,FALSE
+2023,Hongkong,51.1,FALSE
+2023,Chile,54.8,FALSE
+2023,Chorvatsko,44.4,FALSE
+2023,Indie,57.5,FALSE
+2023,Indonésie,55.3,FALSE
+2023,Irák,57.9,FALSE
+2023,Írán,53.5,FALSE
+2023,Irsko,35.3,FALSE
+2023,Island,21.2,FALSE
+2023,Itálie,38.7,FALSE
+2023,Izrael,48.4,FALSE
+2023,Jamajka,54.2,FALSE
+2023,Japonsko,39.1,FALSE
+2023,Jemen,66.9,FALSE
+2023,Jersey,41.2,FALSE
+2023,Jihoafrická republika,59.3,FALSE
+2023,Jižní Korea,39.8,FALSE
+2023,Jižní Súdán,60.3,FALSE
+2023,Jordánsko,54.9,FALSE
+2023,Kajmanské ostrovy,52.4,FALSE
+2023,Kambodža,54.1,FALSE
+2023,Kamerun,57.3,FALSE
+2023,Kanada,32.3,FALSE
+2023,Kapverdy,54.2,FALSE
+2023,Karibské Nizozemsko,52.4,FALSE
+2023,Katar,63.5,FALSE
+2023,Kazachstán,46.4,FALSE
+2023,Keňa,53.4,FALSE
+2023,Kiribati,49.5,FALSE
+2023,Kolumbie,60.4,FALSE
+2023,Komory,49.7,FALSE
+2023,Kongo,62.1,FALSE
+2023,Kostarika,55.1,FALSE
+2023,Kuba,46.9,FALSE
+2023,Kuvajt,51.1,FALSE
+2023,Kypr,35.4,FALSE
+2023,Kyrgyzstán,46,FALSE
+2023,Laos,59.2,FALSE
+2023,Lesotho,51.4,FALSE
+2023,Libanon,59.6,FALSE
+2023,Libérie,52.3,FALSE
+2023,Libye,58.9,FALSE
+2023,Lichtenštejnsko,41.2,FALSE
+2023,Litva,40.8,FALSE
+2023,Lotyšsko,41.4,FALSE
+2023,Lucembursko,38.5,FALSE
+2023,Macao,49.1,FALSE
+2023,Madagaskar,54.3,FALSE
+2023,Maďarsko,34.2,FALSE
+2023,Malajsie,43.4,FALSE
+2023,Malawi,54.3,FALSE
+2023,Maledivy,45,FALSE
+2023,Mali,52.8,FALSE
+2023,Malta,36.4,FALSE
+2023,Maroko,58.2,FALSE
+2023,Marshallovy ostrovy,49.5,FALSE
+2023,Mauricius,53,FALSE
+2023,Mauritánie,49.1,FALSE
+2023,Mexiko,62.6,FALSE
+2023,Mikronésie,49.5,FALSE
+2023,Moldavsko,34.4,FALSE
+2023,Monako,41.2,FALSE
+2023,Mongolsko,47.5,FALSE
+2023,Montserrat,52.4,FALSE
+2023,Mosambik,60.5,FALSE
+2023,Myanmar,52.2,FALSE
+2023,Namibie,57.6,FALSE
+2023,Nauru,49.5,FALSE
+2023,Německo,34.4,FALSE
+2023,Nepál,48.6,FALSE
+2023,Niger,52.5,FALSE
+2023,Nigérie,51.8,FALSE
+2023,Nikaragua,57.9,FALSE
+2023,Nizozemsko,27.8,FALSE
+2023,Norsko,26.9,FALSE
+2023,Nová Kaledonie,49.5,FALSE
+2023,Nový Zéland,31.1,FALSE
+2023,Omán,63.5,FALSE
+2023,Ostrov Man,41.2,FALSE
+2023,Pákistán,49.8,FALSE
+2023,Palau,49.5,FALSE
+2023,Palestina,59.3,FALSE
+2023,Panama,59.1,FALSE
+2023,Papua-Nová Guinea,54.3,FALSE
+2023,Paraguay,55.7,FALSE
+2023,Peru,59.9,FALSE
+2023,Pobřeží slonoviny,52.4,FALSE
+2023,Polsko,38.8,FALSE
+2023,Portoriko,52.4,FALSE
+2023,Portugalsko,36.5,FALSE
+2023,Rakousko,31.8,FALSE
+2023,Rovníková Guinea,53.5,FALSE
+2023,Rumunsko,46.3,FALSE
+2023,Rusko,51.6,FALSE
+2023,Rwanda,55.4,FALSE
+2023,Řecko,40.1,FALSE
+2023,Salvador,53,FALSE
+2023,Samoa,49.5,FALSE
+2023,San Marino,41.2,FALSE
+2023,Saúdská Arábie,62.3,FALSE
+2023,Senegal,52.3,FALSE
+2023,Severní Korea,48.2,FALSE
+2023,Severní Makedonie,38.2,FALSE
+2023,Seychely,45.6,FALSE
+2023,Sierra Leone,54.7,FALSE
+2023,Singapur,50.7,FALSE
+2023,Slovensko,28.4,FALSE
+2023,Slovinsko,33.1,FALSE
+2023,Somálsko,57.6,FALSE
+2023,Spojené arabské emiráty,54.1,FALSE
+2023,Spojené království,31.3,FALSE
+2023,Srbsko,45.8,FALSE
+2023,Srí Lanka,56.2,FALSE
+2023,Středoafrická republika,58.9,FALSE
+2023,Súdán,54.6,FALSE
+2023,Surinam,56.4,FALSE
+2023,Svatá Lucie,52.4,FALSE
+2023,Svatý Kryštof a Nevis,52.4,FALSE
+2023,Svatý Martin (nizozemská část),52.4,FALSE
+2023,Svatý Tomáš a Princův ostrov,55.7,FALSE
+2023,Svatý Vincenc a Grenadiny,52.4,FALSE
+2023,Svět,62.1,FALSE
+2023,Sýrie,64.8,FALSE
+2023,Šalamounovy ostrovy,49.5,FALSE
+2023,Španělsko,34.9,FALSE
+2023,Švédsko,27.2,FALSE
+2023,Švýcarsko,28.5,FALSE
+2023,Tádžikistán,50.7,FALSE
+2023,Tanzanie,58.2,FALSE
+2023,Thajsko,57.6,FALSE
+2023,Tchaj-wan,53.2,FALSE
+2023,Togo,54.4,FALSE
+2023,Tonga,50.7,FALSE
+2023,Trinidad a Tobago,54.1,FALSE
+2023,Tunisko,49.3,FALSE
+2023,Turecko,59,FALSE
+2023,Turkmenistán,58.1,FALSE
+2023,Turks a Caicos,52.4,FALSE
+2023,Tuvalu,49.5,FALSE
+2023,Uganda,53.9,FALSE
+2023,Ukrajina,38.3,FALSE
+2023,Uruguay,45.2,FALSE
+2023,USA,46.6,FALSE
+2023,Uzbekistán,48.1,FALSE
+2023,Vanuatu,49.5,FALSE
+2023,Venezuela,61.4,FALSE
+2023,Vietnam,51.8,FALSE
+2023,Východní Timor,46.2,FALSE
+2023,Zambie,59.8,FALSE
+2023,Zimbabwe,64.6,FALSE

@@ -52,27 +52,29 @@ Needs the R packages `tidyverse`, `czso2`, `eurostat`, `WDI`, `statnipokladna` a
 | Chudoba (relativní, s pevnou hranicí), deprivace, náklady na bydlení, nečekané výdaje, vytápění, jídlo, Gini | `R/eurostat.R` | `eurostat_ilc_li02.csv`, `eurostat_ilc_li22b.csv`, `eurostat_ilc_mdsd11.csv`, `eurostat_ilc_lvho07a.csv`, `eurostat_ilc_mdes04.csv`, `eurostat_ilc_mdes01.csv`, `eurostat_ilc_mdes03.csv`, `eurostat_ilc_di12.csv` (Česko a EU27) |
 | Index sociálního vyloučení (obce, SO ORP) | `R/mmr.R`, `R/czso.R` | `mmr_isv.csv` (MMR); váhy: počet obyvatel obcí `czso_OBY01B01.csv` (uložen jen počet obyvatel k 1. 7., od 2016) |
 | Podíl nejbohatšího 1 % na příjmech a majetku | `R/world.R` | `owid_income-share-top-1-before-tax-wid.csv`, `owid_wealth-share-richest-1-percent.csv` (World Inequality Database přes Our World in Data) |
-| Giniho koeficient disponibilních příjmů, srovnání zemí | `R/world.R` | `wid_gini.csv` (hromadné stažení WID, 900 MB, uloží se jen vybrané země, EU a svět) |
+| Giniho koeficient disponibilních příjmů, srovnání zemí | `R/world.R` | `wid_gini.csv` (hromadné stažení WID, 1 GB, uloží se jen Giniho koeficient všech zemí, Evropy a světa) |
 | Čisté jmění domácností podle kvintilů (HFCS) | `R/czso.R` | `czso_hfcs_jmeni_kvintily.csv` (tab. 12 publikace Finanční situace domácností, Excel) |
 | Pacienti ambulantní psychiatrie | `R/uzis.R` | `uzis_ambulantni_psychiatrie.csv` (ÚZIS, NZIP) |
 | Srovnání (ne)zaměstnanosti v EU | `R/eurostat.R` | `eurostat_une_rt_a.csv`, `eurostat_lfsi_emp_a.csv` |
 | Průměrná a mediánová mzda | `R/czso.R` | `czso_ZAMG08.csv` |
 | Mediánová mzda podle krajů | `R/czso.R` | `czso_WREG0404.csv` |
 | Distribuce mezd | — | TODO: no machine-readable source found yet |
-| Výdaje a příjmy vládního sektoru (% HDP), srovnání zemí | `R/eurostat.R`, `R/world.R` | `eurostat_gov_10a_main.csv` (všechny země); USA, Spojené království a svět z `imf_datamapper.csv` (MMF Fiscal Monitor; svět = průměr vážený HDP v USD, `NGDPD`) |
+| Výdaje a příjmy vládního sektoru (% HDP), srovnání zemí | `R/eurostat.R`, `R/world.R` | `eurostat_gov_10a_main.csv` (evropské země a EU); ostatní země a svět z `imf_datamapper.csv` (MMF Fiscal Monitor; svět = průměr vážený HDP v USD, `NGDPD`) |
 | Příjmy, výdaje a schodek státního rozpočtu, kategorie příjmů a výdajů | `R/monitor.R` | `monitor_sr.csv` (Monitor státní pokladny, 2010+, jen kapitoly státního rozpočtu, součty podle seskupení položek a skupin paragrafů) |
 | Saldo státního rozpočtu (% HDP) | `R/monitor.R`, `R/eurostat.R` | `monitor_sr.csv`; nominální HDP z `eurostat_gov_10dd_edpt1_cz.csv` (`B1GQ`) |
 | Dluh vládního sektoru (Kč, % HDP), projekce, srovnání zemí | `R/eurostat.R`, `R/world.R` | `eurostat_gov_10dd_edpt1.csv`; projekce `imf_weo_cze.csv` (MMF WEO, SDMX API; i inflace `PCPIPCH` pro reálný dluh v letech projekce); země mimo EU a Norsko z `imf_datamapper.csv` (`GGXWDG_NGDP`) |
-| Výběr daní podle druhu, skladba daní ve srovnání zemí | `R/world.R` | `oecd_revenue_statistics.csv` (OECD Global Revenue Statistics, SDMX API; vybrané druhy daní, Česko, srovnávané země a průměr OECD) |
+| Výběr daní podle druhu, skladba daní ve srovnání zemí | `R/world.R` | `oecd_revenue_statistics.csv` (OECD Global Revenue Statistics, SDMX API; vybrané druhy daní, všechny členské země a průměr OECD) |
 | Skladba výdajů vládního sektoru ve srovnání zemí | `R/world.R` | `oecd_cofog.csv` (OECD National Accounts, Table 11: výdaje podle funkcí COFOG, oddíly a celkem), `oecd_hdp.csv` (nominální HDP); všechny členské země OECD (pro průměr OECD) a EU27 |
-| Zdanění práce podle výše mzdy, ve srovnání zemí a od roku 2000 | `R/world.R` | `oecd_taxing_wages.csv` (OECD Taxing Wages, rozklad daňového klínu, poslední rok: 50–250 % průměrné mzdy, svobodný bez dětí, země jako daně a průměr OECD), `oecd_taxing_wages_cz.csv` (Česko od 2000, svobodný bez dětí, 67–167 % průměrné mzdy) |
+| Zdanění práce podle výše mzdy, ve srovnání zemí a od roku 2000 | `R/world.R` | `oecd_taxing_wages.csv` (OECD Taxing Wages, rozklad daňového klínu, poslední rok: 50–250 % průměrné mzdy, svobodný bez dětí, všechny členské země a průměr OECD), `oecd_taxing_wages_cz.csv` (Česko od 2000, svobodný bez dětí, 67–167 % průměrné mzdy) |
 | Inflace před rokem 1997 (ceny roku 2020 u daní) | `R/world.R` | `wdi_inflace_cz.csv` (Světová banka, FP.CPI.TOTL.ZG); od 1997 `czso_CEN0101H.csv` |
 | Nájemné (ČR, SO ORP, kraje, vůči mzdám) | `R/mf.R`, `R/czso.R` | `mf_cenova_mapa_najemneho.csv` (cenová mapa nájemného MF, všechna čtvrtletní vydání od 02/2019; Kč/m² za obce, ve městech s ORP a v Praze za katastrální území), `mf_cenova_mapa_uzemi.csv` (názvy a kraje jednotek), `mf_cenova_mapa_vymery.csv` (medián výměry nájemních bytů podle kraje a velikosti); váhy: `czso_sldb2021_obyvatele_zsj_dil.csv` + `czso_cis_zsj_dil.csv` (obyvatelé katastrálních území ze Sčítání 2021), `czso_OBY01B01.csv` (obyvatelé obcí); `czso_cis_obec_orp.csv`; před rokem 2019 (graf ČR): `czso_cpi_najemne.csv` (index spotřebitelských cen „Nájemné z bytu“, CEN0101B + CEN0101A, 2015 = 100) |
 | Ceny bytů (ČR, okresy, kraje, vůči mzdám) | `R/czso.R` | `czso_CEN0402.csv` (kupní ceny ČÚZK, od 2019), `czso_CEN0403.csv` (index MF z daňových přiznání, 2005–2019, navázaný na rok 2019); byt 54 m² (typický 2+kk); mzdy `czso_ZAMG08.csv`, `czso_WREG0404.csv` |
-| Nájemné a ceny v evropských městech | `R/deloitte.R` | `deloitte_property_index.csv` (ručně opsané z PDF Deloitte Property Index 2026, údaje za 2025), `cnb_kurz_eur.csv` (průměrný kurz CZK/EUR ČNB za rok údajů, přepočet nájemného na Kč) |
+| Nájemné a ceny v evropských městech | `R/deloitte.R` | `deloitte_property_index.csv` (ručně opsané z PDF Deloitte Property Index 2026, údaje za 2025; všechna města s cenou, počtem mezd i nájemným), `cnb_kurz_eur.csv` (průměrný kurz CZK/EUR ČNB za rok údajů, přepočet nájemného na Kč) |
 | Dokončené byty (od 1948) | `R/czso.R` | do 1989 `czso_byty_dokoncene_1948.csv` (retrospektivní tabulka ČSÚ 1948–2012, Excel), od 1990 `czso_STA09A.csv`; obyvatelé `czso_WOBYG.csv` |
 | Dokončené byty za 10 let podle SO ORP | `R/czso.R` | `czso_STAV799.csv` (dokončené byty v obcích, od 2002), `czso_OBY01B01.csv`, `czso_cis_obec_orp.csv` |
 | Vlastnictví bytů (Sčítání 1980–2021), stáří bytů | `R/czso.R` | `czso_SLD054.csv`, `czso_sldb2021_obybyty_obdobi_druhdomu.csv` |
+
+Country comparisons hold every country the source has (the OECD charts: all members). The countries shown at first are set in the chart scripts by the vectors `vychozi_*`, passed as `options$select_default`; the reader adds others in the "Výběr" menu. Czech country names come from `R/zeme.csv` (ISO codes and names from Unicode CLDR, a few adjusted), read by `R/utils.R`.
 
 Notes:
 - `czso2` workarounds: `czso_download_dataset()` currently saves metadata instead of data, so full datasets are read straight from `data.csu.gov.cz/opendata/sady/{ID}/distribuce/csv`; `czso_get_table()` is only reliable with `format = "CSV"`.

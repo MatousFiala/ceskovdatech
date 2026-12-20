@@ -17,11 +17,12 @@ imf_source <- other_source("MMF", "Fiscal Monitor and World Economic Outlook (Da
 imf <- read_csv("./data/imf_datamapper.csv")
 rok_srovnani <- 2025 # poslední rok se skutečnými údaji Eurostatu
 
-# Země ve srovnání: sousedé, Francie, Spojené království, severské země, EU, USA a svět.
-# Evropské země a EU z Eurostatu, ostatní z MMF.
-zeme_eurostat <- c(CZ = "Česko", DE = "Německo", AT = "Rakousko", SK = "Slovensko", PL = "Polsko", FR = "Francie",
-                   SE = "Švédsko", DK = "Dánsko", FI = "Finsko", NO = "Norsko", EU27_2020 = "EU")
-zeme_imf <- c(GBR = "Spojené království", USA = "USA", WEOWORLD = "Svět")
+# Srovnání obsahují všechny země: ty, které má Eurostat, a EU z Eurostatu, ostatní z MMF.
+zeme_eurostat <- c(nazvy_iso2, EL = "Řecko", EU27_2020 = "EU") # Eurostat značí Řecko EL
+zeme_imf <- c(nazvy_iso3, UVK = "Kosovo", WBG = "Palestina", WEOWORLD = "Svět") # vlastní kódy MMF
+# Na začátku jsou vidět: sousedé, Francie, Spojené království, severské země, EU, USA a svět
+vychozi_zeme <- c("Česko", "Německo", "Rakousko", "Slovensko", "Polsko", "Francie", "Švédsko", "Dánsko", "Finsko", "Norsko", "EU",
+                  "Spojené království", "USA", "Svět")
 
 # ---------- (1) Velikost vládního sektoru: výdaje a příjmy, % HDP ----------
 vladni <- read_csv("./data/eurostat_gov_10a_main.csv") |> filter(!is.na(values))
@@ -59,12 +60,14 @@ svet_vydaje <- imf |>
 srovnani_vydaje <- bind_rows(
     vladni |> filter(na_item == "TE", time == rok_srovnani, geo %in% names(zeme_eurostat)) |>
         transmute(zeme = zeme_eurostat[geo], vydaje = values / 100),
-    imf |> filter(ukazatel == "G_X_G01_GDP_PT", rok == rok_srovnani, kod %in% c("GBR", "USA")) |>
+    imf |> filter(ukazatel == "G_X_G01_GDP_PT", rok == rok_srovnani, kod %in% names(zeme_imf), !is.na(hodnota)) |>
         transmute(zeme = zeme_imf[kod], vydaje = round(hodnota / 100, 3)),
     mutate(svet_vydaje, zeme = "Svět")
 ) |>
+    distinct(zeme, .keep_all = TRUE) |> # Eurostat má přednost před MMF
+    arrange(zeme, .locale = "cs") |>
     mutate(year = rok_srovnani, cesko = zeme == "Česko")
-stopifnot(nrow(srovnani_vydaje) == length(zeme_eurostat) + length(zeme_imf), !anyNA(srovnani_vydaje))
+stopifnot(!anyNA(srovnani_vydaje))
 
 write_chart(
     df = srovnani_vydaje,
@@ -78,8 +81,8 @@ write_chart(
         list(type = "highlight", field = "cesko")
     ),
     source = list(eurostat_source("gov_10a_main", "Government revenue, expenditure and main aggregates"), imf_source),
-    options = list(horizontal = TRUE, sort = "desc"),
-    data_note = "Evropské země a EU z dat Eurostatu, Spojené království a USA z dat MMF. Svět: průměr z dat MMF vážený podle HDP." # str_glue("Celkové výdaje vládního sektoru v roce {rok_srovnani}. Evropské země a EU: Eurostat; Spojené království a USA: MMF (Fiscal Monitor, část hodnot jsou odhady MMF). Svět: průměr zemí z Fiscal Monitoru vážený HDP v amerických dolarech.")
+    options = list(horizontal = TRUE, sort = "desc", select_default = vychozi_zeme),
+    data_note = "Země EU, EU jako celek, Norsko, Island a Švýcarsko z dat Eurostatu, ostatní z dat MMF (zčásti odhady). Svět: průměr z dat MMF vážený podle HDP." # str_glue("Celkové výdaje vládního sektoru v roce {rok_srovnani}. Evropské země a EU: Eurostat; Spojené království a USA: MMF (Fiscal Monitor, část hodnot jsou odhady MMF). Svět: průměr zemí z Fiscal Monitoru vážený HDP v amerických dolarech.")
 )
 
 # ---------- Státní rozpočet podle Monitoru (3–5) ----------
@@ -298,16 +301,16 @@ write_chart(
 )
 
 # (5c) Mezinárodní srovnání skladby výdajů celého vládního sektoru podle funkcí (COFOG), % výdajů a % HDP; obdoba srovnání
-# skladby daní (08_dane.R), stejné země, navíc EU27 a průměr OECD. Kategorie zhruba odpovídají skupinám v (5)
+# skladby daní (08_dane.R): členové OECD, navíc EU27 a průměr OECD. Kategorie zhruba odpovídají skupinám v (5)
 oblasti_cofog <- c(GF10 = "Důchody a sociální transfery", GF07 = "Zdravotnictví", GF09 = "Vzdělávání", GF04 = "Hospodářství a doprava",
             GF01 = "Veřejná správa", GF02 = "Bezpečnost státu", GF03 = "Bezpečnost státu",
             GF05 = "Ostatní", GF06 = "Ostatní", GF08 = "Ostatní")
-zeme_vydaje <- c(CZE = "Česko", DEU = "Německo", AUT = "Rakousko", SVK = "Slovensko", POL = "Polsko", FRA = "Francie",
-                 GBR = "Spojené království", SWE = "Švédsko", DNK = "Dánsko", FIN = "Finsko", NOR = "Norsko", USA = "USA",
-                 EST = "Estonsko", EU27_2020 = "EU", OECD = "Průměr OECD")
+zeme_vydaje <- c(nazvy_iso3, EU27_2020 = "EU", OECD = "Průměr OECD")
+vychozi_vydaje <- c("Česko", "Německo", "Rakousko", "Slovensko", "Polsko", "Francie", "Spojené království", "Švédsko", "Dánsko",
+                    "Finsko", "Norsko", "USA", "Estonsko", "EU", "Průměr OECD")
 cofog <- read_csv("./data/oecd_cofog.csv")
-rok_cofog <- cofog |> filter(funkce == "_T", kod %in% names(zeme_vydaje)) |> summarise(rok = max(rok), .by = kod) |>
-    pull(rok) |> min() # poslední rok se všemi zobrazenými zeměmi
+rok_cofog <- cofog |> filter(funkce == "_T", zeme_vydaje[kod] %in% vychozi_vydaje) |> summarise(rok = max(rok), .by = kod) |>
+    pull(rok) |> min() # poslední rok se všemi zeměmi výchozího výběru; země, které ho nemají, v grafu chybí
 # podíly všech zemí v data/oecd_cofog.csv (členové OECD a EU27) v daném roce
 vydaje_zemi <- cofog |>
     filter(rok == rok_cofog) |>
@@ -328,7 +331,7 @@ skladba_vydaju <- vydaje_zemi |>
     # země seřazené podle podílu důchodů a sociálních transferů (sociální ochrany) na výdajích, nejvyšší nahoře
     mutate(zeme = fct_reorder(zeme, if_else(oblast == "Důchody a sociální transfery", -podil, NA), .fun = \(v) min(v, na.rm = TRUE))) |>
     arrange(zeme, oblast)
-stopifnot(n_distinct(skladba_vydaju$zeme) == length(zeme_vydaje), !anyNA(skladba_vydaju))
+stopifnot(all(vychozi_vydaje %in% skladba_vydaju$zeme), !anyNA(skladba_vydaju))
 
 write_chart(
     df = skladba_vydaju,
@@ -348,7 +351,7 @@ write_chart(
                                "https://data-explorer.oecd.org/?df[ds]=dsDisseminateFinalDMZ&df[id]=DSD_NASEC10%40DF_TABLE11&df[ag]=OECD.SDD.NAD"),
                   other_source("OECD", "Gross domestic product (Table 1)",
                                "https://data-explorer.oecd.org/?df[ds]=dsDisseminateFinalDMZ&df[id]=DSD_NAMAIN10%40DF_TABLE1_EXPENDITURE&df[ag]=OECD.SDD.NAD")),
-    options = list(horizontal = TRUE, facet = TRUE),
+    options = list(horizontal = TRUE, facet = TRUE, select_default = vychozi_vydaje),
     data_note = str_glue("Výdaje celého veřejného sektoru (stát, kraje, obce, zdravotní pojišťovny a další) podle mezinárodní klasifikace COFOG, proto se skladba liší od státního rozpočtu. Důchody a sociální transfery zahrnují i sociální služby a dávky krajů a obcí (např. domovy pro seniory). Veřejná správa zahrnuje i úroky z dluhu. Bezpečnost státu: armáda, policie, hasiči, soudy, vězeňství. Ostatní: životní prostředí, bydlení, kultura a sport. EU: souhrn 27 členských zemí. Průměr OECD: nevážený průměr {length(clenove_oecd)} z 38 členských zemí OECD, které mají data za rok {rok_cofog}.") # návrh
 )
 
@@ -394,26 +397,24 @@ write_chart(
     data_note = "Skutečnost z dat Eurostatu, projekce MMF. Reálné částky jsou přepočtené na ceny roku 2020 (inflace podle ČSÚ, před rokem 1997 podle Světové banky, v letech projekce odhad MMF)." # str_glue("Hrubý (maastrichtský) dluh vládního sektoru: stát, kraje a obce, zdravotní pojišťovny. Státní dluh v užším smyslu (dluh státního rozpočtu) je o něco nižší. Do roku {rok_dluh} Eurostat, poté projekce MMF (World Economic Outlook, říjen 2026).")
 )
 
-# ---------- (7) Srovnání dluhu, % HDP: stejné země jako (2) + nejvyšší a nejnižší dluh v OECD ----------
+# ---------- (7) Srovnání dluhu, % HDP: všechny země; výchozí výběr jako (2) + nejvyšší a nejnižší dluh v OECD ----------
 oecd <- c("AUS", "AUT", "BEL", "CAN", "CHL", "COL", "CRI", "CZE", "DNK", "EST", "FIN", "FRA", "DEU", "GRC", "HUN", "ISL",
           "IRL", "ISR", "ITA", "JPN", "KOR", "LVA", "LTU", "LUX", "MEX", "NLD", "NZL", "NOR", "POL", "PRT", "SVK", "SVN",
           "ESP", "SWE", "CHE", "TUR", "GBR", "USA")
-nazvy_extremu <- c(JPN = "Japonsko", GRC = "Řecko", ITA = "Itálie", TUR = "Turecko", EST = "Estonsko", LUX = "Lucembursko")
 imf_dluh <- filter(imf, ukazatel == "GGXWDG_NGDP")
 extremy <- imf_dluh |>
     filter(rok == rok_srovnani, kod %in% oecd) |>
     filter(hodnota %in% range(hodnota)) |>
     pull(kod)
-stopifnot("Nový extrém v OECD: doplň jeho název do nazvy_extremu" = all(extremy %in% names(nazvy_extremu)))
-# Norsko v tabulce dluhu Eurostatu (EDP) není, bere se z MMF
-zeme_eurostat_dluh <- zeme_eurostat[names(zeme_eurostat) != "NO"]
-zeme_imf_dluh <- c(NOR = "Norsko", zeme_imf, nazvy_extremu[extremy])
+vychozi_dluh <- union(vychozi_zeme, unname(nazvy_iso3[extremy]))
+# Tabulka dluhu Eurostatu (EDP) má jen země EU, ostatní (i Norsko) se berou z MMF
 
 dluh_zemi <- bind_rows(
-    dluh_eu |> filter(unit == "PC_GDP", geo %in% names(zeme_eurostat_dluh)) |>
-        transmute(zeme = zeme_eurostat_dluh[geo], rok = time, dluh = values),
-    imf_dluh |> filter(kod %in% names(zeme_imf_dluh), rok <= rok_srovnani) |>
-        transmute(zeme = zeme_imf_dluh[kod], rok, dluh = hodnota)
+    dluh_eu |> filter(unit == "PC_GDP", geo %in% names(zeme_eurostat)) |>
+        transmute(zeme = zeme_eurostat[geo], rok = time, dluh = values),
+    imf_dluh |> filter(kod %in% names(zeme_imf), rok <= rok_srovnani) |>
+        transmute(zeme = zeme_imf[kod], rok, dluh = hodnota) |>
+        filter(!zeme %in% zeme_eurostat[unique(dluh_eu$geo)]) # celá řada z jednoho zdroje
 )
 # (7+8) Výše dluhu v posledním roce (% HDP) a jeho změna za posledních 5 let dat (p. b.), jeden graf se dvěma záložkami
 rok_rust <- rok_srovnani - 5
@@ -423,8 +424,10 @@ srovnani_dluh <- dluh_zemi |>
     transmute(zeme, year = rok_srovnani,
               dluh = round(.data[[str_c("r", rok_srovnani)]] / 100, 3),
               zmena = round((.data[[str_c("r", rok_srovnani)]] - .data[[str_c("r", rok_rust)]]) / 100, 3),
-              cesko = zeme == "Česko")
-stopifnot(nrow(srovnani_dluh) == length(zeme_eurostat_dluh) + length(zeme_imf_dluh), !anyNA(srovnani_dluh))
+              cesko = zeme == "Česko") |>
+    drop_na() |> # země bez jednoho z obou roků
+    arrange(zeme, .locale = "cs")
+stopifnot(!anyDuplicated(srovnani_dluh$zeme))
 
 write_chart(
     df = srovnani_dluh,
@@ -440,7 +443,7 @@ write_chart(
         list(type = "highlight", field = "cesko")
     ),
     source = list(eurostat_source("gov_10dd_edpt1", "Government deficit/surplus, debt and associated data"), imf_source),
-    options = list(horizontal = TRUE, sort = "desc",
+    options = list(horizontal = TRUE, sort = "desc", select_default = vychozi_dluh,
                    annotations = list(list(y = 0.6, tab = "dluh", label = "Maastrichtské kritérium (60 % HDP)"))),
-    data_note = str_glue("Evropské země a EU z dat Eurostatu, ostatní z dat MMF. Svět: průměr z dat MMF vážený podle HDP. Změna: rozdíl podílu dluhu na HDP mezi lety {rok_rust} a {rok_srovnani} v procentních bodech.") # str_glue("Hrubý dluh vládního sektoru v roce {rok_srovnani}. Evropské země (bez Norska) a EU: Eurostat; ostatní: MMF (World Economic Outlook, část hodnot jsou odhady MMF; svět je průměr vážený HDP).")
+    data_note = str_glue("Země EU a EU jako celek z dat Eurostatu, ostatní z dat MMF (zčásti odhady). Svět: průměr z dat MMF vážený podle HDP. Změna: rozdíl podílu dluhu na HDP mezi lety {rok_rust} a {rok_srovnani} v procentních bodech.") # str_glue("Hrubý dluh vládního sektoru v roce {rok_srovnani}. Evropské země (bez Norska) a EU: Eurostat; ostatní: MMF (World Economic Outlook, část hodnot jsou odhady MMF; svět je průměr vážený HDP).")
 )

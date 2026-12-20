@@ -33,10 +33,13 @@
       "name": "Světová banka",
       "dataset": "World Development Indicators",
       "url": "https://databank.worldbank.org/source/world-development-indicators",
-      "retrieved": "2026-11-23"
+      "retrieved": "2026-12-20"
     }
   ],
   "data_note": "Mezinárodní dolary v cenách roku 2021 (Světová banka), pro představu přepočtené na koruny v poměru $1 PPP = 12,07 Kč.",
-  "last_updated": "2026-11-23",
-  "rows": 216
+  "options": {
+    "select_default": ["Česko", "Polsko", "Německo", "EU", "USA", "Svět"]
+  },
+  "last_updated": "2026-12-20",
+  "rows": 7202
 }

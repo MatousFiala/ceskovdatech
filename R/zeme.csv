@@ -1,0 +1,241 @@
+iso2,iso3,nazev
+AF,AFG,Afghánistán
+AX,ALA,Ålandy
+AL,ALB,Albánie
+DZ,DZA,Alžírsko
+AS,ASM,Americká Samoa
+VI,VIR,Americké Panenské ostrovy
+AD,AND,Andorra
+AO,AGO,Angola
+AI,AIA,Anguilla
+AG,ATG,Antigua a Barbuda
+AR,ARG,Argentina
+AM,ARM,Arménie
+AW,ABW,Aruba
+AU,AUS,Austrálie
+AZ,AZE,Ázerbájdžán
+BS,BHS,Bahamy
+BH,BHR,Bahrajn
+BD,BGD,Bangladéš
+BB,BRB,Barbados
+BE,BEL,Belgie
+BZ,BLZ,Belize
+BY,BLR,Bělorusko
+BJ,BEN,Benin
+BM,BMU,Bermudy
+BT,BTN,Bhútán
+BO,BOL,Bolívie
+BA,BIH,Bosna a Hercegovina
+BW,BWA,Botswana
+BR,BRA,Brazílie
+VG,VGB,Britské Panenské ostrovy
+BN,BRN,Brunej
+BG,BGR,Bulharsko
+BF,BFA,Burkina Faso
+BI,BDI,Burundi
+CK,COK,Cookovy ostrovy
+CW,CUW,Curaçao
+TD,TCD,Čad
+ME,MNE,Černá Hora
+CZ,CZE,Česko
+CN,CHN,Čína
+DK,DNK,Dánsko
+CD,COD,Demokratická republika Kongo
+DM,DMA,Dominika
+DO,DOM,Dominikánská republika
+DJ,DJI,Džibutsko
+EG,EGY,Egypt
+EC,ECU,Ekvádor
+ER,ERI,Eritrea
+EE,EST,Estonsko
+SZ,SWZ,Eswatini
+ET,ETH,Etiopie
+FO,FRO,Faerské ostrovy
+FK,FLK,Falklandské ostrovy
+FJ,FJI,Fidži
+PH,PHL,Filipíny
+FI,FIN,Finsko
+FR,FRA,Francie
+GF,GUF,Francouzská Guyana
+PF,PYF,Francouzská Polynésie
+GA,GAB,Gabon
+GM,GMB,Gambie
+GH,GHA,Ghana
+GI,GIB,Gibraltar
+GD,GRD,Grenada
+GL,GRL,Grónsko
+GE,GEO,Gruzie
+GP,GLP,Guadeloupe
+GU,GUM,Guam
+GT,GTM,Guatemala
+GG,GGY,Guernsey
+GN,GIN,Guinea
+GW,GNB,Guinea-Bissau
+GY,GUY,Guyana
+HT,HTI,Haiti
+HN,HND,Honduras
+HK,HKG,Hongkong
+CL,CHL,Chile
+HR,HRV,Chorvatsko
+IN,IND,Indie
+ID,IDN,Indonésie
+IQ,IRQ,Irák
+IR,IRN,Írán
+IE,IRL,Irsko
+IS,ISL,Island
+IT,ITA,Itálie
+IL,ISR,Izrael
+JM,JAM,Jamajka
+JP,JPN,Japonsko
+YE,YEM,Jemen
+JE,JEY,Jersey
+ZA,ZAF,Jihoafrická republika
+KR,KOR,Jižní Korea
+SS,SSD,Jižní Súdán
+JO,JOR,Jordánsko
+KY,CYM,Kajmanské ostrovy
+KH,KHM,Kambodža
+CM,CMR,Kamerun
+CA,CAN,Kanada
+CV,CPV,Kapverdy
+BQ,BES,Karibské Nizozemsko
+QA,QAT,Katar
+KZ,KAZ,Kazachstán
+KE,KEN,Keňa
+KI,KIR,Kiribati
+CO,COL,Kolumbie
+KM,COM,Komory
+CG,COG,Kongo
+XK,XKX,Kosovo
+CR,CRI,Kostarika
+CU,CUB,Kuba
+KW,KWT,Kuvajt
+CY,CYP,Kypr
+KG,KGZ,Kyrgyzstán
+LA,LAO,Laos
+LS,LSO,Lesotho
+LB,LBN,Libanon
+LR,LBR,Libérie
+LY,LBY,Libye
+LI,LIE,Lichtenštejnsko
+LT,LTU,Litva
+LV,LVA,Lotyšsko
+LU,LUX,Lucembursko
+MO,MAC,Macao
+MG,MDG,Madagaskar
+HU,HUN,Maďarsko
+MY,MYS,Malajsie
+MW,MWI,Malawi
+MV,MDV,Maledivy
+ML,MLI,Mali
+MT,MLT,Malta
+MA,MAR,Maroko
+MH,MHL,Marshallovy ostrovy
+MQ,MTQ,Martinik
+MU,MUS,Mauricius
+MR,MRT,Mauritánie
+YT,MYT,Mayotte
+MX,MEX,Mexiko
+FM,FSM,Mikronésie
+MD,MDA,Moldavsko
+MC,MCO,Monako
+MN,MNG,Mongolsko
+MS,MSR,Montserrat
+MZ,MOZ,Mosambik
+MM,MMR,Myanmar
+NA,NAM,Namibie
+NR,NRU,Nauru
+DE,DEU,Německo
+NP,NPL,Nepál
+NE,NER,Niger
+NG,NGA,Nigérie
+NI,NIC,Nikaragua
+NU,NIU,Niue
+NL,NLD,Nizozemsko
+NF,NFK,Norfolk
+NO,NOR,Norsko
+NC,NCL,Nová Kaledonie
+NZ,NZL,Nový Zéland
+OM,OMN,Omán
+IM,IMN,Ostrov Man
+PK,PAK,Pákistán
+PW,PLW,Palau
+PS,PSE,Palestina
+PA,PAN,Panama
+PG,PNG,Papua-Nová Guinea
+PY,PRY,Paraguay
+PE,PER,Peru
+CI,CIV,Pobřeží slonoviny
+PL,POL,Polsko
+PR,PRI,Portoriko
+PT,PRT,Portugalsko
+AT,AUT,Rakousko
+RE,REU,Réunion
+GQ,GNQ,Rovníková Guinea
+RO,ROU,Rumunsko
+RU,RUS,Rusko
+RW,RWA,Rwanda
+GR,GRC,Řecko
+PM,SPM,Saint-Pierre a Miquelon
+SV,SLV,Salvador
+WS,WSM,Samoa
+SM,SMR,San Marino
+SA,SAU,Saúdská Arábie
+SN,SEN,Senegal
+KP,PRK,Severní Korea
+MK,MKD,Severní Makedonie
+MP,MNP,Severní Mariany
+SC,SYC,Seychely
+SL,SLE,Sierra Leone
+SG,SGP,Singapur
+SK,SVK,Slovensko
+SI,SVN,Slovinsko
+SO,SOM,Somálsko
+AE,ARE,Spojené arabské emiráty
+GB,GBR,Spojené království
+RS,SRB,Srbsko
+LK,LKA,Srí Lanka
+CF,CAF,Středoafrická republika
+SD,SDN,Súdán
+SR,SUR,Surinam
+SH,SHN,Svatá Helena
+LC,LCA,Svatá Lucie
+BL,BLM,Svatý Bartoloměj
+KN,KNA,Svatý Kryštof a Nevis
+MF,MAF,Svatý Martin (francouzská část)
+SX,SXM,Svatý Martin (nizozemská část)
+ST,STP,Svatý Tomáš a Princův ostrov
+VC,VCT,Svatý Vincenc a Grenadiny
+SY,SYR,Sýrie
+SB,SLB,Šalamounovy ostrovy
+ES,ESP,Španělsko
+SJ,SJM,Špicberky a Jan Mayen
+SE,SWE,Švédsko
+CH,CHE,Švýcarsko
+TJ,TJK,Tádžikistán
+TZ,TZA,Tanzanie
+TH,THA,Thajsko
+TW,TWN,Tchaj-wan
+TG,TGO,Togo
+TK,TKL,Tokelau
+TO,TON,Tonga
+TT,TTO,Trinidad a Tobago
+TN,TUN,Tunisko
+TR,TUR,Turecko
+TM,TKM,Turkmenistán
+TC,TCA,Turks a Caicos
+TV,TUV,Tuvalu
+UG,UGA,Uganda
+UA,UKR,Ukrajina
+UY,URY,Uruguay
+US,USA,USA
+UZ,UZB,Uzbekistán
+VU,VUT,Vanuatu
+VA,VAT,Vatikán
+VE,VEN,Venezuela
+VN,VNM,Vietnam
+TL,TLS,Východní Timor
+WF,WLF,Wallis a Futuna
+ZM,ZMB,Zambie
+EH,ESH,Západní Sahara
+ZW,ZWE,Zimbabwe

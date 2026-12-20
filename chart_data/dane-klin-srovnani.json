@@ -52,7 +52,7 @@
       "name": "OECD",
       "dataset": "Taxing Wages",
       "url": "https://www.oecd.org/en/topics/sub-issues/tax-policy/taxing-wages.html",
-      "retrieved": "2026-12-02"
+      "retrieved": "2026-12-20"
     }
   ],
   "data_note": "Náklady práce = hrubá mzda + odvody placené zaměstnavatelem. Počítá se se svobodným pracovníkem bez dětí. Průměr OECD: nevážený průměr členských zemí. Německo: kvůli stropu odvodů je mzda ve výši 250 % průměru zdaněna méně než průměrná mzda, proto bod leží mimo čáru.",
@@ -61,8 +61,9 @@
     "sort_by": "50 %",
     "colour_scheme": "blues",
     "facet": true,
-    "facet_scale": "shared"
+    "facet_scale": "shared",
+    "select_default": ["Česko", "Německo", "Rakousko", "Slovensko", "Polsko", "Francie", "Spojené království", "Švédsko", "Dánsko", "Finsko", "Norsko", "USA", "Estonsko", "Průměr OECD"]
   },
-  "last_updated": "2026-12-02",
-  "rows": 56
+  "last_updated": "2026-12-20",
+  "rows": 156
 }

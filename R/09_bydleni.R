@@ -227,9 +227,13 @@ eu_prumer <- deloitte_vse |>
     summarise(across(c(najem_podil, najem_kc), mean), n = n()) |>
     mutate(mesto = "Průměr hlavních měst EU", zeme = "")
 deloitte <- deloitte_vse |>
-    filter(vyber) |>
     bind_rows(eu_prumer) |>
+    arrange(mesto, .locale = "cs") |>
     mutate(najem_byt = najem_kc * plocha, cesko = zeme %in% "Česko") # měsíční nájemné bytu 54 m² v Kč
+# Města vidět na začátku: česká, sousedé, velké metropole a krajní hodnoty (nejdražší nájmy v Dublinu a Amsterdamu,
+# nejdostupnější vlastní bydlení v Turíně); ostatní v nabídce Výběr
+vychozi_mesta <- c("Praha", "Brno", "Ostrava", "Bratislava", "Varšava", "Budapešť", "Berlín", "Mnichov", "Amsterdam", "Dublin",
+                   "Kodaň", "Atény", "Turín", "Průměr hlavních měst EU")
 deloitte_note <- str_glue("Deloitte Property Index z údajů národních kanceláří Deloitte. Průměrné nabídkové nájemné za m², přepočtené z eur na koruny kurzem {format(round(kurz$czk_eur[kurz$rok == max(deloitte_vse$rok)], 2), decimal.mark = ',')} Kč/€ (průměrný kurz ČNB za rok {max(deloitte_vse$rok)}). Průměrné hrubé mzdy dopočteny z uvedených ročních mezd nutných pro koupi 70\u00a0m² bytu v novostavbě v daných městech. Podíl je počítaný z průměrné hrubé mzdy, ne z mediánové jako ostatní grafy v článku; průměrná mzda bývá vyšší.")
 
 write_chart(
@@ -246,7 +250,7 @@ write_chart(
         list(type = "highlight", field = "cesko")
     ),
     source = deloitte_src,
-    options = list(sort = "desc", horizontal = TRUE),
+    options = list(sort = "desc", horizontal = TRUE, select_default = vychozi_mesta),
     data_note = deloitte_note
 )
 

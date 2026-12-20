@@ -44,14 +44,15 @@
       "name": "Deloitte",
       "dataset": "Property Index 2026 (údaje za rok 2025)",
       "url": "https://www.deloitte.com/cz-sk/cs/Industries/real-estate/research/property-index.html",
-      "retrieved": "2026-11-30"
+      "retrieved": "2026-12-20"
     }
   ],
   "data_note": "Deloitte Property Index z údajů národních kanceláří Deloitte. Průměrné nabídkové nájemné za m², přepočtené z eur na koruny kurzem 24,69 Kč/€ (průměrný kurz ČNB za rok 2025). Průměrné hrubé mzdy dopočteny z uvedených ročních mezd nutných pro koupi 70 m² bytu v novostavbě v daných městech. Podíl je počítaný z průměrné hrubé mzdy, ne z mediánové jako ostatní grafy v článku; průměrná mzda bývá vyšší.",
   "options": {
     "sort": "desc",
-    "horizontal": true
+    "horizontal": true,
+    "select_default": ["Praha", "Brno", "Ostrava", "Bratislava", "Varšava", "Budapešť", "Berlín", "Mnichov", "Amsterdam", "Dublin", "Kodaň", "Atény", "Turín", "Průměr hlavních měst EU"]
   },
-  "last_updated": "2026-11-30",
-  "rows": 14
+  "last_updated": "2026-12-20",
+  "rows": 42
 }

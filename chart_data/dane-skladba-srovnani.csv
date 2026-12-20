@@ -1,32 +1,95 @@
 year,zeme,dan,podil,hdp,cesko
-2023,Dánsko,Daň z příjmů fyzických osob,0.572,0.2517,FALSE
+2023,Dánsko,Daň z příjmů fyzických osob,0.5725,0.2528,FALSE
 2023,Dánsko,Sociální a zdravotní pojištění,0.0017,8e-4,FALSE
-2023,Dánsko,DPH,0.2078,0.0914,FALSE
-2023,Dánsko,Spotřební daně,0.0464,0.0204,FALSE
+2023,Dánsko,DPH,0.2069,0.0914,FALSE
+2023,Dánsko,Spotřební daně,0.0463,0.0205,FALSE
 2023,Dánsko,Majetkové daně,0.039,0.0172,FALSE
-2023,Dánsko,Daň z příjmů právnických osob,0.0838,0.0369,FALSE
-2023,Dánsko,Ostatní daně,0.0491,0.0216,FALSE
-2023,USA,Daň z příjmů fyzických osob,0.3997,0.1025,FALSE
-2023,USA,Sociální a zdravotní pojištění,0.2351,0.0603,FALSE
-2023,USA,DPH,0.0836,0.0214,FALSE
-2023,USA,Spotřební daně,0.0233,0.006,FALSE
-2023,USA,Majetkové daně,0.1134,0.0291,FALSE
-2023,USA,Daň z příjmů právnických osob,0.0856,0.022,FALSE
-2023,USA,Ostatní daně,0.0593,0.0152,FALSE
-2023,Spojené království,Daň z příjmů fyzických osob,0.3016,0.1055,FALSE
-2023,Spojené království,Sociální a zdravotní pojištění,0.1909,0.0667,FALSE
-2023,Spojené království,DPH,0.2063,0.0721,FALSE
-2023,Spojené království,Spotřební daně,0.0492,0.0172,FALSE
-2023,Spojené království,Majetkové daně,0.1051,0.0368,FALSE
-2023,Spojené království,Daň z příjmů právnických osob,0.0966,0.0338,FALSE
-2023,Spojené království,Ostatní daně,0.0503,0.0176,FALSE
-2023,Finsko,Daň z příjmů fyzických osob,0.2982,0.1275,FALSE
-2023,Finsko,Sociální a zdravotní pojištění,0.2907,0.1243,FALSE
-2023,Finsko,DPH,0.215,0.0919,FALSE
-2023,Finsko,Spotřební daně,0.064,0.0273,FALSE
-2023,Finsko,Majetkové daně,0.0329,0.0141,FALSE
+2023,Dánsko,Daň z příjmů právnických osob,0.0846,0.0374,FALSE
+2023,Dánsko,Ostatní daně,0.049,0.0217,FALSE
+2023,Austrálie,Daň z příjmů fyzických osob,0.4261,0.1269,FALSE
+2023,Austrálie,Sociální a zdravotní pojištění,0,0,FALSE
+2023,Austrálie,DPH,0.114,0.0339,FALSE
+2023,Austrálie,Spotřební daně,0.0395,0.0118,FALSE
+2023,Austrálie,Majetkové daně,0.0969,0.0288,FALSE
+2023,Austrálie,Daň z příjmů právnických osob,0.1946,0.0579,FALSE
+2023,Austrálie,Ostatní daně,0.1289,0.0384,FALSE
+2023,Nový Zéland,Daň z příjmů fyzických osob,0.4169,0.1402,FALSE
+2023,Nový Zéland,Sociální a zdravotní pojištění,0,0,FALSE
+2023,Nový Zéland,DPH,0.292,0.0982,FALSE
+2023,Nový Zéland,Spotřební daně,0.0068,0.0023,FALSE
+2023,Nový Zéland,Majetkové daně,0.0591,0.0199,FALSE
+2023,Nový Zéland,Daň z příjmů právnických osob,0.1264,0.0425,FALSE
+2023,Nový Zéland,Ostatní daně,0.0989,0.0333,FALSE
+2023,USA,Daň z příjmů fyzických osob,0.4022,0.1016,FALSE
+2023,USA,Sociální a zdravotní pojištění,0.2355,0.0595,FALSE
+2023,USA,DPH,0.0839,0.0212,FALSE
+2023,USA,Spotřební daně,0.0243,0.0061,FALSE
+2023,USA,Majetkové daně,0.1099,0.0278,FALSE
+2023,USA,Daň z příjmů právnických osob,0.0851,0.0215,FALSE
+2023,USA,Ostatní daně,0.0592,0.0149,FALSE
+2023,Island,Daň z příjmů fyzických osob,0.376,0.1358,FALSE
+2023,Island,Sociální a zdravotní pojištění,0.083,0.03,FALSE
+2023,Island,DPH,0.2449,0.0885,FALSE
+2023,Island,Spotřební daně,0.0549,0.0198,FALSE
+2023,Island,Majetkové daně,0.0603,0.0218,FALSE
+2023,Island,Daň z příjmů právnických osob,0.0918,0.0332,FALSE
+2023,Island,Ostatní daně,0.0891,0.0322,FALSE
+2023,Kanada,Daň z příjmů fyzických osob,0.3575,0.122,FALSE
+2023,Kanada,Sociální a zdravotní pojištění,0.1496,0.051,FALSE
+2023,Kanada,DPH,0.1443,0.0492,FALSE
+2023,Kanada,Spotřební daně,0.033,0.0113,FALSE
+2023,Kanada,Majetkové daně,0.0996,0.034,FALSE
+2023,Kanada,Daň z příjmů právnických osob,0.1356,0.0463,FALSE
+2023,Kanada,Ostatní daně,0.0803,0.0274,FALSE
+2023,Irsko,Daň z příjmů fyzických osob,0.3111,0.0667,FALSE
+2023,Irsko,Sociální a zdravotní pojištění,0.1556,0.0334,FALSE
+2023,Irsko,DPH,0.1825,0.0391,FALSE
+2023,Irsko,Spotřební daně,0.0517,0.0111,FALSE
+2023,Irsko,Majetkové daně,0.046,0.0099,FALSE
+2023,Irsko,Daň z příjmů právnických osob,0.215,0.0461,FALSE
+2023,Irsko,Ostatní daně,0.0383,0.0082,FALSE
+2023,Švýcarsko,Daň z příjmů fyzických osob,0.3047,0.0805,FALSE
+2023,Švýcarsko,Sociální a zdravotní pojištění,0.2427,0.0641,FALSE
+2023,Švýcarsko,DPH,0.1153,0.0305,FALSE
+2023,Švýcarsko,Spotřební daně,0.0363,0.0096,FALSE
+2023,Švýcarsko,Majetkové daně,0.076,0.0201,FALSE
+2023,Švýcarsko,Daň z příjmů právnických osob,0.1254,0.0331,FALSE
+2023,Švýcarsko,Ostatní daně,0.0995,0.0263,FALSE
+2023,Spojené království,Daň z příjmů fyzických osob,0.3015,0.1037,FALSE
+2023,Spojené království,Sociální a zdravotní pojištění,0.191,0.0657,FALSE
+2023,Spojené království,DPH,0.2066,0.0711,FALSE
+2023,Spojené království,Spotřební daně,0.0493,0.017,FALSE
+2023,Spojené království,Majetkové daně,0.1053,0.0362,FALSE
+2023,Spojené království,Daň z příjmů právnických osob,0.0959,0.033,FALSE
+2023,Spojené království,Ostatní daně,0.0504,0.0174,FALSE
+2023,Finsko,Daň z příjmů fyzických osob,0.2981,0.1276,FALSE
+2023,Finsko,Sociální a zdravotní pojištění,0.2906,0.1243,FALSE
+2023,Finsko,DPH,0.215,0.092,FALSE
+2023,Finsko,Spotřební daně,0.064,0.0274,FALSE
+2023,Finsko,Majetkové daně,0.033,0.0141,FALSE
 2023,Finsko,Daň z příjmů právnických osob,0.0667,0.0285,FALSE
-2023,Finsko,Ostatní daně,0.0326,0.0139,FALSE
+2023,Finsko,Ostatní daně,0.0325,0.0139,FALSE
+2023,Lucembursko,Daň z příjmů fyzických osob,0.2799,0.1118,FALSE
+2023,Lucembursko,Sociální a zdravotní pojištění,0.2782,0.1111,FALSE
+2023,Lucembursko,DPH,0.157,0.0627,FALSE
+2023,Lucembursko,Spotřební daně,0.0613,0.0245,FALSE
+2023,Lucembursko,Majetkové daně,0.0856,0.0342,FALSE
+2023,Lucembursko,Daň z příjmů právnických osob,0.1209,0.0483,FALSE
+2023,Lucembursko,Ostatní daně,0.017,0.0068,FALSE
+2023,Belgie,Daň z příjmů fyzických osob,0.2794,0.1157,FALSE
+2023,Belgie,Sociální a zdravotní pojištění,0.3097,0.1282,FALSE
+2023,Belgie,DPH,0.1486,0.0615,FALSE
+2023,Belgie,Spotřební daně,0.0442,0.0183,FALSE
+2023,Belgie,Majetkové daně,0.0739,0.0306,FALSE
+2023,Belgie,Daň z příjmů právnických osob,0.0933,0.0387,FALSE
+2023,Belgie,Ostatní daně,0.051,0.0211,FALSE
+2023,Itálie,Daň z příjmů fyzických osob,0.2703,0.1123,FALSE
+2023,Itálie,Sociální a zdravotní pojištění,0.2957,0.1228,FALSE
+2023,Itálie,DPH,0.1579,0.0656,FALSE
+2023,Itálie,Spotřební daně,0.0455,0.0189,FALSE
+2023,Itálie,Majetkové daně,0.0533,0.0221,FALSE
+2023,Itálie,Daň z příjmů právnických osob,0.0659,0.0274,FALSE
+2023,Itálie,Ostatní daně,0.1114,0.0463,FALSE
 2023,Švédsko,Daň z příjmů fyzických osob,0.2691,0.1122,FALSE
 2023,Švédsko,Sociální a zdravotní pojištění,0.2147,0.0895,FALSE
 2023,Švédsko,DPH,0.2157,0.09,FALSE
@@ -34,66 +97,178 @@ year,zeme,dan,podil,hdp,cesko
 2023,Švédsko,Majetkové daně,0.0198,0.0082,FALSE
 2023,Švédsko,Daň z příjmů právnických osob,0.0854,0.0356,FALSE
 2023,Švédsko,Ostatní daně,0.145,0.0605,FALSE
-2023,Německo,Daň z příjmů fyzických osob,0.2641,0.0985,FALSE
-2023,Německo,Sociální a zdravotní pojištění,0.384,0.1432,FALSE
-2023,Německo,DPH,0.1854,0.0692,FALSE
+2023,Německo,Daň z příjmů fyzických osob,0.2625,0.098,FALSE
+2023,Německo,Sociální a zdravotní pojištění,0.3838,0.1432,FALSE
+2023,Německo,DPH,0.1853,0.0692,FALSE
 2023,Německo,Spotřební daně,0.0417,0.0156,FALSE
 2023,Německo,Majetkové daně,0.0245,0.0091,FALSE
-2023,Německo,Daň z příjmů právnických osob,0.0601,0.0224,FALSE
-2023,Německo,Ostatní daně,0.0401,0.015,FALSE
-2023,Průměr OECD,Daň z příjmů fyzických osob,0.2374,0.0822,FALSE
-2023,Průměr OECD,Sociální a zdravotní pojištění,0.2546,0.0883,FALSE
-2023,Průměr OECD,DPH,0.2106,0.07,FALSE
-2023,Průměr OECD,Spotřební daně,0.0581,0.0191,FALSE
-2023,Průměr OECD,Majetkové daně,0.051,0.0168,FALSE
-2023,Průměr OECD,Daň z příjmů právnických osob,0.1186,0.0375,FALSE
-2023,Průměr OECD,Ostatní daně,0.0697,0.0233,FALSE
-2023,Norsko,Daň z příjmů fyzických osob,0.2305,0.0959,FALSE
-2023,Norsko,Sociální a zdravotní pojištění,0.2218,0.0923,FALSE
-2023,Norsko,DPH,0.1789,0.0745,FALSE
-2023,Norsko,Spotřební daně,0.0338,0.0141,FALSE
-2023,Norsko,Majetkové daně,0.0281,0.0117,FALSE
-2023,Norsko,Daň z příjmů právnických osob,0.2882,0.12,FALSE
-2023,Norsko,Ostatní daně,0.0186,0.0077,FALSE
-2023,Rakousko,Daň z příjmů fyzických osob,0.2163,0.0922,FALSE
-2023,Rakousko,Sociální a zdravotní pojištění,0.3506,0.1494,FALSE
-2023,Rakousko,DPH,0.1869,0.0796,FALSE
+2023,Německo,Daň z příjmů právnických osob,0.0618,0.023,FALSE
+2023,Německo,Ostatní daně,0.0404,0.0151,FALSE
+2023,Španělsko,Daň z příjmů fyzických osob,0.2437,0.0888,FALSE
+2023,Španělsko,Sociální a zdravotní pojištění,0.3464,0.1262,FALSE
+2023,Španělsko,DPH,0.1767,0.0644,FALSE
+2023,Španělsko,Spotřební daně,0.0456,0.0166,FALSE
+2023,Španělsko,Majetkové daně,0.062,0.0226,FALSE
+2023,Španělsko,Daň z příjmů právnických osob,0.0796,0.029,FALSE
+2023,Španělsko,Ostatní daně,0.046,0.0168,FALSE
+2023,Litva,Daň z příjmů fyzických osob,0.2412,0.0768,FALSE
+2023,Litva,Sociální a zdravotní pojištění,0.3164,0.1008,FALSE
+2023,Litva,DPH,0.2518,0.0802,FALSE
+2023,Litva,Spotřební daně,0.0733,0.0234,FALSE
+2023,Litva,Majetkové daně,0.0093,0.003,FALSE
+2023,Litva,Daň z příjmů právnických osob,0.0838,0.0267,FALSE
+2023,Litva,Ostatní daně,0.0241,0.0077,FALSE
+2023,Průměr OECD,Daň z příjmů fyzických osob,0.237,0.0818,FALSE
+2023,Průměr OECD,Sociální a zdravotní pojištění,0.2546,0.0879,FALSE
+2023,Průměr OECD,DPH,0.2106,0.0698,FALSE
+2023,Průměr OECD,Spotřební daně,0.0581,0.019,FALSE
+2023,Průměr OECD,Majetkové daně,0.0507,0.0167,FALSE
+2023,Průměr OECD,Daň z příjmů právnických osob,0.1184,0.0373,FALSE
+2023,Průměr OECD,Ostatní daně,0.0707,0.0235,FALSE
+2023,Nizozemsko,Daň z příjmů fyzických osob,0.2329,0.0914,FALSE
+2023,Nizozemsko,Sociální a zdravotní pojištění,0.3133,0.123,FALSE
+2023,Nizozemsko,DPH,0.1841,0.0723,FALSE
+2023,Nizozemsko,Spotřební daně,0.0545,0.0214,FALSE
+2023,Nizozemsko,Majetkové daně,0.0322,0.0126,FALSE
+2023,Nizozemsko,Daň z příjmů právnických osob,0.1266,0.0497,FALSE
+2023,Nizozemsko,Ostatní daně,0.0564,0.0221,FALSE
+2023,Norsko,Daň z příjmů fyzických osob,0.23,0.0922,FALSE
+2023,Norsko,Sociální a zdravotní pojištění,0.2214,0.0888,FALSE
+2023,Norsko,DPH,0.1781,0.0714,FALSE
+2023,Norsko,Spotřební daně,0.0337,0.0135,FALSE
+2023,Norsko,Majetkové daně,0.0281,0.0113,FALSE
+2023,Norsko,Daň z příjmů právnických osob,0.2894,0.116,FALSE
+2023,Norsko,Ostatní daně,0.0194,0.0078,FALSE
+2023,Izrael,Daň z příjmů fyzických osob,0.2219,0.0664,FALSE
+2023,Izrael,Sociální a zdravotní pojištění,0.1681,0.0503,FALSE
+2023,Izrael,DPH,0.2199,0.0658,FALSE
+2023,Izrael,Spotřební daně,0.0802,0.024,FALSE
+2023,Izrael,Majetkové daně,0.1021,0.0305,FALSE
+2023,Izrael,Daň z příjmů právnických osob,0.124,0.0371,FALSE
+2023,Izrael,Ostatní daně,0.0838,0.0251,FALSE
+2023,Rakousko,Daň z příjmů fyzických osob,0.2164,0.0922,FALSE
+2023,Rakousko,Sociální a zdravotní pojištění,0.3505,0.1493,FALSE
+2023,Rakousko,DPH,0.1869,0.0797,FALSE
 2023,Rakousko,Spotřební daně,0.0398,0.0169,FALSE
 2023,Rakousko,Majetkové daně,0.0108,0.0046,FALSE
-2023,Rakousko,Daň z příjmů právnických osob,0.0767,0.0327,FALSE
-2023,Rakousko,Ostatní daně,0.119,0.0507,FALSE
-2023,Francie,Daň z příjmů fyzických osob,0.2145,0.0941,FALSE
-2023,Francie,Sociální a zdravotní pojištění,0.3317,0.1455,FALSE
-2023,Francie,DPH,0.1744,0.0765,FALSE
-2023,Francie,Spotřební daně,0.0453,0.0199,FALSE
-2023,Francie,Majetkové daně,0.0788,0.0345,FALSE
-2023,Francie,Daň z příjmů právnických osob,0.0535,0.0235,FALSE
-2023,Francie,Ostatní daně,0.1018,0.0446,FALSE
-2023,Estonsko,Daň z příjmů fyzických osob,0.1855,0.0623,FALSE
-2023,Estonsko,Sociální a zdravotní pojištění,0.3553,0.1194,FALSE
-2023,Estonsko,DPH,0.2698,0.0906,FALSE
-2023,Estonsko,Spotřební daně,0.0787,0.0264,FALSE
+2023,Rakousko,Daň z příjmů právnických osob,0.0765,0.0326,FALSE
+2023,Rakousko,Ostatní daně,0.1191,0.0508,FALSE
+2023,Francie,Daň z příjmů fyzických osob,0.2143,0.0938,FALSE
+2023,Francie,Sociální a zdravotní pojištění,0.3322,0.1455,FALSE
+2023,Francie,DPH,0.1744,0.0764,FALSE
+2023,Francie,Spotřební daně,0.0452,0.0198,FALSE
+2023,Francie,Majetkové daně,0.0787,0.0345,FALSE
+2023,Francie,Daň z příjmů právnických osob,0.0535,0.0234,FALSE
+2023,Francie,Ostatní daně,0.1017,0.0445,FALSE
+2023,Mexiko,Daň z příjmů fyzických osob,0.2107,0.0373,FALSE
+2023,Mexiko,Sociální a zdravotní pojištění,0.1348,0.0239,FALSE
+2023,Mexiko,DPH,0.242,0.0429,FALSE
+2023,Mexiko,Spotřební daně,0.0822,0.0146,FALSE
+2023,Mexiko,Majetkové daně,0.0198,0.0035,FALSE
+2023,Mexiko,Daň z příjmů právnických osob,0.2201,0.039,FALSE
+2023,Mexiko,Ostatní daně,0.0904,0.016,FALSE
+2023,Jižní Korea,Daň z příjmů fyzických osob,0.1984,0.0531,FALSE
+2023,Jižní Korea,Sociální a zdravotní pojištění,0.2924,0.0783,FALSE
+2023,Jižní Korea,DPH,0.1526,0.0409,FALSE
+2023,Jižní Korea,Spotřební daně,0.0462,0.0124,FALSE
+2023,Jižní Korea,Majetkové daně,0.1152,0.0308,FALSE
+2023,Jižní Korea,Daň z příjmů právnických osob,0.144,0.0386,FALSE
+2023,Jižní Korea,Ostatní daně,0.0513,0.0137,FALSE
+2023,Lotyšsko,Daň z příjmů fyzických osob,0.1963,0.0638,FALSE
+2023,Lotyšsko,Sociální a zdravotní pojištění,0.3166,0.1029,FALSE
+2023,Lotyšsko,DPH,0.2933,0.0953,FALSE
+2023,Lotyšsko,Spotřební daně,0.0902,0.0293,FALSE
+2023,Lotyšsko,Majetkové daně,0.0228,0.0074,FALSE
+2023,Lotyšsko,Daň z příjmů právnických osob,0.0421,0.0137,FALSE
+2023,Lotyšsko,Ostatní daně,0.0387,0.0126,FALSE
+2023,Portugalsko,Daň z příjmů fyzických osob,0.1939,0.0684,FALSE
+2023,Portugalsko,Sociální a zdravotní pojištění,0.2906,0.1025,FALSE
+2023,Portugalsko,DPH,0.2526,0.0891,FALSE
+2023,Portugalsko,Spotřební daně,0.0604,0.0213,FALSE
+2023,Portugalsko,Majetkové daně,0.0392,0.0138,FALSE
+2023,Portugalsko,Daň z příjmů právnických osob,0.097,0.0342,FALSE
+2023,Portugalsko,Ostatní daně,0.0662,0.0234,FALSE
+2023,Estonsko,Daň z příjmů fyzických osob,0.1855,0.0627,FALSE
+2023,Estonsko,Sociální a zdravotní pojištění,0.3553,0.12,FALSE
+2023,Estonsko,DPH,0.2698,0.0911,FALSE
+2023,Estonsko,Spotřební daně,0.0787,0.0266,FALSE
 2023,Estonsko,Majetkové daně,0.0046,0.0015,FALSE
-2023,Estonsko,Daň z příjmů právnických osob,0.0556,0.0187,FALSE
+2023,Estonsko,Daň z příjmů právnických osob,0.0556,0.0188,FALSE
 2023,Estonsko,Ostatní daně,0.0505,0.017,FALSE
-2023,Polsko,Daň z příjmů fyzických osob,0.1265,0.0442,FALSE
-2023,Polsko,Sociální a zdravotní pojištění,0.3783,0.1322,FALSE
-2023,Polsko,DPH,0.2127,0.0743,FALSE
-2023,Polsko,Spotřební daně,0.089,0.0311,FALSE
-2023,Polsko,Majetkové daně,0.0329,0.0115,FALSE
-2023,Polsko,Daň z příjmů právnických osob,0.0749,0.0262,FALSE
-2023,Polsko,Ostatní daně,0.0858,0.03,FALSE
-2023,Slovensko,Daň z příjmů fyzických osob,0.1079,0.0378,FALSE
-2023,Slovensko,Sociální a zdravotní pojištění,0.4262,0.1494,FALSE
-2023,Slovensko,DPH,0.2269,0.0795,FALSE
-2023,Slovensko,Spotřební daně,0.0696,0.0244,FALSE
+2023,Japonsko,Daň z příjmů fyzických osob,0.1832,0.0591,FALSE
+2023,Japonsko,Sociální a zdravotní pojištění,0.391,0.1262,FALSE
+2023,Japonsko,DPH,0.1465,0.0473,FALSE
+2023,Japonsko,Spotřební daně,0.0376,0.0121,FALSE
+2023,Japonsko,Majetkové daně,0.0815,0.0263,FALSE
+2023,Japonsko,Daň z příjmů právnických osob,0.1395,0.045,FALSE
+2023,Japonsko,Ostatní daně,0.0207,0.0067,FALSE
+2023,Řecko,Daň z příjmů fyzických osob,0.1552,0.0602,FALSE
+2023,Řecko,Sociální a zdravotní pojištění,0.2895,0.1124,FALSE
+2023,Řecko,DPH,0.2292,0.089,FALSE
+2023,Řecko,Spotřební daně,0.0834,0.0324,FALSE
+2023,Řecko,Majetkové daně,0.0658,0.0255,FALSE
+2023,Řecko,Daň z příjmů právnických osob,0.0698,0.0271,FALSE
+2023,Řecko,Ostatní daně,0.1072,0.0416,FALSE
+2023,Maďarsko,Daň z příjmů fyzických osob,0.1537,0.053900000000000003,FALSE
+2023,Maďarsko,Sociální a zdravotní pojištění,0.2831,0.0993,FALSE
+2023,Maďarsko,DPH,0.3275,0.1148,FALSE
+2023,Maďarsko,Spotřební daně,0.0541,0.019,FALSE
+2023,Maďarsko,Majetkové daně,0.0209,0.0073,FALSE
+2023,Maďarsko,Daň z příjmů právnických osob,0.0639,0.0224,FALSE
+2023,Maďarsko,Ostatní daně,0.0967,0.0339,FALSE
+2023,Slovinsko,Daň z příjmů fyzických osob,0.1394,0.0507,FALSE
+2023,Slovinsko,Sociální a zdravotní pojištění,0.4286,0.1557,FALSE
+2023,Slovinsko,DPH,0.2215,0.0805,FALSE
+2023,Slovinsko,Spotřební daně,0.0788,0.0286,FALSE
+2023,Slovinsko,Majetkové daně,0.0151,0.0055,FALSE
+2023,Slovinsko,Daň z příjmů právnických osob,0.0645,0.0234,FALSE
+2023,Slovinsko,Ostatní daně,0.0521,0.0189,FALSE
+2023,Polsko,Daň z příjmů fyzických osob,0.1249,0.0437,FALSE
+2023,Polsko,Sociální a zdravotní pojištění,0.3796,0.1329,FALSE
+2023,Polsko,DPH,0.2123,0.0743,FALSE
+2023,Polsko,Spotřební daně,0.0888,0.0311,FALSE
+2023,Polsko,Majetkové daně,0.0326,0.0114,FALSE
+2023,Polsko,Daň z příjmů právnických osob,0.0761,0.0266,FALSE
+2023,Polsko,Ostatní daně,0.0857,0.03,FALSE
+2023,Turecko,Daň z příjmů fyzických osob,0.1126,0.0256,FALSE
+2023,Turecko,Sociální a zdravotní pojištění,0.2647,0.0602,FALSE
+2023,Turecko,DPH,0.2361,0.0537,FALSE
+2023,Turecko,Spotřební daně,0.1506,0.0343,FALSE
+2023,Turecko,Majetkové daně,0.0298,0.0068,FALSE
+2023,Turecko,Daň z příjmů právnických osob,0.1276,0.029,FALSE
+2023,Turecko,Ostatní daně,0.0786,0.0179,FALSE
+2023,Slovensko,Daň z příjmů fyzických osob,0.1077,0.0379,FALSE
+2023,Slovensko,Sociální a zdravotní pojištění,0.4252,0.1498,FALSE
+2023,Slovensko,DPH,0.2237,0.0788,FALSE
+2023,Slovensko,Spotřební daně,0.0694,0.0245,FALSE
 2023,Slovensko,Majetkové daně,0.0117,0.0041,FALSE
-2023,Slovensko,Daň z příjmů právnických osob,0.1035,0.0363,FALSE
-2023,Slovensko,Ostatní daně,0.0542,0.019,FALSE
-2023,Česko,Daň z příjmů fyzických osob,0.0974,0.0324,TRUE
-2023,Česko,Sociální a zdravotní pojištění,0.4555,0.1514,TRUE
-2023,Česko,DPH,0.2249,0.0748,TRUE
+2023,Slovensko,Daň z příjmů právnických osob,0.1032,0.0364,FALSE
+2023,Slovensko,Ostatní daně,0.059,0.0208,FALSE
+2023,Česko,Daň z příjmů fyzických osob,0.0971,0.0323,TRUE
+2023,Česko,Sociální a zdravotní pojištění,0.4556,0.1514,TRUE
+2023,Česko,DPH,0.225,0.0748,TRUE
 2023,Česko,Spotřební daně,0.0622,0.0207,TRUE
 2023,Česko,Majetkové daně,0.0049,0.0016,TRUE
-2023,Česko,Daň z příjmů právnických osob,0.1334,0.0444,TRUE
+2023,Česko,Daň z příjmů právnických osob,0.1335,0.0444,TRUE
 2023,Česko,Ostatní daně,0.0218,0.0072,TRUE
+2023,Chile,Daň z příjmů fyzických osob,0.0925,0.0192,FALSE
+2023,Chile,Sociální a zdravotní pojištění,0.0559,0.0116,FALSE
+2023,Chile,DPH,0.4122,0.0857,FALSE
+2023,Chile,Spotřební daně,0.0652,0.0136,FALSE
+2023,Chile,Majetkové daně,0.0647,0.0134,FALSE
+2023,Chile,Daň z příjmů právnických osob,0.2507,0.0521,FALSE
+2023,Chile,Ostatní daně,0.0588,0.0122,FALSE
+2023,Kolumbie,Daň z příjmů fyzických osob,0.0698,0.0154,FALSE
+2023,Kolumbie,Sociální a zdravotní pojištění,0.0726,0.016,FALSE
+2023,Kolumbie,DPH,0.32,0.0705,FALSE
+2023,Kolumbie,Spotřební daně,0.0515,0.0113,FALSE
+2023,Kolumbie,Majetkové daně,0.074,0.0163,FALSE
+2023,Kolumbie,Daň z příjmů právnických osob,0.3239,0.0714,FALSE
+2023,Kolumbie,Ostatní daně,0.0882,0.0194,FALSE
+2023,Kostarika,Daň z příjmů fyzických osob,0.0572,0.0143,FALSE
+2023,Kostarika,Sociální a zdravotní pojištění,0.3573,0.0891,FALSE
+2023,Kostarika,DPH,0.1971,0.0491,FALSE
+2023,Kostarika,Spotřební daně,0.0853,0.0213,FALSE
+2023,Kostarika,Majetkové daně,0.0188,0.0047,FALSE
+2023,Kostarika,Daň z příjmů právnických osob,0.1061,0.0265,FALSE
+2023,Kostarika,Ostatní daně,0.1782,0.0444,FALSE

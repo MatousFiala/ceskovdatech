@@ -74,10 +74,12 @@ write_chart(
 
 # ---------- (2) Mezinárodní srovnání: skladba daní, % všech daňových příjmů ----------
 rok_dane <- 2023 # poslední rok s průměrem OECD
-zeme <- c(CZE = "Česko", DEU = "Německo", AUT = "Rakousko", SVK = "Slovensko", POL = "Polsko", FRA = "Francie",
-          GBR = "Spojené království", SWE = "Švédsko", DNK = "Dánsko", FIN = "Finsko", NOR = "Norsko", USA = "USA",
-          EST = "Estonsko", # nejnižší podíl majetkových daní v OECD (2023), těsně pod Českem
-          OECD_REP = "Průměr OECD")
+# všechny členské země OECD a jejich průměr; na začátku jsou vidět jen vychozi_zeme
+zeme <- c(nazvy_iso3, OECD_REP = "Průměr OECD")
+vychozi_zeme <- c("Česko", "Německo", "Rakousko", "Slovensko", "Polsko", "Francie", "Spojené království", "Švédsko", "Dánsko",
+                  "Finsko", "Norsko", "USA",
+                  "Estonsko", # nejnižší podíl majetkových daní v OECD (2023), těsně pod Českem
+                  "Průměr OECD")
 # podíl na všech daních (PT_OTR_SECTOR) a na HDP (PT_B1GQ): druhý ukazuje i to, kolik země vybírá celkem
 skladba <- oecd |>
     filter(jednotka %in% c("PT_OTR_SECTOR", "PT_B1GQ"), rok == rok_dane) |>
@@ -92,7 +94,7 @@ skladba <- oecd |>
     # země seřazené podle podílu daně z příjmů fyzických osob na všech daních, nejvyšší nahoře
     mutate(zeme = fct_reorder(zeme, if_else(dan == dane[["T_1100"]], -podil, NA), .fun = \(v) min(v, na.rm = TRUE))) |>
     arrange(zeme, dan)
-stopifnot(n_distinct(skladba$zeme) == length(zeme), !anyNA(skladba))
+stopifnot(all(vychozi_zeme %in% skladba$zeme), !anyNA(skladba))
 
 write_chart(
     df = skladba,
@@ -109,7 +111,7 @@ write_chart(
     ),
     tabs = list(list(id = "podil", label = "% daňových příjmů"), list(id = "hdp", label = "% HDP")),
     source = oecd_source,
-    options = list(horizontal = TRUE, facet = TRUE),
+    options = list(horizontal = TRUE, facet = TRUE, select_default = vychozi_zeme),
     data_note = "Daně vybrané v celém veřejném sektoru, včetně těch, které plynou mimo státní rozpočet. Průměr OECD: nevážený průměr členských zemí. DPH zahrnuje i ostatní všeobecné daně ze zboží a služeb, hlavně daň z obratu (sales tax) v USA, která tam DPH nahrazuje." # str_glue("Rok {rok_dane}. Daně a pojistné vybrané všemi úrovněmi vlády podle metodiky OECD. Průměr OECD je nevážený průměr členských zemí. Ve skandinávských zemích se sociální systém financuje hlavně z daně z příjmů, proto mají nízký podíl pojistného; v Dánsku pojistné téměř neexistuje.")
 )
 
@@ -167,15 +169,15 @@ klin_srovnani <- taxing_wages |>
     pivot_wider(names_from = ukazatel, values_from = hodnota) |>
     transmute(year = rok, zeme = zeme[kod], mzda = factor(urovne_mzdy[mzda], urovne_mzdy[c("AW50", "AW100", "AW250")]),
               klin = round((AV_TW - CB) / 100, 4), cesko = kod == "CZE") |>
-    arrange(zeme, mzda)
-stopifnot(n_distinct(klin_srovnani$zeme) == length(zeme), nrow(klin_srovnani) == 3 * length(zeme), !anyNA(klin_srovnani))
+    arrange(zeme, mzda, .locale = "cs")
+stopifnot(all(vychozi_zeme %in% klin_srovnani$zeme), nrow(klin_srovnani) == 3 * n_distinct(klin_srovnani$zeme), !anyNA(klin_srovnani))
 # záložka Progrese: rozdíl zdanění při 250 % a 50 % průměrné mzdy (p. b.), vlastní řádky bez mzdy, seřazené od nejmenšího
 progrese_srovnani <- klin_srovnani |>
     filter(mzda %in% c("50 %", "250 %")) |>
     pivot_wider(names_from = mzda, values_from = klin) |>
     transmute(year, zeme = as.character(zeme), progrese = round(`250 %` - `50 %`, 4), cesko) |>
     arrange(progrese)
-stopifnot(nrow(progrese_srovnani) == length(zeme), !anyNA(progrese_srovnani))
+stopifnot(nrow(progrese_srovnani) == n_distinct(klin_srovnani$zeme), !anyNA(progrese_srovnani))
 
 write_chart(
     df = bind_rows(mutate(klin_srovnani, zeme = as.character(zeme)), progrese_srovnani),
@@ -192,7 +194,7 @@ write_chart(
         list(type = "highlight", field = "cesko")
     ),
     source = oecd_tw_source,
-    options = list(range = c("50 %", "100 %", "250 %"), sort_by = "50 %", colour_scheme = "blues", facet = TRUE, facet_scale = "shared"),
+    options = list(range = c("50 %", "100 %", "250 %"), sort_by = "50 %", colour_scheme = "blues", facet = TRUE, facet_scale = "shared", select_default = vychozi_zeme),
     data_note = "Náklady práce = hrubá mzda + odvody placené zaměstnavatelem. Počítá se se svobodným pracovníkem bez dětí. Průměr OECD: nevážený průměr členských zemí. Německo: kvůli stropu odvodů je mzda ve výši 250 % průměru zdaněna méně než průměrná mzda, proto bod leží mimo čáru." # návrh
 )
 

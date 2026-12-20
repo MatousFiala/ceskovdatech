@@ -62,11 +62,16 @@ read_csv(weo_csv, show_col_types = FALSE) |>
   write_csv("data/imf_weo_cze.csv")
 unlink(weo_csv)
 
+# Členské země OECD (kódy pro dotazy na SDMX API)
+zeme_oecd <- str_c(c("AUS", "AUT", "BEL", "CAN", "CHL", "COL", "CRI", "CZE", "DNK", "EST", "FIN", "FRA", "DEU", "GRC", "HUN", "ISL",
+                     "IRL", "ISR", "ITA", "JPN", "KOR", "LVA", "LTU", "LUX", "MEX", "NLD", "NZL", "NOR", "POL", "PRT", "SVK", "SVN",
+                     "ESP", "SWE", "CHE", "TUR", "GBR", "USA"), collapse = "+")
+
 # OECD Global Revenue Statistics (SDMX API): daňové příjmy vládního sektoru podle druhu daně (DPFO 1100, DPPO 1200,
 # majetkové 4000, DPH a jiné všeobecné daně ze zboží a služeb 5110, spotřební 5121, pojistné 2000, celkem _T) v národní měně (mld.), % HDP a % všech daní;
-# Česko a srovnávané země (Estonsko: nejnižší majetkové daně v OECD), průměr OECD
+# všechny členské země OECD a průměr OECD
 oecd_url <- str_c("https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_GLOBAL@DF_RSGLOBAL,/",
-                  "CZE+DEU+AUT+SVK+POL+FRA+GBR+SWE+DNK+FIN+NOR+USA+EST+OECD_REP.TAX_REV.S13.",
+                  zeme_oecd, "+OECD_REP.TAX_REV.S13.",
                   "T_1100+T_1200+T_4000+T_5110+T_5121+T_2000+_T._T.XDC+PT_B1GQ+PT_OTR_SECTOR.A?format=csvfile")
 read_csv(oecd_url, show_col_types = FALSE) |>
   transmute(kod = REF_AREA, dan = STANDARD_REVENUE, jednotka = UNIT_MEASURE, rok = TIME_PERIOD, hodnota = OBS_VALUE) |>
@@ -75,9 +80,9 @@ read_csv(oecd_url, show_col_types = FALSE) |>
 
 # OECD Taxing Wages (SDMX API), daňový klín a jeho složky (daň z příjmů IT_CG, pojistné zaměstnance EESSC a zaměstnavatele ERSSC,
 # peněžní dávky CB, celkem AV_TW; hrubá mzda GWE) podle výše mzdy (% průměrné mzdy) u svobodného bez dětí, poslední rok;
-# země jako u daní a průměr OECD
+# všechny členské země OECD a průměr OECD
 read_csv(str_c("https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_TAX_WAGES_DECOMP@DF_TW_DECOMP,/",
-               "CZE+DEU+AUT+SVK+POL+FRA+GBR+SWE+DNK+FIN+NOR+USA+EST+OECD_REP.AV_TW+IT_CG+EESSC+ERSSC+CB+GWE.PT_COS_LB+XDC.",
+               zeme_oecd, "+OECD_REP.AV_TW+IT_CG+EESSC+ERSSC+CB+GWE.PT_COS_LB+XDC.",
                "S_C0.AW50+AW67+AW100+AW133+AW167+AW200+AW250....?format=csvfile"), show_col_types = FALSE) |>
   transmute(kod = REF_AREA, ukazatel = MEASURE, jednotka = UNIT_MEASURE, domacnost = HOUSEHOLD_TYPE,
             mzda = INCOME_PRINCIPAL, rok = TIME_PERIOD, hodnota = OBS_VALUE) |>
@@ -92,15 +97,12 @@ read_csv("https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_TAX_PIT@DF_PIT
 
 # OECD National Accounts (SDMX API): výdaje vládního sektoru (S13, celkové výdaje OTE) podle funkcí COFOG, oddíly GF01–GF10
 # a celkem, mil. národní měny; a nominální HDP (B1GQ, mil. národní měny) jako jmenovatel. Všechny členské země OECD (pro průměr OECD) a EU27
-zeme_oecd_vydaje <- str_c(c("AUS", "AUT", "BEL", "CAN", "CHL", "COL", "CRI", "CZE", "DNK", "EST", "FIN", "FRA", "DEU", "GRC", "HUN", "ISL",
-                            "IRL", "ISR", "ITA", "JPN", "KOR", "LVA", "LTU", "LUX", "MEX", "NLD", "NZL", "NOR", "POL", "PRT", "SVK", "SVN",
-                            "ESP", "SWE", "CHE", "TUR", "GBR", "USA", "EU27_2020"), collapse = "+")
-read_csv(str_c("https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NASEC10@DF_TABLE11,/A.", zeme_oecd_vydaje,
+read_csv(str_c("https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NASEC10@DF_TABLE11,/A.", zeme_oecd, "+EU27_2020",
                ".S13..D.OTE.._T+GF01+GF02+GF03+GF04+GF05+GF06+GF07+GF08+GF09+GF10.XDC....?format=csvfile"), show_col_types = FALSE) |>
   transmute(kod = REF_AREA, funkce = EXPENDITURE, rok = TIME_PERIOD, hodnota = OBS_VALUE) |>
   filter(!is.na(hodnota)) |>
   write_csv("data/oecd_cofog.csv")
-read_csv(str_c("https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NAMAIN10@DF_TABLE1_EXPENDITURE,/A.", zeme_oecd_vydaje,
+read_csv(str_c("https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NAMAIN10@DF_TABLE1_EXPENDITURE,/A.", zeme_oecd, "+EU27_2020",
                ".S1..B1GQ._Z...XDC.V..?format=csvfile"), show_col_types = FALSE) |>
   transmute(kod = REF_AREA, rok = TIME_PERIOD, hdp = OBS_VALUE) |>
   filter(!is.na(hdp)) |>
@@ -113,16 +115,18 @@ walk(c("income-share-top-1-before-tax-wid", "wealth-share-richest-1-percent"), \
     write_csv(str_glue("data/owid_{slug}.csv"))
 })
 
-# Giniho koeficient disponibilních příjmů (po zdanění a transferech, World Inequality Database) pro vybrané země,
-# EU a svět, z hromadného stažení WID (zip 900 MB, uloží se jen tyto řádky). Země mají proměnnou gdiinc992j,
-# EU (QY-MER, agregát podle tržních kurzů) a svět (WO) starší název gdiincj992.
+# Giniho koeficient disponibilních příjmů (po zdanění a transferech, World Inequality Database, proměnná gdiinc992j) pro
+# všechny země, Evropu a svět (QE-PPP, WO-PPP: jeden celek, příjmy podle parity kupní síly; souhrn za EU WID od konce roku
+# 2026 nezveřejňuje), z hromadného stažení WID (zip 1 GB, uloží se jen tyto řádky).
 options(timeout = 3600)
 wid_zip <- tempfile(fileext = ".zip")
 download.file("https://wid.world/bulk_download/wid_all_data.zip", wid_zip, mode = "wb", quiet = TRUE)
-c("CZ", "SK", "PL", "HU", "SI", "DE", "SE", "US", "BR", "QY-MER", "WO") |>
-  map(\(kod) read_delim(unz(wid_zip, str_glue("WID_data_{kod}.csv")), delim = ";",
-                        col_types = cols(.default = "c"))) |>
+# Archiv má i světové regiony a části států; jen země z R/zeme.csv. Soubory jsou velké, proto řádky vybírá už grep
+c(read_csv("R/zeme.csv", na = "", show_col_types = FALSE)$iso2, "QE-PPP", "WO-PPP") |>
+  keep(\(kod) str_glue("WID_data_{kod}.csv") %in% unzip(wid_zip, list = TRUE)$Name) |>
+  map(\(kod) read_delim(pipe(str_glue("unzip -p {wid_zip} WID_data_{kod}.csv | grep -E '^country;|;gdiinc992j;'")), delim = ";",
+                        na = "", col_types = cols(.default = "c"))) |> # na = "": "NA" je Namibie
   list_rbind() |>
-  filter(variable %in% c("gdiinc992j", "gdiincj992"), percentile == "p0p100") |>
+  filter(percentile == "p0p100") |>
   write_csv("data/wid_gini.csv")
 unlink(wid_zip)

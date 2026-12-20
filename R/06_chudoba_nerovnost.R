@@ -181,13 +181,14 @@ write_chart(
 )
 
 # ---------- (7) Srovnání zemí: Giniho koeficient disponibilních příjmů ----------
-rok_gini <- 2023 # poslední rok, za který mají údaje EU a svět
-zeme <- c(CZ = "Česko", SK = "Slovensko", PL = "Polsko", HU = "Maďarsko", SI = "Slovinsko", DE = "Německo",
-          SE = "Švédsko", US = "USA", BR = "Brazílie", `QY-MER` = "EU", WO = "Svět")
-srovnani_gini <- read_csv("./data/wid_gini.csv") |>
-    filter(year == rok_gini) |>
-    transmute(year, zeme = zeme[country], gini = round(value * 100, 1), cesko = country == "CZ")
-stopifnot(nrow(srovnani_gini) == length(zeme), !anyNA(srovnani_gini))
+rok_gini <- 2023
+zeme <- c(nazvy_iso2, `QE-PPP` = "Evropa", `WO-PPP` = "Svět")
+vychozi_gini <- c("Česko", "Slovensko", "Polsko", "Maďarsko", "Slovinsko", "Německo", "Švédsko", "USA", "Brazílie", "Evropa", "Svět")
+srovnani_gini <- read_csv("./data/wid_gini.csv", na = "") |> # "NA" = Namibie
+    filter(year == rok_gini, !is.na(value)) |>
+    transmute(year, zeme = zeme[country], gini = round(value * 100, 1), cesko = country == "CZ") |>
+    arrange(zeme, .locale = "cs")
+stopifnot(!anyDuplicated(srovnani_gini$zeme), !anyNA(srovnani_gini))
 
 write_chart(
     df = srovnani_gini,
@@ -202,8 +203,8 @@ write_chart(
     ),
     source = other_source("WID", "Gini coefficient of post-tax disposable income, bulk download",
                           "https://wid.world/data/"),
-    options = list(horizontal = TRUE, sort = "desc"),
-    data_note = "0 = všichni mají stejně, 100 = veškerý příjem má jeden člověk." # str_glue("Giniho koeficient disponibilních příjmů dospělých (po zdanění a sociálních dávkách) v roce {rok_gini}, odhady World Inequality Database. WID počítá příjmy jinak než EU-SILC, proto se hodnota pro Česko liší od grafu výše. EU a svět jsou počítány jako jeden celek, takže zahrnují i rozdíly mezi zeměmi a vycházejí výš než většina jednotlivých států.")
+    options = list(horizontal = TRUE, sort = "desc", select_default = vychozi_gini),
+    data_note = "0 = všichni mají stejně, 100 = veškerý příjem má jeden člověk. Evropa a svět jsou počítány jako jeden celek, zahrnují tedy i rozdíly mezi zeměmi." # str_glue("Giniho koeficient disponibilních příjmů dospělých (po zdanění a sociálních dávkách) v roce {rok_gini}, odhady World Inequality Database. WID počítá příjmy jinak než EU-SILC, proto se hodnota pro Česko liší od grafu výše. EU a svět jsou počítány jako jeden celek, takže zahrnují i rozdíly mezi zeměmi a vycházejí výš než většina jednotlivých států.")
 )
 
 # ---------- (8) Čisté jmění domácností podle kvintilů jmění (HFCS) ----------
