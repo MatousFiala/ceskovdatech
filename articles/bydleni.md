@@ -2,7 +2,6 @@
 title: Bydlení
 topic: Společnost
 order: 3
-new: true
 description: "Ceny a dostupnost bydlení, výstavba bytů a nájemní bydlení v Česku."
 updated: 2026-11-26
 ---
@@ -66,6 +65,10 @@ Regionální rozdíly jsou v kupních cenách výraznější než v nájmech. Za
 Vlastní bydlení se zdražuje i v poměru ke mzdám: zatímco v roce 2011 stál byt 54&nbsp;m² v průměru 5 mediánových ročních mezd, v roce 2024 bylo mezd potřeba 7. Situace se mírně zlepšila od maxima v roce 2022, ceny však stále zůstávají nad úrovní let 2011–2019 (kolem 5 ročních mezd).
 
 <figure data-chart="bydleni-cena-mzdy"></figure>
+
+Vlastní bydlení si lidé nejčastěji obstarávají za pomocí hypotéky: půjčky kryté koupeným bytem. Hypotéční splátky jsou funkcí cen bydlení a obecných úrokových sazeb. Cena hypoték v poměru k mediánové mzdě v posledních letech rostla rychleji než samotné ceny bytů: mezi minimem roku 2015 a maximem roku 2023 se splátky téměř zdvojnásobily.
+
+<figure data-chart="bydleni-hypoteka-mzda"></figure>
 
 Vyšší mzdy v Praze a do menší míry v Jihomoravském kraji nevyrovnávají vyšší ceny bydlení: v Praze stojí byt 54&nbsp;m² přes 10 mediánových ročních mezd, v Jihomoravském kraji skoro 8 – dvojnásobná hodnota oproti Ústecku a Karlovarsku.
 

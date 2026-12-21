@@ -45,3 +45,18 @@ najmy |> arrange(desc(vydani)) |> distinct(kod, .keep_all = TRUE) |> select(kod,
 najmy |> select(vydani, kod, vk, najem, najem_novostavba, najem_median, pokrytost) |>
   write_csv("data/mf_cenova_mapa_najemneho.csv")
 map(mapy, "vymery") |> list_rbind() |> write_csv("data/mf_cenova_mapa_vymery.csv")
+
+# Čisté výdaje na obsluhu státního dluhu (mld. Kč), 1993–poslední rok: dvě tabulky na stránce MF (od 2008 a 1993–2007),
+# řádek "Celkem" = úrokové výdaje a poplatky po odečtení úrokových příjmů
+obsluha <- rvest::read_html(str_c(mf, "/cs/rozpoctova-politika/rizeni-statniho-dluhu/statistiky/ciste-vydaje-na-obsluhu-statniho-dluhu")) |>
+  rvest::html_table(header = FALSE) |>
+  keep(\(t) identical(t[[1]][1], "mld Kč")) |>
+  map(\(t) {
+    roky <- as.integer(unlist(t[1, -1]))
+    celkem <- unlist(t[t[[1]] == "Celkem", -1])
+    tibble(rok = roky, mld = parse_number(celkem, locale = locale(decimal_mark = ",")))
+  }) |>
+  list_rbind() |>
+  arrange(rok)
+stopifnot("Obsluha dluhu: chybí rok" = all(diff(obsluha$rok) == 1), obsluha$rok[1] == 1993)
+write_csv(obsluha, "data/mf_obsluha_dluhu.csv")

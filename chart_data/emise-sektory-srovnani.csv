@@ -1,0 +1,1195 @@
+year,zeme,sektor,podil,na_obyvatele,cesko
+2025,Portoriko,Elektřina a teplo,0.6817,3.24,FALSE
+2025,Portoriko,Průmysl,0.0214,0.1,FALSE
+2025,Portoriko,Doprava,0.1343,0.64,FALSE
+2025,Portoriko,Budovy,0.0516,0.25,FALSE
+2025,Portoriko,Zemědělství,0.036,0.17,FALSE
+2025,Portoriko,Odpady,0.075,0.36,FALSE
+2025,Tchaj-wan,Elektřina a teplo,0.5303,6.93,FALSE
+2025,Tchaj-wan,Průmysl,0.2427,3.17,FALSE
+2025,Tchaj-wan,Doprava,0.1328,1.73,FALSE
+2025,Tchaj-wan,Budovy,0.0392,0.51,FALSE
+2025,Tchaj-wan,Zemědělství,0.0154,0.2,FALSE
+2025,Tchaj-wan,Odpady,0.0396,0.52,FALSE
+2025,Hongkong,Elektřina a teplo,0.5214,2.62,FALSE
+2025,Hongkong,Průmysl,0.0871,0.44,FALSE
+2025,Hongkong,Doprava,0.2101,1.06,FALSE
+2025,Hongkong,Budovy,0.0422,0.21,FALSE
+2025,Hongkong,Zemědělství,8e-4,0,FALSE
+2025,Hongkong,Odpady,0.1383,0.7,FALSE
+2025,"Srbsko, Černá Hora a Kosovo",Elektřina a teplo,0.5129,3.95,FALSE
+2025,"Srbsko, Černá Hora a Kosovo",Průmysl,0.1428,1.1,FALSE
+2025,"Srbsko, Černá Hora a Kosovo",Doprava,0.1597,1.23,FALSE
+2025,"Srbsko, Černá Hora a Kosovo",Budovy,0.0476,0.37,FALSE
+2025,"Srbsko, Černá Hora a Kosovo",Zemědělství,0.0816,0.63,FALSE
+2025,"Srbsko, Černá Hora a Kosovo",Odpady,0.0553,0.43,FALSE
+2025,Turks a Caicos,Elektřina a teplo,0.4612,2.24,FALSE
+2025,Turks a Caicos,Průmysl,0.0922,0.45,FALSE
+2025,Turks a Caicos,Doprava,0.3288,1.59,FALSE
+2025,Turks a Caicos,Budovy,0.0946,0.46,FALSE
+2025,Turks a Caicos,Zemědělství,0,0,FALSE
+2025,Turks a Caicos,Odpady,0.0233,0.11,FALSE
+2025,Aruba,Elektřina a teplo,0.4504,2.28,FALSE
+2025,Aruba,Průmysl,0.0855,0.43,FALSE
+2025,Aruba,Doprava,0.3212,1.62,FALSE
+2025,Aruba,Budovy,0.0922,0.47,FALSE
+2025,Aruba,Zemědělství,0.0045,0.02,FALSE
+2025,Aruba,Odpady,0.0462,0.23,FALSE
+2025,Kajmanské ostrovy,Elektřina a teplo,0.4408,2.51,FALSE
+2025,Kajmanské ostrovy,Průmysl,0.0823,0.47,FALSE
+2025,Kajmanské ostrovy,Doprava,0.3143,1.79,FALSE
+2025,Kajmanské ostrovy,Budovy,0.0898,0.51,FALSE
+2025,Kajmanské ostrovy,Zemědělství,0.0134,0.08,FALSE
+2025,Kajmanské ostrovy,Odpady,0.0594,0.34,FALSE
+2025,Bermudy,Elektřina a teplo,0.4275,1.9,FALSE
+2025,Bermudy,Průmysl,0.0787,0.35,FALSE
+2025,Bermudy,Doprava,0.3048,1.35,FALSE
+2025,Bermudy,Budovy,0.087,0.39,FALSE
+2025,Bermudy,Zemědělství,0.0102,0.05,FALSE
+2025,Bermudy,Odpady,0.0917,0.41,FALSE
+2025,Bosna a Hercegovina,Elektřina a teplo,0.4197,3.57,FALSE
+2025,Bosna a Hercegovina,Průmysl,0.2683,2.28,FALSE
+2025,Bosna a Hercegovina,Doprava,0.1674,1.42,FALSE
+2025,Bosna a Hercegovina,Budovy,0.0416,0.35,FALSE
+2025,Bosna a Hercegovina,Zemědělství,0.0651,0.55,FALSE
+2025,Bosna a Hercegovina,Odpady,0.0379,0.32,FALSE
+2025,Mauricius,Elektřina a teplo,0.4187,2.32,FALSE
+2025,Mauricius,Průmysl,0.265,1.47,FALSE
+2025,Mauricius,Doprava,0.183,1.01,FALSE
+2025,Mauricius,Budovy,0.0357,0.2,FALSE
+2025,Mauricius,Zemědělství,0.0142,0.08,FALSE
+2025,Mauricius,Odpady,0.0833,0.46,FALSE
+2025,Japonsko,Elektřina a teplo,0.4158,3.58,FALSE
+2025,Japonsko,Průmysl,0.2587,2.23,FALSE
+2025,Japonsko,Doprava,0.1714,1.48,FALSE
+2025,Japonsko,Budovy,0.0971,0.84,FALSE
+2025,Japonsko,Zemědělství,0.0411,0.35,FALSE
+2025,Japonsko,Odpady,0.0159,0.14,FALSE
+2025,Jižní Korea,Elektřina a teplo,0.4155,5.6,FALSE
+2025,Jižní Korea,Průmysl,0.2974,4.01,FALSE
+2025,Jižní Korea,Doprava,0.1482,2,FALSE
+2025,Jižní Korea,Budovy,0.0654,0.88,FALSE
+2025,Jižní Korea,Zemědělství,0.0361,0.49,FALSE
+2025,Jižní Korea,Odpady,0.0373,0.5,FALSE
+2025,Čína,Elektřina a teplo,0.4151,4.72,FALSE
+2025,Čína,Průmysl,0.4099,4.66,FALSE
+2025,Čína,Doprava,0.0701,0.8,FALSE
+2025,Čína,Budovy,0.0382,0.43,FALSE
+2025,Čína,Zemědělství,0.0477,0.54,FALSE
+2025,Čína,Odpady,0.0189,0.22,FALSE
+2025,Bahrajn,Elektřina a teplo,0.4066,17.3,FALSE
+2025,Bahrajn,Průmysl,0.5078,21.61,FALSE
+2025,Bahrajn,Doprava,0.0582,2.48,FALSE
+2025,Bahrajn,Budovy,0.0042,0.18,FALSE
+2025,Bahrajn,Zemědělství,6e-4,0.02,FALSE
+2025,Bahrajn,Odpady,0.0226,0.96,FALSE
+2025,Gibraltar,Elektřina a teplo,0.4039,2.9,FALSE
+2025,Gibraltar,Průmysl,0.0109,0.08,FALSE
+2025,Gibraltar,Doprava,0.521,3.73,FALSE
+2025,Gibraltar,Budovy,0.0052,0.04,FALSE
+2025,Gibraltar,Zemědělství,0,0,FALSE
+2025,Gibraltar,Odpady,0.059,0.42,FALSE
+2025,Britské Panenské ostrovy,Elektřina a teplo,0.403,1.07,FALSE
+2025,Britské Panenské ostrovy,Průmysl,0.0829,0.22,FALSE
+2025,Britské Panenské ostrovy,Doprava,0.287,0.76,FALSE
+2025,Britské Panenské ostrovy,Budovy,0.0833,0.22,FALSE
+2025,Britské Panenské ostrovy,Zemědělství,0.0898,0.24,FALSE
+2025,Britské Panenské ostrovy,Odpady,0.053900000000000003,0.14,FALSE
+2025,Antigua a Barbuda,Elektřina a teplo,0.3995,1.74,FALSE
+2025,Antigua a Barbuda,Průmysl,0.0727,0.32,FALSE
+2025,Antigua a Barbuda,Doprava,0.285,1.24,FALSE
+2025,Antigua a Barbuda,Budovy,0.0813,0.35,FALSE
+2025,Antigua a Barbuda,Zemědělství,0.0386,0.17,FALSE
+2025,Antigua a Barbuda,Odpady,0.1231,0.54,FALSE
+2025,Laos,Elektřina a teplo,0.389,1.96,FALSE
+2025,Laos,Průmysl,0.1674,0.84,FALSE
+2025,Laos,Doprava,0.0737,0.37,FALSE
+2025,Laos,Budovy,0.0144,0.07,FALSE
+2025,Laos,Zemědělství,0.3307,1.67,FALSE
+2025,Laos,Odpady,0.0249,0.13,FALSE
+2025,Kazachstán,Elektřina a teplo,0.3866,6.63,FALSE
+2025,Kazachstán,Průmysl,0.2813,4.83,FALSE
+2025,Kazachstán,Doprava,0.0987,1.69,FALSE
+2025,Kazachstán,Budovy,0.119,2.04,FALSE
+2025,Kazachstán,Zemědělství,0.0966,1.66,FALSE
+2025,Kazachstán,Odpady,0.0177,0.3,FALSE
+2025,Bahamy,Elektřina a teplo,0.3832,1.83,FALSE
+2025,Bahamy,Průmysl,0.0763,0.36,FALSE
+2025,Bahamy,Doprava,0.2729,1.3,FALSE
+2025,Bahamy,Budovy,0.0793,0.38,FALSE
+2025,Bahamy,Zemědělství,0.009,0.04,FALSE
+2025,Bahamy,Odpady,0.1794,0.86,FALSE
+2025,Brunej,Elektřina a teplo,0.3818,9.37,FALSE
+2025,Brunej,Průmysl,0.4655,11.42,FALSE
+2025,Brunej,Doprava,0.1261,3.09,FALSE
+2025,Brunej,Budovy,0.0076,0.19,FALSE
+2025,Brunej,Zemědělství,0.0066,0.16,FALSE
+2025,Brunej,Odpady,0.0123,0.3,FALSE
+2025,Malajsie,Elektřina a teplo,0.3726,3.49,FALSE
+2025,Malajsie,Průmysl,0.34,3.19,FALSE
+2025,Malajsie,Doprava,0.202,1.89,FALSE
+2025,Malajsie,Budovy,0.024,0.23,FALSE
+2025,Malajsie,Zemědělství,0.0269,0.25,FALSE
+2025,Malajsie,Odpady,0.0344,0.32,FALSE
+2025,Jihoafrická republika,Elektřina a teplo,0.3686,2.95,FALSE
+2025,Jihoafrická republika,Průmysl,0.3763,3.01,FALSE
+2025,Jihoafrická republika,Doprava,0.0903,0.72,FALSE
+2025,Jihoafrická republika,Budovy,0.0471,0.38,FALSE
+2025,Jihoafrická republika,Zemědělství,0.078,0.62,FALSE
+2025,Jihoafrická republika,Odpady,0.0397,0.32,FALSE
+2025,Kypr,Elektřina a teplo,0.3598,2.42,FALSE
+2025,Kypr,Průmysl,0.2151,1.45,FALSE
+2025,Kypr,Doprava,0.2258,1.52,FALSE
+2025,Kypr,Budovy,0.0543,0.37,FALSE
+2025,Kypr,Zemědělství,0.0646,0.43,FALSE
+2025,Kypr,Odpady,0.0803,0.54,FALSE
+2025,Izrael a Palestina,Elektřina a teplo,0.356,1.76,FALSE
+2025,Izrael a Palestina,Průmysl,0.2197,1.09,FALSE
+2025,Izrael a Palestina,Doprava,0.2404,1.19,FALSE
+2025,Izrael a Palestina,Budovy,0.0347,0.17,FALSE
+2025,Izrael a Palestina,Zemědělství,0.0281,0.14,FALSE
+2025,Izrael a Palestina,Odpady,0.121,0.6,FALSE
+2025,Svatý Kryštof a Nevis,Elektřina a teplo,0.3543,1.33,FALSE
+2025,Svatý Kryštof a Nevis,Průmysl,0.066,0.25,FALSE
+2025,Svatý Kryštof a Nevis,Doprava,0.2527,0.95,FALSE
+2025,Svatý Kryštof a Nevis,Budovy,0.072,0.27,FALSE
+2025,Svatý Kryštof a Nevis,Zemědělství,0.0569,0.21,FALSE
+2025,Svatý Kryštof a Nevis,Odpady,0.1981,0.74,FALSE
+2025,Jamajka,Elektřina a teplo,0.3537,1.2,FALSE
+2025,Jamajka,Průmysl,0.1648,0.56,FALSE
+2025,Jamajka,Doprava,0.2995,1.02,FALSE
+2025,Jamajka,Budovy,0.0796,0.27,FALSE
+2025,Jamajka,Zemědělství,0.0647,0.22,FALSE
+2025,Jamajka,Odpady,0.0377,0.13,FALSE
+2025,Filipíny,Elektřina a teplo,0.3508,0.81,FALSE
+2025,Filipíny,Průmysl,0.1821,0.42,FALSE
+2025,Filipíny,Doprava,0.1497,0.35,FALSE
+2025,Filipíny,Budovy,0.0497,0.12,FALSE
+2025,Filipíny,Zemědělství,0.1978,0.46,FALSE
+2025,Filipíny,Odpady,0.0699,0.16,FALSE
+2025,Indie,Elektřina a teplo,0.3486,1.07,FALSE
+2025,Indie,Průmysl,0.2909,0.9,FALSE
+2025,Indie,Doprava,0.0847,0.26,FALSE
+2025,Indie,Budovy,0.0555,0.17,FALSE
+2025,Indie,Zemědělství,0.185,0.57,FALSE
+2025,Indie,Odpady,0.0352,0.11,FALSE
+2025,Grenada,Elektřina a teplo,0.3481,0.76,FALSE
+2025,Grenada,Průmysl,0.0805,0.18,FALSE
+2025,Grenada,Doprava,0.2483,0.54,FALSE
+2025,Grenada,Budovy,0.0708,0.15,FALSE
+2025,Grenada,Zemědělství,0.0846,0.18,FALSE
+2025,Grenada,Odpady,0.1677,0.37,FALSE
+2025,Severní Makedonie,Elektřina a teplo,0.3472,1.88,FALSE
+2025,Severní Makedonie,Průmysl,0.1984,1.07,FALSE
+2025,Severní Makedonie,Doprava,0.2879,1.56,FALSE
+2025,Severní Makedonie,Budovy,0.0258,0.14,FALSE
+2025,Severní Makedonie,Zemědělství,0.0728,0.39,FALSE
+2025,Severní Makedonie,Odpady,0.068,0.37,FALSE
+2025,Rusko,Elektřina a teplo,0.3466,6.22,FALSE
+2025,Rusko,Průmysl,0.3699,6.63,FALSE
+2025,Rusko,Doprava,0.1104,1.98,FALSE
+2025,Rusko,Budovy,0.0878,1.57,FALSE
+2025,Rusko,Zemědělství,0.0459,0.82,FALSE
+2025,Rusko,Odpady,0.0395,0.71,FALSE
+2025,Jordánsko,Elektřina a teplo,0.3454,1.19,FALSE
+2025,Jordánsko,Průmysl,0.2194,0.75,FALSE
+2025,Jordánsko,Doprava,0.1897,0.65,FALSE
+2025,Jordánsko,Budovy,0.0711,0.24,FALSE
+2025,Jordánsko,Zemědělství,0.0318,0.11,FALSE
+2025,Jordánsko,Odpady,0.1426,0.49,FALSE
+2025,Malta,Elektřina a teplo,0.3424,1.32,FALSE
+2025,Malta,Průmysl,0.1281,0.49,FALSE
+2025,Malta,Doprava,0.348,1.34,FALSE
+2025,Malta,Budovy,0.0607,0.23,FALSE
+2025,Malta,Zemědělství,0.0275,0.11,FALSE
+2025,Malta,Odpady,0.0933,0.36,FALSE
+2025,Barbados,Elektřina a teplo,0.342,1.22,FALSE
+2025,Barbados,Průmysl,0.155,0.55,FALSE
+2025,Barbados,Doprava,0.2438,0.87,FALSE
+2025,Barbados,Budovy,0.0703,0.25,FALSE
+2025,Barbados,Zemědělství,0.0512,0.18,FALSE
+2025,Barbados,Odpady,0.1379,0.49,FALSE
+2025,Česko,Elektřina a teplo,0.3419,3.22,TRUE
+2025,Česko,Průmysl,0.227,2.14,TRUE
+2025,Česko,Doprava,0.2003,1.88,TRUE
+2025,Česko,Budovy,0.0961,0.9,TRUE
+2025,Česko,Zemědělství,0.0796,0.75,TRUE
+2025,Česko,Odpady,0.0551,0.52,TRUE
+2025,Vietnam,Elektřina a teplo,0.3344,1.8,FALSE
+2025,Vietnam,Průmysl,0.3266,1.76,FALSE
+2025,Vietnam,Doprava,0.0941,0.51,FALSE
+2025,Vietnam,Budovy,0.0317,0.17,FALSE
+2025,Vietnam,Zemědělství,0.1678,0.9,FALSE
+2025,Vietnam,Odpady,0.0455,0.25,FALSE
+2025,Svatý Vincenc a Grenadiny,Elektřina a teplo,0.3303,0.61,FALSE
+2025,Svatý Vincenc a Grenadiny,Průmysl,0.0822,0.15,FALSE
+2025,Svatý Vincenc a Grenadiny,Doprava,0.2349,0.43,FALSE
+2025,Svatý Vincenc a Grenadiny,Budovy,0.0703,0.13,FALSE
+2025,Svatý Vincenc a Grenadiny,Zemědělství,0.0705,0.13,FALSE
+2025,Svatý Vincenc a Grenadiny,Odpady,0.2118,0.39,FALSE
+2025,Polsko,Elektřina a teplo,0.3239,3.09,FALSE
+2025,Polsko,Průmysl,0.214,2.04,FALSE
+2025,Polsko,Doprava,0.2027,1.93,FALSE
+2025,Polsko,Budovy,0.1286,1.22,FALSE
+2025,Polsko,Zemědělství,0.1091,1.04,FALSE
+2025,Polsko,Odpady,0.0217,0.21,FALSE
+2025,Saúdská Arábie,Elektřina a teplo,0.3238,7.4,FALSE
+2025,Saúdská Arábie,Průmysl,0.4174,9.54,FALSE
+2025,Saúdská Arábie,Doprava,0.1707,3.9,FALSE
+2025,Saúdská Arábie,Budovy,0.0291,0.67,FALSE
+2025,Saúdská Arábie,Zemědělství,0.017,0.39,FALSE
+2025,Saúdská Arábie,Odpady,0.0419,0.96,FALSE
+2025,Palau,Elektřina a teplo,0.323,29.9,FALSE
+2025,Palau,Průmysl,0.0914,8.46,FALSE
+2025,Palau,Doprava,0.512,47.39,FALSE
+2025,Palau,Budovy,0.0713,6.6,FALSE
+2025,Palau,Zemědělství,0,0,FALSE
+2025,Palau,Odpady,0.0024,0.22,FALSE
+2025,Singapur,Elektřina a teplo,0.3135,3.73,FALSE
+2025,Singapur,Průmysl,0.5478,6.53,FALSE
+2025,Singapur,Doprava,0.0798,0.95,FALSE
+2025,Singapur,Budovy,0.0087,0.1,FALSE
+2025,Singapur,Zemědělství,2e-4,0,FALSE
+2025,Singapur,Odpady,0.05,0.6,FALSE
+2025,Sýrie,Elektřina a teplo,0.3076,0.53,FALSE
+2025,Sýrie,Průmysl,0.3359,0.58,FALSE
+2025,Sýrie,Doprava,0.1158,0.2,FALSE
+2025,Sýrie,Budovy,0.0731,0.13,FALSE
+2025,Sýrie,Zemědělství,0.15,0.26,FALSE
+2025,Sýrie,Odpady,0.0176,0.03,FALSE
+2025,Svatá Lucie,Elektřina a teplo,0.3068,0.8,FALSE
+2025,Svatá Lucie,Průmysl,0.2522,0.65,FALSE
+2025,Svatá Lucie,Doprava,0.2184,0.57,FALSE
+2025,Svatá Lucie,Budovy,0.0638,0.17,FALSE
+2025,Svatá Lucie,Zemědělství,0.0653,0.17,FALSE
+2025,Svatá Lucie,Odpady,0.0935,0.24,FALSE
+2025,Botswana,Elektřina a teplo,0.3067,1.52,FALSE
+2025,Botswana,Průmysl,0.2287,1.13,FALSE
+2025,Botswana,Doprava,0.1969,0.98,FALSE
+2025,Botswana,Budovy,0.0322,0.16,FALSE
+2025,Botswana,Zemědělství,0.1841,0.91,FALSE
+2025,Botswana,Odpady,0.0515,0.26,FALSE
+2025,Kuvajt,Elektřina a teplo,0.3026,11.02,FALSE
+2025,Kuvajt,Průmysl,0.4851,17.66,FALSE
+2025,Kuvajt,Doprava,0.0983,3.58,FALSE
+2025,Kuvajt,Budovy,0.0476,1.73,FALSE
+2025,Kuvajt,Zemědělství,0.0024,0.09,FALSE
+2025,Kuvajt,Odpady,0.0639,2.33,FALSE
+2025,Svět,Elektřina a teplo,0.292,1.92,FALSE
+2025,Svět,Průmysl,0.3276,2.16,FALSE
+2025,Svět,Doprava,0.162,1.07,FALSE
+2025,Svět,Budovy,0.0659,0.43,FALSE
+2025,Svět,Zemědělství,0.1168,0.77,FALSE
+2025,Svět,Odpady,0.0358,0.24,FALSE
+2025,Dominikánská republika,Elektřina a teplo,0.2876,1.29,FALSE
+2025,Dominikánská republika,Průmysl,0.2202,0.99,FALSE
+2025,Dominikánská republika,Doprava,0.1687,0.76,FALSE
+2025,Dominikánská republika,Budovy,0.0422,0.19,FALSE
+2025,Dominikánská republika,Zemědělství,0.172,0.77,FALSE
+2025,Dominikánská republika,Odpady,0.1093,0.49,FALSE
+2025,Indonésie,Elektřina a teplo,0.2828,1.35,FALSE
+2025,Indonésie,Průmysl,0.4144,1.97,FALSE
+2025,Indonésie,Doprava,0.116,0.55,FALSE
+2025,Indonésie,Budovy,0.0256,0.12,FALSE
+2025,Indonésie,Zemědělství,0.1035,0.49,FALSE
+2025,Indonésie,Odpady,0.0576,0.27,FALSE
+2025,Kuba,Elektřina a teplo,0.2767,0.88,FALSE
+2025,Kuba,Průmysl,0.256,0.81,FALSE
+2025,Kuba,Doprava,0.0475,0.15,FALSE
+2025,Kuba,Budovy,0.0675,0.21,FALSE
+2025,Kuba,Zemědělství,0.2045,0.65,FALSE
+2025,Kuba,Odpady,0.1477,0.47,FALSE
+2025,Nová Kaledonie,Elektřina a teplo,0.2759,6.43,FALSE
+2025,Nová Kaledonie,Průmysl,0.4649,10.83,FALSE
+2025,Nová Kaledonie,Doprava,0.1777,4.14,FALSE
+2025,Nová Kaledonie,Budovy,0.0455,1.06,FALSE
+2025,Nová Kaledonie,Zemědělství,0.0253,0.59,FALSE
+2025,Nová Kaledonie,Odpady,0.0106,0.25,FALSE
+2025,Bělorusko,Elektřina a teplo,0.2746,2.66,FALSE
+2025,Bělorusko,Průmysl,0.1713,1.66,FALSE
+2025,Bělorusko,Doprava,0.1135,1.1,FALSE
+2025,Bělorusko,Budovy,0.0864,0.84,FALSE
+2025,Bělorusko,Zemědělství,0.3013,2.91,FALSE
+2025,Bělorusko,Odpady,0.053,0.51,FALSE
+2025,Německo,Elektřina a teplo,0.2728,2.16,FALSE
+2025,Německo,Průmysl,0.2461,1.95,FALSE
+2025,Německo,Doprava,0.2095,1.66,FALSE
+2025,Německo,Budovy,0.1714,1.36,FALSE
+2025,Německo,Zemědělství,0.081,0.64,FALSE
+2025,Německo,Odpady,0.0193,0.15,FALSE
+2025,Bulharsko,Elektřina a teplo,0.2688,2.04,FALSE
+2025,Bulharsko,Průmysl,0.2693,2.04,FALSE
+2025,Bulharsko,Doprava,0.2181,1.66,FALSE
+2025,Bulharsko,Budovy,0.0278,0.21,FALSE
+2025,Bulharsko,Zemědělství,0.1204,0.91,FALSE
+2025,Bulharsko,Odpady,0.0955,0.73,FALSE
+2025,Bangladéš,Elektřina a teplo,0.2654,0.36,FALSE
+2025,Bangladéš,Průmysl,0.1808,0.25,FALSE
+2025,Bangladéš,Doprava,0.0697,0.1,FALSE
+2025,Bangladéš,Budovy,0.0825,0.11,FALSE
+2025,Bangladéš,Zemědělství,0.2912,0.4,FALSE
+2025,Bangladéš,Odpady,0.1104,0.15,FALSE
+2025,Maroko,Elektřina a teplo,0.2647,0.78,FALSE
+2025,Maroko,Průmysl,0.1351,0.4,FALSE
+2025,Maroko,Doprava,0.1841,0.54,FALSE
+2025,Maroko,Budovy,0.114,0.34,FALSE
+2025,Maroko,Zemědělství,0.1053,0.31,FALSE
+2025,Maroko,Odpady,0.1969,0.58,FALSE
+2025,Austrálie,Elektřina a teplo,0.263,5.51,FALSE
+2025,Austrálie,Průmysl,0.2677,5.6,FALSE
+2025,Austrálie,Doprava,0.1764,3.69,FALSE
+2025,Austrálie,Budovy,0.0364,0.76,FALSE
+2025,Austrálie,Zemědělství,0.2318,4.85,FALSE
+2025,Austrálie,Odpady,0.0247,0.52,FALSE
+2025,Dominika,Elektřina a teplo,0.2618,0.61,FALSE
+2025,Dominika,Průmysl,0.0722,0.17,FALSE
+2025,Dominika,Doprava,0.1859,0.43,FALSE
+2025,Dominika,Budovy,0.0567,0.13,FALSE
+2025,Dominika,Zemědělství,0.232,0.54,FALSE
+2025,Dominika,Odpady,0.1914,0.44,FALSE
+2025,USA,Elektřina a teplo,0.2615,4.6,FALSE
+2025,USA,Průmysl,0.2613,4.6,FALSE
+2025,USA,Doprava,0.2908,5.12,FALSE
+2025,USA,Budovy,0.0914,1.61,FALSE
+2025,USA,Zemědělství,0.0661,1.16,FALSE
+2025,USA,Odpady,0.029,0.51,FALSE
+2025,Turecko,Elektřina a teplo,0.2558,1.82,FALSE
+2025,Turecko,Průmysl,0.2941,2.09,FALSE
+2025,Turecko,Doprava,0.1723,1.23,FALSE
+2025,Turecko,Budovy,0.1261,0.9,FALSE
+2025,Turecko,Zemědělství,0.1199,0.85,FALSE
+2025,Turecko,Odpady,0.0318,0.23,FALSE
+2025,Srí Lanka,Elektřina a teplo,0.2508,0.36,FALSE
+2025,Srí Lanka,Průmysl,0.0686,0.1,FALSE
+2025,Srí Lanka,Doprava,0.285,0.4,FALSE
+2025,Srí Lanka,Budovy,0.0633,0.09,FALSE
+2025,Srí Lanka,Zemědělství,0.2558,0.36,FALSE
+2025,Srí Lanka,Odpady,0.0766,0.11,FALSE
+2025,Nizozemsko,Elektřina a teplo,0.2438,2.03,FALSE
+2025,Nizozemsko,Průmysl,0.3023,2.51,FALSE
+2025,Nizozemsko,Doprava,0.1626,1.35,FALSE
+2025,Nizozemsko,Budovy,0.1508,1.25,FALSE
+2025,Nizozemsko,Zemědělství,0.1142,0.95,FALSE
+2025,Nizozemsko,Odpady,0.0263,0.22,FALSE
+2025,Uzbekistán,Elektřina a teplo,0.2402,1.39,FALSE
+2025,Uzbekistán,Průmysl,0.2466,1.43,FALSE
+2025,Uzbekistán,Doprava,0.0873,0.5,FALSE
+2025,Uzbekistán,Budovy,0.1462,0.85,FALSE
+2025,Uzbekistán,Zemědělství,0.2497,1.44,FALSE
+2025,Uzbekistán,Odpady,0.03,0.17,FALSE
+2025,Macao,Elektřina a teplo,0.2385,0.68,FALSE
+2025,Macao,Průmysl,0.2164,0.62,FALSE
+2025,Macao,Doprava,0.4016,1.15,FALSE
+2025,Macao,Budovy,0.1051,0.3,FALSE
+2025,Macao,Zemědělství,0.0018,0.01,FALSE
+2025,Macao,Odpady,0.0366,0.1,FALSE
+2025,Irák,Elektřina a teplo,0.2357,2.15,FALSE
+2025,Irák,Průmysl,0.5816,5.3,FALSE
+2025,Irák,Doprava,0.1055,0.96,FALSE
+2025,Irák,Budovy,0.0414,0.38,FALSE
+2025,Irák,Zemědělství,0.0208,0.19,FALSE
+2025,Irák,Odpady,0.015,0.14,FALSE
+2025,Spojené arabské emiráty,Elektřina a teplo,0.2278,5.52,FALSE
+2025,Spojené arabské emiráty,Průmysl,0.5379,13.04,FALSE
+2025,Spojené arabské emiráty,Doprava,0.1414,3.43,FALSE
+2025,Spojené arabské emiráty,Budovy,0.0664,1.61,FALSE
+2025,Spojené arabské emiráty,Zemědělství,0.0078,0.19,FALSE
+2025,Spojené arabské emiráty,Odpady,0.0187,0.45,FALSE
+2025,Egypt,Elektřina a teplo,0.2263,0.75,FALSE
+2025,Egypt,Průmysl,0.4035,1.33,FALSE
+2025,Egypt,Doprava,0.1907,0.63,FALSE
+2025,Egypt,Budovy,0.0437,0.14,FALSE
+2025,Egypt,Zemědělství,0.065,0.21,FALSE
+2025,Egypt,Odpady,0.0708,0.23,FALSE
+2025,Ukrajina,Elektřina a teplo,0.2257,1.21,FALSE
+2025,Ukrajina,Průmysl,0.3784,2.03,FALSE
+2025,Ukrajina,Doprava,0.1133,0.61,FALSE
+2025,Ukrajina,Budovy,0.108,0.58,FALSE
+2025,Ukrajina,Zemědělství,0.1192,0.64,FALSE
+2025,Ukrajina,Odpady,0.0555,0.3,FALSE
+2025,Moldavsko,Elektřina a teplo,0.2249,1.05,FALSE
+2025,Moldavsko,Průmysl,0.1162,0.54,FALSE
+2025,Moldavsko,Doprava,0.2318,1.08,FALSE
+2025,Moldavsko,Budovy,0.1337,0.62,FALSE
+2025,Moldavsko,Zemědělství,0.1618,0.76,FALSE
+2025,Moldavsko,Odpady,0.1316,0.61,FALSE
+2025,Řecko,Elektřina a teplo,0.2205,1.51,FALSE
+2025,Řecko,Průmysl,0.2623,1.8,FALSE
+2025,Řecko,Doprava,0.2697,1.85,FALSE
+2025,Řecko,Budovy,0.0795,0.54,FALSE
+2025,Řecko,Zemědělství,0.0907,0.62,FALSE
+2025,Řecko,Odpady,0.0773,0.53,FALSE
+2025,Tunisko,Elektřina a teplo,0.2199,0.81,FALSE
+2025,Tunisko,Průmysl,0.3072,1.12,FALSE
+2025,Tunisko,Doprava,0.197,0.72,FALSE
+2025,Tunisko,Budovy,0.1154,0.42,FALSE
+2025,Tunisko,Zemědělství,0.0776,0.28,FALSE
+2025,Tunisko,Odpady,0.0828,0.3,FALSE
+2025,Mexiko,Elektřina a teplo,0.2178,1.18,FALSE
+2025,Mexiko,Průmysl,0.2694,1.46,FALSE
+2025,Mexiko,Doprava,0.2223,1.21,FALSE
+2025,Mexiko,Budovy,0.0501,0.27,FALSE
+2025,Mexiko,Zemědělství,0.1791,0.97,FALSE
+2025,Mexiko,Odpady,0.0613,0.33,FALSE
+2025,Surinam,Elektřina a teplo,0.2135,1.18,FALSE
+2025,Surinam,Průmysl,0.1004,0.56,FALSE
+2025,Surinam,Doprava,0.278,1.54,FALSE
+2025,Surinam,Budovy,0.1804,1,FALSE
+2025,Surinam,Zemědělství,0.1561,0.87,FALSE
+2025,Surinam,Odpady,0.0716,0.4,FALSE
+2025,Francouzská Polynésie,Elektřina a teplo,0.213,1.04,FALSE
+2025,Francouzská Polynésie,Průmysl,0.135,0.66,FALSE
+2025,Francouzská Polynésie,Doprava,0.4584,2.24,FALSE
+2025,Francouzská Polynésie,Budovy,0.1174,0.57,FALSE
+2025,Francouzská Polynésie,Zemědělství,0.0272,0.13,FALSE
+2025,Francouzská Polynésie,Odpady,0.049,0.24,FALSE
+2025,Libye,Elektřina a teplo,0.2092,3.3,FALSE
+2025,Libye,Průmysl,0.5296,8.35,FALSE
+2025,Libye,Doprava,0.1779,2.8,FALSE
+2025,Libye,Budovy,0.0334,0.53,FALSE
+2025,Libye,Zemědělství,0.0239,0.38,FALSE
+2025,Libye,Odpady,0.0261,0.41,FALSE
+2025,Maledivy,Elektřina a teplo,0.2084,0.81,FALSE
+2025,Maledivy,Průmysl,0.1321,0.51,FALSE
+2025,Maledivy,Doprava,0.4501,1.75,FALSE
+2025,Maledivy,Budovy,0.1153,0.45,FALSE
+2025,Maledivy,Zemědělství,0,0,FALSE
+2025,Maledivy,Odpady,0.094,0.37,FALSE
+2025,Thajsko,Elektřina a teplo,0.2081,1.17,FALSE
+2025,Thajsko,Průmysl,0.3499,1.96,FALSE
+2025,Thajsko,Doprava,0.2053,1.15,FALSE
+2025,Thajsko,Budovy,0.0372,0.21,FALSE
+2025,Thajsko,Zemědělství,0.1508,0.85,FALSE
+2025,Thajsko,Odpady,0.0486,0.27,FALSE
+2025,Írán,Elektřina a teplo,0.2063,2.5,FALSE
+2025,Írán,Průmysl,0.4264,5.16,FALSE
+2025,Írán,Doprava,0.143,1.73,FALSE
+2025,Írán,Budovy,0.172,2.08,FALSE
+2025,Írán,Zemědělství,0.0387,0.47,FALSE
+2025,Írán,Odpady,0.0136,0.16,FALSE
+2025,Ázerbájdžán,Elektřina a teplo,0.2021,1.14,FALSE
+2025,Ázerbájdžán,Průmysl,0.2382,1.34,FALSE
+2025,Ázerbájdžán,Doprava,0.172,0.97,FALSE
+2025,Ázerbájdžán,Budovy,0.1726,0.97,FALSE
+2025,Ázerbájdžán,Zemědělství,0.1535,0.87,FALSE
+2025,Ázerbájdžán,Odpady,0.0616,0.35,FALSE
+2025,Belize,Elektřina a teplo,0.201,0.45,FALSE
+2025,Belize,Průmysl,0.2646,0.59,FALSE
+2025,Belize,Doprava,0.1406,0.32,FALSE
+2025,Belize,Budovy,0.0487,0.11,FALSE
+2025,Belize,Zemědělství,0.2918,0.65,FALSE
+2025,Belize,Odpady,0.0534,0.12,FALSE
+2025,EU,Elektřina a teplo,0.1917,1.33,FALSE
+2025,EU,Průmysl,0.2494,1.73,FALSE
+2025,EU,Doprava,0.2517,1.74,FALSE
+2025,EU,Budovy,0.1392,0.96,FALSE
+2025,EU,Zemědělství,0.1218,0.84,FALSE
+2025,EU,Odpady,0.0463,0.32,FALSE
+2025,Panama,Elektřina a teplo,0.1895,0.83,FALSE
+2025,Panama,Průmysl,0.1819,0.8,FALSE
+2025,Panama,Doprava,0.3049,1.33,FALSE
+2025,Panama,Budovy,0.0475,0.21,FALSE
+2025,Panama,Zemědělství,0.1778,0.78,FALSE
+2025,Panama,Odpady,0.0983,0.43,FALSE
+2025,Alžírsko,Elektřina a teplo,0.188,1.07,FALSE
+2025,Alžírsko,Průmysl,0.4097,2.33,FALSE
+2025,Alžírsko,Doprava,0.1878,1.07,FALSE
+2025,Alžírsko,Budovy,0.1224,0.7,FALSE
+2025,Alžírsko,Zemědělství,0.0478,0.27,FALSE
+2025,Alžírsko,Odpady,0.0444,0.25,FALSE
+2025,Seychely,Elektřina a teplo,0.1869,1.64,FALSE
+2025,Seychely,Průmysl,0.1343,1.18,FALSE
+2025,Seychely,Doprava,0.5285,4.63,FALSE
+2025,Seychely,Budovy,0.0816,0.72,FALSE
+2025,Seychely,Zemědělství,0.0043,0.04,FALSE
+2025,Seychely,Odpady,0.0643,0.56,FALSE
+2025,Estonsko,Elektřina a teplo,0.1861,1.89,FALSE
+2025,Estonsko,Průmysl,0.3814,3.88,FALSE
+2025,Estonsko,Doprava,0.1903,1.94,FALSE
+2025,Estonsko,Budovy,0.0284,0.29,FALSE
+2025,Estonsko,Zemědělství,0.1731,1.76,FALSE
+2025,Estonsko,Odpady,0.0407,0.41,FALSE
+2025,Turkmenistán,Elektřina a teplo,0.1811,2.96,FALSE
+2025,Turkmenistán,Průmysl,0.335,5.47,FALSE
+2025,Turkmenistán,Doprava,0.0929,1.52,FALSE
+2025,Turkmenistán,Budovy,0.2421,3.96,FALSE
+2025,Turkmenistán,Zemědělství,0.1366,2.23,FALSE
+2025,Turkmenistán,Odpady,0.0123,0.2,FALSE
+2025,Chile,Elektřina a teplo,0.1809,1.06,FALSE
+2025,Chile,Průmysl,0.2699,1.58,FALSE
+2025,Chile,Doprava,0.2539,1.49,FALSE
+2025,Chile,Budovy,0.084,0.49,FALSE
+2025,Chile,Zemědělství,0.0909,0.53,FALSE
+2025,Chile,Odpady,0.1204,0.71,FALSE
+2025,Zimbabwe,Elektřina a teplo,0.1768,0.43,FALSE
+2025,Zimbabwe,Průmysl,0.3114,0.75,FALSE
+2025,Zimbabwe,Doprava,0.0651,0.16,FALSE
+2025,Zimbabwe,Budovy,0.0703,0.17,FALSE
+2025,Zimbabwe,Zemědělství,0.3225,0.78,FALSE
+2025,Zimbabwe,Odpady,0.053900000000000003,0.13,FALSE
+2025,Honduras,Elektřina a teplo,0.1745,0.4,FALSE
+2025,Honduras,Průmysl,0.1319,0.3,FALSE
+2025,Honduras,Doprava,0.2231,0.51,FALSE
+2025,Honduras,Budovy,0.0487,0.11,FALSE
+2025,Honduras,Zemědělství,0.2621,0.6,FALSE
+2025,Honduras,Odpady,0.1597,0.36,FALSE
+2025,Itálie,Elektřina a teplo,0.1709,1.03,FALSE
+2025,Itálie,Průmysl,0.2221,1.34,FALSE
+2025,Itálie,Doprava,0.2971,1.79,FALSE
+2025,Itálie,Budovy,0.1688,1.01,FALSE
+2025,Itálie,Zemědělství,0.0854,0.51,FALSE
+2025,Itálie,Odpady,0.0557,0.33,FALSE
+2025,Mongolsko,Elektřina a teplo,0.1685,5,FALSE
+2025,Mongolsko,Průmysl,0.4955,14.72,FALSE
+2025,Mongolsko,Doprava,0.038,1.13,FALSE
+2025,Mongolsko,Budovy,0.0342,1.01,FALSE
+2025,Mongolsko,Zemědělství,0.2561,7.61,FALSE
+2025,Mongolsko,Odpady,0.0078,0.23,FALSE
+2025,Ghana,Elektřina a teplo,0.1656,0.24,FALSE
+2025,Ghana,Průmysl,0.31,0.45,FALSE
+2025,Ghana,Doprava,0.2381,0.35,FALSE
+2025,Ghana,Budovy,0.0316,0.05,FALSE
+2025,Ghana,Zemědělství,0.1846,0.27,FALSE
+2025,Ghana,Odpady,0.07,0.1,FALSE
+2025,Kiribati,Elektřina a teplo,0.1594,0.13,FALSE
+2025,Kiribati,Průmysl,0.1188,0.1,FALSE
+2025,Kiribati,Doprava,0.3429,0.29,FALSE
+2025,Kiribati,Budovy,0.0909,0.08,FALSE
+2025,Kiribati,Zemědělství,0.0566,0.05,FALSE
+2025,Kiribati,Odpady,0.2314,0.19,FALSE
+2025,Finsko,Elektřina a teplo,0.1587,1.35,FALSE
+2025,Finsko,Průmysl,0.2618,2.23,FALSE
+2025,Finsko,Doprava,0.1986,1.69,FALSE
+2025,Finsko,Budovy,0.0737,0.63,FALSE
+2025,Finsko,Zemědělství,0.1276,1.09,FALSE
+2025,Finsko,Odpady,0.1795,1.53,FALSE
+2025,Papua-Nová Guinea,Elektřina a teplo,0.1578,0.19,FALSE
+2025,Papua-Nová Guinea,Průmysl,0.3008,0.36,FALSE
+2025,Papua-Nová Guinea,Doprava,0.2433,0.29,FALSE
+2025,Papua-Nová Guinea,Budovy,0.1015,0.12,FALSE
+2025,Papua-Nová Guinea,Zemědělství,0.1359,0.16,FALSE
+2025,Papua-Nová Guinea,Odpady,0.0608,0.07,FALSE
+2025,Katar,Elektřina a teplo,0.1567,9.06,FALSE
+2025,Katar,Průmysl,0.7056,40.79,FALSE
+2025,Katar,Doprava,0.0745,4.31,FALSE
+2025,Katar,Budovy,0.0388,2.24,FALSE
+2025,Katar,Zemědělství,0.0033,0.19,FALSE
+2025,Katar,Odpady,0.0211,1.22,FALSE
+2025,Samoa,Elektřina a teplo,0.156,0.35,FALSE
+2025,Samoa,Průmysl,0.1048,0.24,FALSE
+2025,Samoa,Doprava,0.3356,0.76,FALSE
+2025,Samoa,Budovy,0.098,0.22,FALSE
+2025,Samoa,Zemědělství,0.2443,0.55,FALSE
+2025,Samoa,Odpady,0.0613,0.14,FALSE
+2025,Kapverdy,Elektřina a teplo,0.1542,0.29,FALSE
+2025,Kapverdy,Průmysl,0.1157,0.22,FALSE
+2025,Kapverdy,Doprava,0.4357,0.82,FALSE
+2025,Kapverdy,Budovy,0.0948,0.18,FALSE
+2025,Kapverdy,Zemědělství,0.1127,0.21,FALSE
+2025,Kapverdy,Odpady,0.0869,0.16,FALSE
+2025,Libanon,Elektřina a teplo,0.1522,0.54,FALSE
+2025,Libanon,Průmysl,0.2668,0.94,FALSE
+2025,Libanon,Doprava,0.3244,1.15,FALSE
+2025,Libanon,Budovy,0.041,0.14,FALSE
+2025,Libanon,Zemědělství,0.0309,0.11,FALSE
+2025,Libanon,Odpady,0.1847,0.65,FALSE
+2025,Fidži,Elektřina a teplo,0.15,0.55,FALSE
+2025,Fidži,Průmysl,0.1833,0.68,FALSE
+2025,Fidži,Doprava,0.3228,1.19,FALSE
+2025,Fidži,Budovy,0.0872,0.32,FALSE
+2025,Fidži,Zemědělství,0.1357,0.5,FALSE
+2025,Fidži,Odpady,0.121,0.45,FALSE
+2025,Kambodža,Elektřina a teplo,0.15,0.49,FALSE
+2025,Kambodža,Průmysl,0.1447,0.47,FALSE
+2025,Kambodža,Doprava,0.1411,0.46,FALSE
+2025,Kambodža,Budovy,0.04,0.13,FALSE
+2025,Kambodža,Zemědělství,0.4757,1.54,FALSE
+2025,Kambodža,Odpady,0.0485,0.16,FALSE
+2025,Tonga,Elektřina a teplo,0.1484,0.46,FALSE
+2025,Tonga,Průmysl,0.0963,0.3,FALSE
+2025,Tonga,Doprava,0.3192,1,FALSE
+2025,Tonga,Budovy,0.0821,0.26,FALSE
+2025,Tonga,Zemědělství,0.2464,0.77,FALSE
+2025,Tonga,Odpady,0.1075,0.34,FALSE
+2025,Rumunsko,Elektřina a teplo,0.1478,0.75,FALSE
+2025,Rumunsko,Průmysl,0.2671,1.36,FALSE
+2025,Rumunsko,Doprava,0.2248,1.15,FALSE
+2025,Rumunsko,Budovy,0.1331,0.68,FALSE
+2025,Rumunsko,Zemědělství,0.1633,0.83,FALSE
+2025,Rumunsko,Odpady,0.064,0.33,FALSE
+2025,Slovinsko,Elektřina a teplo,0.1473,1.13,FALSE
+2025,Slovinsko,Průmysl,0.2503,1.92,FALSE
+2025,Slovinsko,Doprava,0.362,2.77,FALSE
+2025,Slovinsko,Budovy,0.0886,0.68,FALSE
+2025,Slovinsko,Zemědělství,0.1218,0.93,FALSE
+2025,Slovinsko,Odpady,0.0299,0.23,FALSE
+2025,Rakousko,Elektřina a teplo,0.1463,1.12,FALSE
+2025,Rakousko,Průmysl,0.3454,2.63,FALSE
+2025,Rakousko,Doprava,0.279,2.13,FALSE
+2025,Rakousko,Budovy,0.0983,0.75,FALSE
+2025,Rakousko,Zemědělství,0.1019,0.78,FALSE
+2025,Rakousko,Odpady,0.029,0.22,FALSE
+2025,Trinidad a Tobago,Elektřina a teplo,0.1456,3.53,FALSE
+2025,Trinidad a Tobago,Průmysl,0.6575,15.95,FALSE
+2025,Trinidad a Tobago,Doprava,0.0801,1.94,FALSE
+2025,Trinidad a Tobago,Budovy,0.0142,0.35,FALSE
+2025,Trinidad a Tobago,Zemědělství,0.0072,0.18,FALSE
+2025,Trinidad a Tobago,Odpady,0.0955,2.32,FALSE
+2025,Grónsko,Elektřina a teplo,0.145,1.74,FALSE
+2025,Grónsko,Průmysl,0.1441,1.73,FALSE
+2025,Grónsko,Doprava,0.1298,1.56,FALSE
+2025,Grónsko,Budovy,0.4836,5.8,FALSE
+2025,Grónsko,Zemědělství,0.0084,0.1,FALSE
+2025,Grónsko,Odpady,0.0891,1.07,FALSE
+2025,Senegal,Elektřina a teplo,0.1379,0.24,FALSE
+2025,Senegal,Průmysl,0.2016,0.36,FALSE
+2025,Senegal,Doprava,0.1769,0.31,FALSE
+2025,Senegal,Budovy,0.0341,0.06,FALSE
+2025,Senegal,Zemědělství,0.3863,0.68,FALSE
+2025,Senegal,Odpady,0.0631,0.11,FALSE
+2025,Pobřeží slonoviny,Elektřina a teplo,0.137,0.18,FALSE
+2025,Pobřeží slonoviny,Průmysl,0.29,0.37,FALSE
+2025,Pobřeží slonoviny,Doprava,0.2073,0.27,FALSE
+2025,Pobřeží slonoviny,Budovy,0.1129,0.15,FALSE
+2025,Pobřeží slonoviny,Zemědělství,0.1653,0.21,FALSE
+2025,Pobřeží slonoviny,Odpady,0.0875,0.11,FALSE
+2025,Omán,Elektřina a teplo,0.1362,3.47,FALSE
+2025,Omán,Průmysl,0.5385,13.72,FALSE
+2025,Omán,Doprava,0.1116,2.84,FALSE
+2025,Omán,Budovy,0.168,4.28,FALSE
+2025,Omán,Zemědělství,0.0136,0.35,FALSE
+2025,Omán,Odpady,0.0322,0.82,FALSE
+2025,Šalamounovy ostrovy,Elektřina a teplo,0.1352,0.09,FALSE
+2025,Šalamounovy ostrovy,Průmysl,0.1036,0.07,FALSE
+2025,Šalamounovy ostrovy,Doprava,0.2908,0.18,FALSE
+2025,Šalamounovy ostrovy,Budovy,0.0969,0.06,FALSE
+2025,Šalamounovy ostrovy,Zemědělství,0.1317,0.08,FALSE
+2025,Šalamounovy ostrovy,Odpady,0.2418,0.15,FALSE
+2025,Spojené království,Elektřina a teplo,0.1342,0.73,FALSE
+2025,Spojené království,Průmysl,0.1758,0.95,FALSE
+2025,Spojené království,Doprava,0.288,1.56,FALSE
+2025,Spojené království,Budovy,0.2127,1.15,FALSE
+2025,Spojené království,Zemědělství,0.1369,0.74,FALSE
+2025,Spojené království,Odpady,0.0524,0.28,FALSE
+2025,Peru,Elektřina a teplo,0.1319,0.4,FALSE
+2025,Peru,Průmysl,0.2238,0.68,FALSE
+2025,Peru,Doprava,0.2885,0.87,FALSE
+2025,Peru,Budovy,0.0611,0.18,FALSE
+2025,Peru,Zemědělství,0.2026,0.61,FALSE
+2025,Peru,Odpady,0.092,0.28,FALSE
+2025,Severní Korea,Elektřina a teplo,0.1298,0.45,FALSE
+2025,Severní Korea,Průmysl,0.5617,1.96,FALSE
+2025,Severní Korea,Doprava,0.0562,0.2,FALSE
+2025,Severní Korea,Budovy,0.1416,0.49,FALSE
+2025,Severní Korea,Zemědělství,0.0554,0.19,FALSE
+2025,Severní Korea,Odpady,0.0552,0.19,FALSE
+2025,Svatý Tomáš a Princův ostrov,Elektřina a teplo,0.1263,0.14,FALSE
+2025,Svatý Tomáš a Princův ostrov,Průmysl,0.2135,0.23,FALSE
+2025,Svatý Tomáš a Princův ostrov,Doprava,0.3575,0.38,FALSE
+2025,Svatý Tomáš a Princův ostrov,Budovy,0.1149,0.12,FALSE
+2025,Svatý Tomáš a Princův ostrov,Zemědělství,0.0673,0.07,FALSE
+2025,Svatý Tomáš a Princův ostrov,Odpady,0.1204,0.13,FALSE
+2025,Kyrgyzstán,Elektřina a teplo,0.1244,0.41,FALSE
+2025,Kyrgyzstán,Průmysl,0.125,0.42,FALSE
+2025,Kyrgyzstán,Doprava,0.0538,0.18,FALSE
+2025,Kyrgyzstán,Budovy,0.2661,0.89,FALSE
+2025,Kyrgyzstán,Zemědělství,0.3172,1.06,FALSE
+2025,Kyrgyzstán,Odpady,0.1135,0.38,FALSE
+2025,Irsko,Elektřina a teplo,0.1223,1.26,FALSE
+2025,Irsko,Průmysl,0.1243,1.28,FALSE
+2025,Irsko,Doprava,0.1987,2.05,FALSE
+2025,Irsko,Budovy,0.1317,1.36,FALSE
+2025,Irsko,Zemědělství,0.3997,4.13,FALSE
+2025,Irsko,Odpady,0.0233,0.24,FALSE
+2025,Španělsko,Elektřina a teplo,0.1176,0.7,FALSE
+2025,Španělsko,Průmysl,0.2557,1.52,FALSE
+2025,Španělsko,Doprava,0.3197,1.9,FALSE
+2025,Španělsko,Budovy,0.1076,0.64,FALSE
+2025,Španělsko,Zemědělství,0.1413,0.84,FALSE
+2025,Španělsko,Odpady,0.058,0.34,FALSE
+2025,Argentina,Elektřina a teplo,0.1161,0.9,FALSE
+2025,Argentina,Průmysl,0.199,1.54,FALSE
+2025,Argentina,Doprava,0.1341,1.04,FALSE
+2025,Argentina,Budovy,0.1117,0.86,FALSE
+2025,Argentina,Zemědělství,0.3851,2.97,FALSE
+2025,Argentina,Odpady,0.0541,0.42,FALSE
+2025,Maďarsko,Elektřina a teplo,0.1159,0.69,FALSE
+2025,Maďarsko,Průmysl,0.2683,1.61,FALSE
+2025,Maďarsko,Doprava,0.2379,1.43,FALSE
+2025,Maďarsko,Budovy,0.1746,1.05,FALSE
+2025,Maďarsko,Zemědělství,0.1189,0.71,FALSE
+2025,Maďarsko,Odpady,0.0844,0.51,FALSE
+2025,Belgie,Elektřina a teplo,0.1151,1.02,FALSE
+2025,Belgie,Průmysl,0.3601,3.19,FALSE
+2025,Belgie,Doprava,0.2276,2.01,FALSE
+2025,Belgie,Budovy,0.1908,1.69,FALSE
+2025,Belgie,Zemědělství,0.083,0.73,FALSE
+2025,Belgie,Odpady,0.0234,0.21,FALSE
+2025,Vanuatu,Elektřina a teplo,0.1124,0.21,FALSE
+2025,Vanuatu,Průmysl,0.0768,0.15,FALSE
+2025,Vanuatu,Doprava,0.2418,0.46,FALSE
+2025,Vanuatu,Budovy,0.0694,0.13,FALSE
+2025,Vanuatu,Zemědělství,0.3787,0.72,FALSE
+2025,Vanuatu,Odpady,0.1209,0.23,FALSE
+2025,Bhútán,Elektřina a teplo,0.1093,0.47,FALSE
+2025,Bhútán,Průmysl,0.4828,2.07,FALSE
+2025,Bhútán,Doprava,0.0913,0.39,FALSE
+2025,Bhútán,Budovy,0.1668,0.71,FALSE
+2025,Bhútán,Zemědělství,0.1264,0.54,FALSE
+2025,Bhútán,Odpady,0.0235,0.1,FALSE
+2025,Malawi,Elektřina a teplo,0.1072,0.1,FALSE
+2025,Malawi,Průmysl,0.2576,0.25,FALSE
+2025,Malawi,Doprava,0.0407,0.04,FALSE
+2025,Malawi,Budovy,0.0517,0.05,FALSE
+2025,Malawi,Zemědělství,0.4723,0.46,FALSE
+2025,Malawi,Odpady,0.0704,0.07,FALSE
+2025,Kanada,Elektřina a teplo,0.1065,1.95,FALSE
+2025,Kanada,Průmysl,0.4277,7.85,FALSE
+2025,Kanada,Doprava,0.2219,4.07,FALSE
+2025,Kanada,Budovy,0.1169,2.14,FALSE
+2025,Kanada,Zemědělství,0.092,1.69,FALSE
+2025,Kanada,Odpady,0.0351,0.64,FALSE
+2025,Pákistán,Elektřina a teplo,0.1062,0.22,FALSE
+2025,Pákistán,Průmysl,0.1785,0.37,FALSE
+2025,Pákistán,Doprava,0.0909,0.19,FALSE
+2025,Pákistán,Budovy,0.0582,0.12,FALSE
+2025,Pákistán,Zemědělství,0.5063,1.05,FALSE
+2025,Pákistán,Odpady,0.0599,0.12,FALSE
+2025,Lotyšsko,Elektřina a teplo,0.1042,0.61,FALSE
+2025,Lotyšsko,Průmysl,0.1567,0.92,FALSE
+2025,Lotyšsko,Doprava,0.2581,1.51,FALSE
+2025,Lotyšsko,Budovy,0.1406,0.82,FALSE
+2025,Lotyšsko,Zemědělství,0.2855,1.67,FALSE
+2025,Lotyšsko,Odpady,0.0549,0.32,FALSE
+2025,Arménie,Elektřina a teplo,0.1017,0.35,FALSE
+2025,Arménie,Průmysl,0.2538,0.88,FALSE
+2025,Arménie,Doprava,0.2317,0.81,FALSE
+2025,Arménie,Budovy,0.1678,0.58,FALSE
+2025,Arménie,Zemědělství,0.1449,0.5,FALSE
+2025,Arménie,Odpady,0.1001,0.35,FALSE
+2025,Zambie,Elektřina a teplo,0.1017,0.2,FALSE
+2025,Zambie,Průmysl,0.3626,0.71,FALSE
+2025,Zambie,Doprava,0.064,0.13,FALSE
+2025,Zambie,Budovy,0.0712,0.14,FALSE
+2025,Zambie,Zemědělství,0.3466,0.68,FALSE
+2025,Zambie,Odpady,0.054,0.11,FALSE
+2025,Salvador,Elektřina a teplo,0.1003,0.24,FALSE
+2025,Salvador,Průmysl,0.2357,0.57,FALSE
+2025,Salvador,Doprava,0.2961,0.72,FALSE
+2025,Salvador,Budovy,0.0517,0.13,FALSE
+2025,Salvador,Zemědělství,0.1633,0.4,FALSE
+2025,Salvador,Odpady,0.1528,0.37,FALSE
+2025,Dánsko,Elektřina a teplo,0.0996,0.57,FALSE
+2025,Dánsko,Průmysl,0.2004,1.15,FALSE
+2025,Dánsko,Doprava,0.2728,1.57,FALSE
+2025,Dánsko,Budovy,0.099,0.57,FALSE
+2025,Dánsko,Zemědělství,0.2935,1.68,FALSE
+2025,Dánsko,Odpady,0.0348,0.2,FALSE
+2025,Švédsko,Elektřina a teplo,0.0994,0.52,FALSE
+2025,Švédsko,Průmysl,0.3042,1.59,FALSE
+2025,Švédsko,Doprava,0.3149,1.65,FALSE
+2025,Švédsko,Budovy,0.0441,0.23,FALSE
+2025,Švédsko,Zemědělství,0.1398,0.73,FALSE
+2025,Švédsko,Odpady,0.0975,0.51,FALSE
+2025,Guatemala,Elektřina a teplo,0.0976,0.21,FALSE
+2025,Guatemala,Průmysl,0.1446,0.31,FALSE
+2025,Guatemala,Doprava,0.2907,0.62,FALSE
+2025,Guatemala,Budovy,0.1144,0.24,FALSE
+2025,Guatemala,Zemědělství,0.2818,0.6,FALSE
+2025,Guatemala,Odpady,0.0709,0.15,FALSE
+2025,Guyana,Elektřina a teplo,0.0971,1.22,FALSE
+2025,Guyana,Průmysl,0.5226,6.58,FALSE
+2025,Guyana,Doprava,0.1503,1.89,FALSE
+2025,Guyana,Budovy,0.0237,0.3,FALSE
+2025,Guyana,Zemědělství,0.1596,2.01,FALSE
+2025,Guyana,Odpady,0.0467,0.59,FALSE
+2025,Jemen,Elektřina a teplo,0.0954,0.09,FALSE
+2025,Jemen,Průmysl,0.3501,0.33,FALSE
+2025,Jemen,Doprava,0.1384,0.13,FALSE
+2025,Jemen,Budovy,0.0843,0.08,FALSE
+2025,Jemen,Zemědělství,0.2098,0.2,FALSE
+2025,Jemen,Odpady,0.1219,0.11,FALSE
+2025,Chorvatsko,Elektřina a teplo,0.0905,0.63,FALSE
+2025,Chorvatsko,Průmysl,0.2896,2.03,FALSE
+2025,Chorvatsko,Doprava,0.3197,2.24,FALSE
+2025,Chorvatsko,Budovy,0.1227,0.86,FALSE
+2025,Chorvatsko,Zemědělství,0.1027,0.72,FALSE
+2025,Chorvatsko,Odpady,0.0747,0.52,FALSE
+2025,Slovensko,Elektřina a teplo,0.088,0.61,FALSE
+2025,Slovensko,Průmysl,0.444,3.08,FALSE
+2025,Slovensko,Doprava,0.2048,1.42,FALSE
+2025,Slovensko,Budovy,0.1151,0.8,FALSE
+2025,Slovensko,Zemědělství,0.0703,0.49,FALSE
+2025,Slovensko,Odpady,0.0777,0.54,FALSE
+2025,Ekvádor,Elektřina a teplo,0.0869,0.33,FALSE
+2025,Ekvádor,Průmysl,0.2665,1.02,FALSE
+2025,Ekvádor,Doprava,0.326,1.25,FALSE
+2025,Ekvádor,Budovy,0.0845,0.32,FALSE
+2025,Ekvádor,Zemědělství,0.1677,0.64,FALSE
+2025,Ekvádor,Odpady,0.0685,0.26,FALSE
+2025,Komory,Elektřina a teplo,0.0862,0.09,FALSE
+2025,Komory,Průmysl,0.2497,0.25,FALSE
+2025,Komory,Doprava,0.2439,0.24,FALSE
+2025,Komory,Budovy,0.0967,0.1,FALSE
+2025,Komory,Zemědělství,0.116,0.12,FALSE
+2025,Komory,Odpady,0.2076,0.21,FALSE
+2025,Východní Timor,Elektřina a teplo,0.0854,0.11,FALSE
+2025,Východní Timor,Průmysl,0.074,0.09,FALSE
+2025,Východní Timor,Doprava,0.1836,0.23,FALSE
+2025,Východní Timor,Budovy,0.05,0.06,FALSE
+2025,Východní Timor,Zemědělství,0.5375,0.68,FALSE
+2025,Východní Timor,Odpady,0.0695,0.09,FALSE
+2025,Kolumbie,Elektřina a teplo,0.0836,0.32,FALSE
+2025,Kolumbie,Průmysl,0.2263,0.87,FALSE
+2025,Kolumbie,Doprava,0.1855,0.72,FALSE
+2025,Kolumbie,Budovy,0.0505,0.19,FALSE
+2025,Kolumbie,Zemědělství,0.3716,1.43,FALSE
+2025,Kolumbie,Odpady,0.0826,0.32,FALSE
+2025,Rovníková Guinea,Elektřina a teplo,0.0834,0.33,FALSE
+2025,Rovníková Guinea,Průmysl,0.7826,3.05,FALSE
+2025,Rovníková Guinea,Doprava,0.0679,0.26,FALSE
+2025,Rovníková Guinea,Budovy,0.0204,0.08,FALSE
+2025,Rovníková Guinea,Zemědělství,0.0034,0.01,FALSE
+2025,Rovníková Guinea,Odpady,0.0422,0.16,FALSE
+2025,Kongo,Elektřina a teplo,0.0801,0.3,FALSE
+2025,Kongo,Průmysl,0.7468,2.81,FALSE
+2025,Kongo,Doprava,0.069,0.26,FALSE
+2025,Kongo,Budovy,0.0291,0.11,FALSE
+2025,Kongo,Zemědělství,0.0396,0.15,FALSE
+2025,Kongo,Odpady,0.0354,0.13,FALSE
+2025,Portugalsko,Elektřina a teplo,0.0775,0.36,FALSE
+2025,Portugalsko,Průmysl,0.2805,1.31,FALSE
+2025,Portugalsko,Doprava,0.3308,1.54,FALSE
+2025,Portugalsko,Budovy,0.0799,0.37,FALSE
+2025,Portugalsko,Zemědělství,0.1267,0.59,FALSE
+2025,Portugalsko,Odpady,0.1046,0.49,FALSE
+2025,Afghánistán,Elektřina a teplo,0.0767,0.06,FALSE
+2025,Afghánistán,Průmysl,0.1616,0.12,FALSE
+2025,Afghánistán,Doprava,0.1313,0.1,FALSE
+2025,Afghánistán,Budovy,0.0399,0.03,FALSE
+2025,Afghánistán,Zemědělství,0.5003,0.36,FALSE
+2025,Afghánistán,Odpady,0.0902,0.07,FALSE
+2025,Gabon,Elektřina a teplo,0.0735,0.57,FALSE
+2025,Gabon,Průmysl,0.8532,6.57,FALSE
+2025,Gabon,Doprava,0.0105,0.08,FALSE
+2025,Gabon,Budovy,0.0328,0.25,FALSE
+2025,Gabon,Zemědělství,0.0119,0.09,FALSE
+2025,Gabon,Odpady,0.0181,0.14,FALSE
+2025,Tádžikistán,Elektřina a teplo,0.0717,0.16,FALSE
+2025,Tádžikistán,Průmysl,0.216,0.49,FALSE
+2025,Tádžikistán,Doprava,0.1259,0.28,FALSE
+2025,Tádžikistán,Budovy,0.1311,0.3,FALSE
+2025,Tádžikistán,Zemědělství,0.4185,0.94,FALSE
+2025,Tádžikistán,Odpady,0.0368,0.08,FALSE
+2025,Bolívie,Elektřina a teplo,0.0683,0.32,FALSE
+2025,Bolívie,Průmysl,0.124,0.58,FALSE
+2025,Bolívie,Doprava,0.232,1.09,FALSE
+2025,Bolívie,Budovy,0.0505,0.24,FALSE
+2025,Bolívie,Zemědělství,0.4839,2.28,FALSE
+2025,Bolívie,Odpady,0.0413,0.19,FALSE
+2025,Nikaragua,Elektřina a teplo,0.0672,0.19,FALSE
+2025,Nikaragua,Průmysl,0.1028,0.29,FALSE
+2025,Nikaragua,Doprava,0.119,0.33,FALSE
+2025,Nikaragua,Budovy,0.0683,0.19,FALSE
+2025,Nikaragua,Zemědělství,0.5874,1.65,FALSE
+2025,Nikaragua,Odpady,0.0553,0.16,FALSE
+2025,Kostarika,Elektřina a teplo,0.064,0.22,FALSE
+2025,Kostarika,Průmysl,0.15310000000000001,0.52,FALSE
+2025,Kostarika,Doprava,0.3901,1.33,FALSE
+2025,Kostarika,Budovy,0.042,0.14,FALSE
+2025,Kostarika,Zemědělství,0.2522,0.86,FALSE
+2025,Kostarika,Odpady,0.0986,0.34,FALSE
+2025,Švýcarsko,Elektřina a teplo,0.0639,0.3,FALSE
+2025,Švýcarsko,Průmysl,0.2163,1.01,FALSE
+2025,Švýcarsko,Doprava,0.3385,1.58,FALSE
+2025,Švýcarsko,Budovy,0.2269,1.06,FALSE
+2025,Švýcarsko,Zemědělství,0.1312,0.61,FALSE
+2025,Švýcarsko,Odpady,0.0232,0.11,FALSE
+2025,Francie,Elektřina a teplo,0.0613,0.33,FALSE
+2025,Francie,Průmysl,0.2203,1.2,FALSE
+2025,Francie,Doprava,0.3192,1.75,FALSE
+2025,Francie,Budovy,0.1619,0.89,FALSE
+2025,Francie,Zemědělství,0.1801,0.98,FALSE
+2025,Francie,Odpady,0.0572,0.31,FALSE
+2025,Eritrea,Elektřina a teplo,0.0603,0.11,FALSE
+2025,Eritrea,Průmysl,0.1027,0.18,FALSE
+2025,Eritrea,Doprava,0.0412,0.07,FALSE
+2025,Eritrea,Budovy,0.0462,0.08,FALSE
+2025,Eritrea,Zemědělství,0.6793,1.2,FALSE
+2025,Eritrea,Odpady,0.0704,0.12,FALSE
+2025,Gambie,Elektřina a teplo,0.0601,0.04,FALSE
+2025,Gambie,Průmysl,0.1651,0.11,FALSE
+2025,Gambie,Doprava,0.1697,0.12,FALSE
+2025,Gambie,Budovy,0.0826,0.06,FALSE
+2025,Gambie,Zemědělství,0.3621,0.25,FALSE
+2025,Gambie,Odpady,0.1603,0.11,FALSE
+2025,Gruzie,Elektřina a teplo,0.0587,0.29,FALSE
+2025,Gruzie,Průmysl,0.269,1.33,FALSE
+2025,Gruzie,Doprava,0.2575,1.28,FALSE
+2025,Gruzie,Budovy,0.1844,0.91,FALSE
+2025,Gruzie,Zemědělství,0.1298,0.64,FALSE
+2025,Gruzie,Odpady,0.1005,0.5,FALSE
+2025,Džibutsko,Elektřina a teplo,0.0577,0.12,FALSE
+2025,Džibutsko,Průmysl,0.2018,0.41,FALSE
+2025,Džibutsko,Doprava,0.1633,0.34,FALSE
+2025,Džibutsko,Budovy,0.0495,0.1,FALSE
+2025,Džibutsko,Zemědělství,0.2898,0.6,FALSE
+2025,Džibutsko,Odpady,0.2379,0.49,FALSE
+2025,Litva,Elektřina a teplo,0.0548,0.38,FALSE
+2025,Litva,Průmysl,0.2537,1.74,FALSE
+2025,Litva,Doprava,0.2675,1.84,FALSE
+2025,Litva,Budovy,0.0652,0.45,FALSE
+2025,Litva,Zemědělství,0.3024,2.08,FALSE
+2025,Litva,Odpady,0.0564,0.39,FALSE
+2025,Mauritánie,Elektřina a teplo,0.0548,0.18,FALSE
+2025,Mauritánie,Průmysl,0.1685,0.57,FALSE
+2025,Mauritánie,Doprava,0.1548,0.52,FALSE
+2025,Mauritánie,Budovy,0.0422,0.14,FALSE
+2025,Mauritánie,Zemědělství,0.5318,1.78,FALSE
+2025,Mauritánie,Odpady,0.048,0.16,FALSE
+2025,Rwanda,Elektřina a teplo,0.0543,0.04,FALSE
+2025,Rwanda,Průmysl,0.2054,0.14,FALSE
+2025,Rwanda,Doprava,0.0911,0.06,FALSE
+2025,Rwanda,Budovy,0.1284,0.08,FALSE
+2025,Rwanda,Zemědělství,0.2936,0.19,FALSE
+2025,Rwanda,Odpady,0.2271,0.15,FALSE
+2025,Nigérie,Elektřina a teplo,0.0531,0.08,FALSE
+2025,Nigérie,Průmysl,0.4075,0.63,FALSE
+2025,Nigérie,Doprava,0.1711,0.27,FALSE
+2025,Nigérie,Budovy,0.044,0.07,FALSE
+2025,Nigérie,Zemědělství,0.2262,0.35,FALSE
+2025,Nigérie,Odpady,0.0981,0.15,FALSE
+2025,Lesotho,Elektřina a teplo,0.0524,0.07,FALSE
+2025,Lesotho,Průmysl,0.159,0.22,FALSE
+2025,Lesotho,Doprava,0.1483,0.2,FALSE
+2025,Lesotho,Budovy,0.1347,0.18,FALSE
+2025,Lesotho,Zemědělství,0.4514,0.61,FALSE
+2025,Lesotho,Odpady,0.0542,0.07,FALSE
+2025,Madagaskar,Elektřina a teplo,0.0496,0.05,FALSE
+2025,Madagaskar,Průmysl,0.1602,0.16,FALSE
+2025,Madagaskar,Doprava,0.047,0.05,FALSE
+2025,Madagaskar,Budovy,0.0725,0.07,FALSE
+2025,Madagaskar,Zemědělství,0.5919,0.6,FALSE
+2025,Madagaskar,Odpady,0.0788,0.08,FALSE
+2025,Myanmar,Elektřina a teplo,0.0478,0.12,FALSE
+2025,Myanmar,Průmysl,0.0922,0.22,FALSE
+2025,Myanmar,Doprava,0.1173,0.29,FALSE
+2025,Myanmar,Budovy,0.0452,0.11,FALSE
+2025,Myanmar,Zemědělství,0.6441,1.56,FALSE
+2025,Myanmar,Odpady,0.0533,0.13,FALSE
+2025,Nový Zéland,Elektřina a teplo,0.0476,0.66,FALSE
+2025,Nový Zéland,Průmysl,0.12,1.66,FALSE
+2025,Nový Zéland,Doprava,0.2115,2.93,FALSE
+2025,Nový Zéland,Budovy,0.0399,0.55,FALSE
+2025,Nový Zéland,Zemědělství,0.5426,7.53,FALSE
+2025,Nový Zéland,Odpady,0.0384,0.53,FALSE
+2025,Angola,Elektřina a teplo,0.0454,0.08,FALSE
+2025,Angola,Průmysl,0.4495,0.81,FALSE
+2025,Angola,Doprava,0.1263,0.23,FALSE
+2025,Angola,Budovy,0.1398,0.25,FALSE
+2025,Angola,Zemědělství,0.1817,0.33,FALSE
+2025,Angola,Odpady,0.0574,0.1,FALSE
+2025,Brazílie,Elektřina a teplo,0.0452,0.28,FALSE
+2025,Brazílie,Průmysl,0.1745,1.07,FALSE
+2025,Brazílie,Doprava,0.1707,1.05,FALSE
+2025,Brazílie,Budovy,0.0378,0.23,FALSE
+2025,Brazílie,Zemědělství,0.4773,2.93,FALSE
+2025,Brazílie,Odpady,0.0944,0.58,FALSE
+2025,Sierra Leone,Elektřina a teplo,0.0424,0.04,FALSE
+2025,Sierra Leone,Průmysl,0.2376,0.23,FALSE
+2025,Sierra Leone,Doprava,0.1197,0.11,FALSE
+2025,Sierra Leone,Budovy,0.1163,0.11,FALSE
+2025,Sierra Leone,Zemědělství,0.3927,0.37,FALSE
+2025,Sierra Leone,Odpady,0.0914,0.09,FALSE
+2025,Haiti,Elektřina a teplo,0.0416,0.04,FALSE
+2025,Haiti,Průmysl,0.351,0.36,FALSE
+2025,Haiti,Doprava,0.0745,0.08,FALSE
+2025,Haiti,Budovy,0.0771,0.08,FALSE
+2025,Haiti,Zemědělství,0.3465,0.35,FALSE
+2025,Haiti,Odpady,0.1092,0.11,FALSE
+2025,Burkina Faso,Elektřina a teplo,0.0369,0.05,FALSE
+2025,Burkina Faso,Průmysl,0.1733,0.25,FALSE
+2025,Burkina Faso,Doprava,0.1041,0.15,FALSE
+2025,Burkina Faso,Budovy,0.0717,0.1,FALSE
+2025,Burkina Faso,Zemědělství,0.5831,0.83,FALSE
+2025,Burkina Faso,Odpady,0.031,0.04,FALSE
+2025,Mosambik,Elektřina a teplo,0.0356,0.04,FALSE
+2025,Mosambik,Průmysl,0.52,0.53,FALSE
+2025,Mosambik,Doprava,0.1196,0.12,FALSE
+2025,Mosambik,Budovy,0.0625,0.06,FALSE
+2025,Mosambik,Zemědělství,0.2024,0.21,FALSE
+2025,Mosambik,Odpady,0.06,0.06,FALSE
+2025,Guinea,Elektřina a teplo,0.0331,0.07,FALSE
+2025,Guinea,Průmysl,0.1295,0.26,FALSE
+2025,Guinea,Doprava,0.0935,0.19,FALSE
+2025,Guinea,Budovy,0.0652,0.13,FALSE
+2025,Guinea,Zemědělství,0.6056,1.21,FALSE
+2025,Guinea,Odpady,0.0731,0.15,FALSE
+2025,Libérie,Elektřina a teplo,0.0323,0.03,FALSE
+2025,Libérie,Průmysl,0.3177,0.26,FALSE
+2025,Libérie,Doprava,0.091,0.08,FALSE
+2025,Libérie,Budovy,0.2997,0.25,FALSE
+2025,Libérie,Zemědělství,0.1205,0.1,FALSE
+2025,Libérie,Odpady,0.139,0.11,FALSE
+2025,Kamerun,Elektřina a teplo,0.0321,0.04,FALSE
+2025,Kamerun,Průmysl,0.3705,0.49,FALSE
+2025,Kamerun,Doprava,0.0987,0.13,FALSE
+2025,Kamerun,Budovy,0.0843,0.11,FALSE
+2025,Kamerun,Zemědělství,0.2841,0.38,FALSE
+2025,Kamerun,Odpady,0.1304,0.17,FALSE
+2025,Tanzanie,Elektřina a teplo,0.032,0.05,FALSE
+2025,Tanzanie,Průmysl,0.1573,0.23,FALSE
+2025,Tanzanie,Doprava,0.0801,0.12,FALSE
+2025,Tanzanie,Budovy,0.0739,0.11,FALSE
+2025,Tanzanie,Zemědělství,0.6115,0.89,FALSE
+2025,Tanzanie,Odpady,0.0452,0.07,FALSE
+2025,Norsko,Elektřina a teplo,0.0319,0.3,FALSE
+2025,Norsko,Průmysl,0.5596,5.27,FALSE
+2025,Norsko,Doprava,0.2315,2.18,FALSE
+2025,Norsko,Budovy,0.0526,0.5,FALSE
+2025,Norsko,Zemědělství,0.0898,0.85,FALSE
+2025,Norsko,Odpady,0.0346,0.33,FALSE
+2025,Togo,Elektřina a teplo,0.0302,0.04,FALSE
+2025,Togo,Průmysl,0.3896,0.5,FALSE
+2025,Togo,Doprava,0.1331,0.17,FALSE
+2025,Togo,Budovy,0.0814,0.1,FALSE
+2025,Togo,Zemědělství,0.2779,0.35,FALSE
+2025,Togo,Odpady,0.0878,0.11,FALSE
+2025,Mali,Elektřina a teplo,0.0298,0.06,FALSE
+2025,Mali,Průmysl,0.061,0.12,FALSE
+2025,Mali,Doprava,0.0842,0.17,FALSE
+2025,Mali,Budovy,0.0278,0.06,FALSE
+2025,Mali,Zemědělství,0.7584,1.5,FALSE
+2025,Mali,Odpady,0.0387,0.08,FALSE
+2025,Venezuela,Elektřina a teplo,0.0286,0.18,FALSE
+2025,Venezuela,Průmysl,0.5584,3.49,FALSE
+2025,Venezuela,Doprava,0.0855,0.53,FALSE
+2025,Venezuela,Budovy,0.0151,0.09,FALSE
+2025,Venezuela,Zemědělství,0.2391,1.5,FALSE
+2025,Venezuela,Odpady,0.0733,0.46,FALSE
+2025,Benin,Elektřina a teplo,0.0263,0.04,FALSE
+2025,Benin,Průmysl,0.2461,0.34,FALSE
+2025,Benin,Doprava,0.3118,0.43,FALSE
+2025,Benin,Budovy,0.0515,0.07,FALSE
+2025,Benin,Zemědělství,0.2903,0.4,FALSE
+2025,Benin,Odpady,0.074,0.1,FALSE
+2025,Lucembursko,Elektřina a teplo,0.0229,0.24,FALSE
+2025,Lucembursko,Průmysl,0.1385,1.44,FALSE
+2025,Lucembursko,Doprava,0.5366,5.58,FALSE
+2025,Lucembursko,Budovy,0.1958,2.04,FALSE
+2025,Lucembursko,Zemědělství,0.0839,0.87,FALSE
+2025,Lucembursko,Odpady,0.0222,0.23,FALSE
+2025,Guinea-Bissau,Elektřina a teplo,0.0226,0.03,FALSE
+2025,Guinea-Bissau,Průmysl,0.0995,0.15,FALSE
+2025,Guinea-Bissau,Doprava,0.0636,0.1,FALSE
+2025,Guinea-Bissau,Budovy,0.1209,0.18,FALSE
+2025,Guinea-Bissau,Zemědělství,0.5981,0.9,FALSE
+2025,Guinea-Bissau,Odpady,0.0954,0.14,FALSE
+2025,Burundi,Elektřina a teplo,0.0222,0.01,FALSE
+2025,Burundi,Průmysl,0.1939,0.1,FALSE
+2025,Burundi,Doprava,0.0627,0.03,FALSE
+2025,Burundi,Budovy,0.1111,0.06,FALSE
+2025,Burundi,Zemědělství,0.5356,0.28,FALSE
+2025,Burundi,Odpady,0.0745,0.04,FALSE
+2025,Niger,Elektřina a teplo,0.0198,0.03,FALSE
+2025,Niger,Průmysl,0.0434,0.07,FALSE
+2025,Niger,Doprava,0.0516,0.09,FALSE
+2025,Niger,Budovy,0.0305,0.05,FALSE
+2025,Niger,Zemědělství,0.8263,1.42,FALSE
+2025,Niger,Odpady,0.0283,0.05,FALSE
+2025,Súdán a Jižní Súdán,Elektřina a teplo,0.0193,0.04,FALSE
+2025,Súdán a Jižní Súdán,Průmysl,0.0956,0.2,FALSE
+2025,Súdán a Jižní Súdán,Doprava,0.0782,0.16,FALSE
+2025,Súdán a Jižní Súdán,Budovy,0.0274,0.06,FALSE
+2025,Súdán a Jižní Súdán,Zemědělství,0.7102,1.46,FALSE
+2025,Súdán a Jižní Súdán,Odpady,0.0693,0.14,FALSE
+2025,Uruguay,Elektřina a teplo,0.0151,0.2,FALSE
+2025,Uruguay,Průmysl,0.0577,0.75,FALSE
+2025,Uruguay,Doprava,0.0982,1.27,FALSE
+2025,Uruguay,Budovy,0.0246,0.32,FALSE
+2025,Uruguay,Zemědělství,0.6844,8.88,FALSE
+2025,Uruguay,Odpady,0.12,1.56,FALSE
+2025,Eswatini,Elektřina a teplo,0.0108,0.03,FALSE
+2025,Eswatini,Průmysl,0.2321,0.64,FALSE
+2025,Eswatini,Doprava,0.1989,0.54,FALSE
+2025,Eswatini,Budovy,0.0809,0.22,FALSE
+2025,Eswatini,Zemědělství,0.4253,1.16,FALSE
+2025,Eswatini,Odpady,0.0519,0.14,FALSE
+2025,Keňa,Elektřina a teplo,0.0107,0.02,FALSE
+2025,Keňa,Průmysl,0.1753,0.33,FALSE
+2025,Keňa,Doprava,0.1033,0.2,FALSE
+2025,Keňa,Budovy,0.0563,0.11,FALSE
+2025,Keňa,Zemědělství,0.6156,1.17,FALSE
+2025,Keňa,Odpady,0.0388,0.07,FALSE
+2025,Somálsko,Elektřina a teplo,0.0095,0.02,FALSE
+2025,Somálsko,Průmysl,0.2036,0.36,FALSE
+2025,Somálsko,Doprava,0.0268,0.05,FALSE
+2025,Somálsko,Budovy,0.0733,0.13,FALSE
+2025,Somálsko,Zemědělství,0.6225,1.1,FALSE
+2025,Somálsko,Odpady,0.0643,0.11,FALSE
+2025,Středoafrická republika,Elektřina a teplo,0.0062,0.01,FALSE
+2025,Středoafrická republika,Průmysl,0.0985,0.24,FALSE
+2025,Středoafrická republika,Doprava,0.0176,0.04,FALSE
+2025,Středoafrická republika,Budovy,0.0235,0.06,FALSE
+2025,Středoafrická republika,Zemědělství,0.8151,1.96,FALSE
+2025,Středoafrická republika,Odpady,0.039,0.09,FALSE
+2025,Čad,Elektřina a teplo,0.0038,0.02,FALSE
+2025,Čad,Průmysl,0.0455,0.22,FALSE
+2025,Čad,Doprava,0.0108,0.05,FALSE
+2025,Čad,Budovy,0.0125,0.06,FALSE
+2025,Čad,Zemědělství,0.9148,4.45,FALSE
+2025,Čad,Odpady,0.0127,0.06,FALSE
+2025,Namibie,Elektřina a teplo,0.0038,0.02,FALSE
+2025,Namibie,Průmysl,0.1721,0.71,FALSE
+2025,Namibie,Doprava,0.1664,0.68,FALSE
+2025,Namibie,Budovy,0.0872,0.36,FALSE
+2025,Namibie,Zemědělství,0.5457,2.24,FALSE
+2025,Namibie,Odpady,0.0249,0.1,FALSE
+2025,Uganda,Elektřina a teplo,0.0029,0,FALSE
+2025,Uganda,Průmysl,0.2574,0.3,FALSE
+2025,Uganda,Doprava,0.073,0.08,FALSE
+2025,Uganda,Budovy,0.105,0.12,FALSE
+2025,Uganda,Zemědělství,0.489,0.56,FALSE
+2025,Uganda,Odpady,0.0728,0.08,FALSE
+2025,Island,Elektřina a teplo,0.0019,0.02,FALSE
+2025,Island,Průmysl,0.4561,4.72,FALSE
+2025,Island,Doprava,0.2276,2.36,FALSE
+2025,Island,Budovy,0.1505,1.56,FALSE
+2025,Island,Zemědělství,0.1215,1.26,FALSE
+2025,Island,Odpady,0.0424,0.44,FALSE
+2025,Demokratická republika Kongo,Elektřina a teplo,2e-4,0,FALSE
+2025,Demokratická republika Kongo,Průmysl,0.427,0.21,FALSE
+2025,Demokratická republika Kongo,Doprava,0.0609,0.03,FALSE
+2025,Demokratická republika Kongo,Budovy,0.1676,0.08,FALSE
+2025,Demokratická republika Kongo,Zemědělství,0.1537,0.08,FALSE
+2025,Demokratická republika Kongo,Odpady,0.1906,0.1,FALSE
+2025,Paraguay,Elektřina a teplo,1e-4,0,FALSE
+2025,Paraguay,Průmysl,0.0792,0.48,FALSE
+2025,Paraguay,Doprava,0.161,0.97,FALSE
+2025,Paraguay,Budovy,0.0131,0.08,FALSE
+2025,Paraguay,Zemědělství,0.7233,4.37,FALSE
+2025,Paraguay,Odpady,0.0233,0.14,FALSE
+2025,Albánie,Elektřina a teplo,0,0,FALSE
+2025,Albánie,Průmysl,0.3752,1.23,FALSE
+2025,Albánie,Doprava,0.1953,0.64,FALSE
+2025,Albánie,Budovy,0.0913,0.3,FALSE
+2025,Albánie,Zemědělství,0.2212,0.72,FALSE
+2025,Albánie,Odpady,0.117,0.38,FALSE
+2025,Etiopie,Elektřina a teplo,0,0,FALSE
+2025,Etiopie,Průmysl,0.1663,0.23,FALSE
+2025,Etiopie,Doprava,0.038,0.05,FALSE
+2025,Etiopie,Budovy,0.0918,0.13,FALSE
+2025,Etiopie,Zemědělství,0.6607,0.93,FALSE
+2025,Etiopie,Odpady,0.0432,0.06,FALSE
+2025,Faerské ostrovy,Elektřina a teplo,0,0,FALSE
+2025,Faerské ostrovy,Průmysl,0.007,0.01,FALSE
+2025,Faerské ostrovy,Doprava,0,0,FALSE
+2025,Faerské ostrovy,Budovy,0,0,FALSE
+2025,Faerské ostrovy,Zemědělství,0.7122,1.32,FALSE
+2025,Faerské ostrovy,Odpady,0.2808,0.52,FALSE
+2025,Nepál,Elektřina a teplo,0,0,FALSE
+2025,Nepál,Průmysl,0.1914,0.28,FALSE
+2025,Nepál,Doprava,0.0961,0.14,FALSE
+2025,Nepál,Budovy,0.1204,0.18,FALSE
+2025,Nepál,Zemědělství,0.4692,0.68,FALSE
+2025,Nepál,Odpady,0.1229,0.18,FALSE

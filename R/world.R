@@ -130,3 +130,36 @@ c(read_csv("R/zeme.csv", na = "", show_col_types = FALSE)$iso2, "QE-PPP", "WO-PP
   filter(percentile == "p0p100") |>
   write_csv("data/wid_gini.csv")
 unlink(wid_zip)
+
+# EDGAR (Společné výzkumné středisko Evropské komise, JRC): emise skleníkových plynů podle zemí a sektorů, od 1970, všechny
+# země (mil. t CO2e, GWP-100 podle AR5, bez LULUCF), součet přes plyny. Nové vydání vychází každý podzim, rok je v adrese
+edgar_rok <- 2026
+edgar_xlsx <- tempfile(fileext = ".xlsx")
+download.file(str_glue("https://edgar.jrc.ec.europa.eu/booklet/EDGAR_{edgar_rok}_GHG_booklet_{edgar_rok}.xlsx"), edgar_xlsx,
+              mode = "wb", quiet = TRUE)
+readxl::read_excel(edgar_xlsx, "GHG_by_sector_and_country") |>
+  rename(kod = `EDGAR Country Code`, zeme = Country, sektor = Sector, plyn = Substance) |>
+  filter(!is.na(sektor)) |> # bez řádků s celkovými součty
+  pivot_longer(matches("^\\d{4}$"), names_to = "rok", values_to = "hodnota", names_transform = as.integer) |>
+  summarise(hodnota = sum(hodnota, na.rm = TRUE), .by = c(kod, zeme, sektor, rok)) |>
+  write_csv("data/edgar_ghg.csv")
+unlink(edgar_xlsx)
+
+# Kumulativní emise CO2 z fosilních paliv a průmyslu (Global Carbon Budget, jak ho publikuje Our World in Data; mil. t) a počet
+# obyvatel ze stejného souboru (jen pro území, která Světová banka nemá, např. Tchaj-wan)
+read_csv("https://raw.githubusercontent.com/owid/co2-data/master/owid-co2-data.csv", guess_max = 1e5, show_col_types = FALSE) |>
+  filter(year >= 1990) |>
+  select(zeme = country, kod = iso_code, rok = year, kumulativni_co2 = cumulative_co2, obyvatele = population) |>
+  write_csv("data/owid_kumulativni_co2.csv")
+
+# Počet obyvatel, všechny země a souhrny (přepočet emisí na obyvatele)
+WDI(indicator = c(obyvatele = "SP.POP.TOTL"), start = 1990) |>
+  write_csv("data/wdi_obyvatele.csv")
+
+# Úroková sazba nových úvěrů na bydlení s počáteční fixací 1–5 let (ČNB, harmonizovaná statistika, přes ECB Data
+# Portal), měsíčně od 2006, % p. a. Celková sazba (všechny fixace) je v datech až od srpna 2017; fixace 1–5 let je
+# nejčastější a od roku 2017 se od celkové sazby liší o méně než 0,2 p. b.
+read_csv("https://data-api.ecb.europa.eu/service/data/MIR/M.CZ.B.A2C.I.R.A.2250.CZK.N?format=csvdata", show_col_types = FALSE) |>
+  transmute(mesic = TIME_PERIOD, sazba = OBS_VALUE) |>
+  filter(!is.na(sazba)) |>
+  write_csv("data/ecb_sazba_hypoteky.csv")

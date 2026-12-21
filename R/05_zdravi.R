@@ -42,7 +42,6 @@ write_chart(
         list(type = "y", field = "nadeje", label = "Naděje dožití", unit = "let")
     ),
     source = csu_source("Úmrtnostní tabulky za ČR", "OBY04BCRT02"),
-    options = list(y_zero = FALSE),
     data_note = "Vážený průměr mužů a žen podle poměru pohlaví při narození (1 028 chlapců na 1 000 dívek). ČSÚ publikuje údaje jen zvlášť za muže a ženy." # "Naděje dožití při narození: kolik let by v průměru prožil novorozenec, kdyby po celý jeho život platila úmrtnost daného roku. Muži a ženy dohromady (ČSÚ publikuje jen zvlášť; spojeno v poměru pohlaví při narození). Území dnešní ČR."
 )
 

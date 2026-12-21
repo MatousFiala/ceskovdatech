@@ -3,7 +3,7 @@
   "data": "nezamestnanost-cr.csv",
   "type": "line",
   "title": "Míra nezaměstnanosti",
-  "subtitle": "Obecná [míra nezaměstnanosti::Podíl lidí v pracovní síle, kteří si hledají práci, ale v danou chvíli žádnou nemají]",
+  "subtitle": "Obecná [míra nezaměstnanosti::Podíl lidí v pracovní síle, kteří si hledají práci, ale v danou chvíli žádnou nemají], míra [dlouhodobé nezaměstnanosti::Nezaměstnanost, která trvá 12 měsíců a déle]",
   "aes": [
     {
       "type": "x",
@@ -16,6 +16,11 @@
       "field": "nezamestnanost",
       "label": "Míra nezaměstnanosti",
       "format": "percent"
+    },
+    {
+      "type": "colour",
+      "field": "druh",
+      "label": "Nezaměstnanost"
     }
   ],
   "source": [
@@ -23,10 +28,16 @@
       "name": "ČSÚ",
       "dataset": "Zaměstnanost a nezaměstnanost (VŠPS)",
       "url": "https://data.csu.gov.cz/datastat/data/VYBER/ZAM01T2",
-      "retrieved": "2026-11-23"
+      "retrieved": "2026-12-21"
+    },
+    {
+      "name": "Eurostat",
+      "dataset": "Long-term unemployment by sex – annual data (une_ltu_a)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/une_ltu_a/default/table",
+      "retrieved": "2026-12-21"
     }
   ],
-  "data_note": "",
+  "data_note": "Dlouhodobá nezaměstnanost: nezaměstnaní 12 měsíců a déle jako podíl pracovní síly ve věku 15–74 let, data Eurostatu od roku 2009.",
   "options": {
     "table": [
       {
@@ -36,6 +47,6 @@
       }
     ]
   },
-  "last_updated": "2026-11-23",
-  "rows": 33
+  "last_updated": "2026-12-21",
+  "rows": 50
 }

@@ -33,9 +33,6 @@
     }
   ],
   "data_note": "Do roku 2000 data Eurostatu, poté ČSÚ.",
-  "options": {
-    "y_zero": false
-  },
-  "last_updated": "2026-11-23",
+  "last_updated": "2026-12-21",
   "rows": 31
 }

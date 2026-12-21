@@ -1,0 +1,70 @@
+{
+  "id": "emise-sektory-srovnani",
+  "data": "emise-sektory-srovnani.csv",
+  "type": "bar",
+  "title": "Skladba emisí ve srovnání s vybranými zeměmi",
+  "subtitle": "Emise skleníkových plynů podle sektoru v roce 2025",
+  "tabs": [
+    {
+      "id": "podil",
+      "label": "% emisí"
+    },
+    {
+      "id": "na_obyvatele",
+      "label": "Emise na obyvatele"
+    }
+  ],
+  "aes": [
+    {
+      "type": "x",
+      "field": "zeme",
+      "label": "Země"
+    },
+    {
+      "type": "y",
+      "field": "podil",
+      "label": "% emisí",
+      "format": "percent",
+      "tab": "podil"
+    },
+    {
+      "type": "y",
+      "field": "na_obyvatele",
+      "label": "Emise na obyvatele",
+      "unit": "t CO₂e na obyvatele",
+      "tab": "na_obyvatele",
+      "sort": "desc"
+    },
+    {
+      "type": "fill",
+      "field": "sektor",
+      "label": "Sektor"
+    },
+    {
+      "type": "highlight",
+      "field": "cesko"
+    }
+  ],
+  "source": [
+    {
+      "name": "Evropská komise (JRC)",
+      "dataset": "EDGAR – GHG emissions of all world countries",
+      "url": "https://edgar.jrc.ec.europa.eu/",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "name": "Světová banka",
+      "dataset": "Population, total (SP.POP.TOTL)",
+      "url": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "data_note": "Data EDGAR, sektory se mírně liší od české inventury: elektřina a teplo zahrnují i podnikové elektrárny a teplárny, budovy i paliva v zemědělství a doprava nezahrnuje mezinárodní lety (jen v součtu za svět, i s lodní dopravou). Bez využití půdy a lesů.",
+  "options": {
+    "horizontal": true,
+    "facet": true,
+    "select_default": ["Česko", "Německo", "Rakousko", "Slovensko", "Polsko", "Francie", "Spojené království", "Švédsko", "Dánsko", "Finsko", "Norsko", "USA", "Čína", "Indie", "EU", "Svět"]
+  },
+  "last_updated": "2026-12-21",
+  "rows": 1194
+}

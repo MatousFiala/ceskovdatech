@@ -10,7 +10,7 @@ updated: 2026-11-21
 
 Pro sledování situace na trhu práce rozdělujeme obyvatelstvo do několika skupin. Za **pracovní sílu** považujeme všechny, kteří jsou schopni a ochotni pracovat. Lidé v pracovní síle mohou být buď **zaměstnaní**, nebo **nezaměstnaní**. Nezaměstnaní nemají práci, ale aktivně si ji hledají. Existuje ale i další skupina lidí bez práce: lidé **mimo pracovní sílu**. Ti buď pracovat nemohou, nebo si zaměstnání aktivně nehledají: typicky se jedná o důchodce, studenty nebo děti.
 
-**Míra nezaměstnanosti** je tedy podíl nezaměstnaných na pracovní síle. Používá se jako jeden z ukazatelů „zdraví“ trhu práce: v dobách krize – např. po roce 2008 – či náhlé ekonomické transformace – např. v 90. letech – bývá výrazně vyšší.
+**Míra nezaměstnanosti** je tedy podíl nezaměstnaných na pracovní síle. Používá se jako jeden z ukazatelů „zdraví“ trhu práce: v dobách krize – např. po roce 2008 – či náhlé ekonomické transformace – např. v 90. letech – bývá výrazně vyšší. Určitá míra nezaměstnanosti je přirozená: např. kvůli změnám práce. Zvláště problematická je však **dlouhodobá nezaměstnanost**, která trvá 12 měsíců a déle.
 
 <figure data-chart="nezamestnanost-cr"></figure>
 

@@ -33,6 +33,7 @@ Needs the R packages `tidyverse`, `czso2`, `eurostat`, `WDI`, `statnipokladna` a
 | Produktivita práce, srovnání s EU (PPS) | `R/eurostat.R` | `eurostat_nama_10_lp_ulc.csv` |
 | Srovnání HDP na osobu (PPP) | `R/world.R` | `wdi_gdp_pc_ppp.csv`, `maddison_gdp_pc.csv` |
 | Míra (ne)zaměstnanosti, i podle krajů | `R/czso.R` | `czso_ZAM01.csv` |
+| Míra dlouhodobé nezaměstnanosti (od 2009) | `R/eurostat.R` | `eurostat_une_ltu_a.csv` (nezaměstnaní 12 měsíců a déle, % pracovní síly 15–74 let) |
 | Míra nezaměstnanosti podle věku | `R/czso.R`, `R/eurostat.R` | `czso_ZAM04.csv`, váhy pro sloučení skupin z `eurostat_lfsa_agan.csv` |
 | Počet obyvatel, přirozený přírůstek, migrace | `R/czso.R` | `czso_WOBYG.csv` |
 | Obyvatelstvo podle krajů a SO ORP | `R/czso.R` | `czso_OBY01B.csv` |
@@ -63,16 +64,23 @@ Needs the R packages `tidyverse`, `czso2`, `eurostat`, `WDI`, `statnipokladna` a
 | Příjmy, výdaje a schodek státního rozpočtu, kategorie příjmů a výdajů | `R/monitor.R` | `monitor_sr.csv` (Monitor státní pokladny, 2010+, jen kapitoly státního rozpočtu, součty podle seskupení položek a skupin paragrafů) |
 | Saldo státního rozpočtu (% HDP) | `R/monitor.R`, `R/eurostat.R` | `monitor_sr.csv`; nominální HDP z `eurostat_gov_10dd_edpt1_cz.csv` (`B1GQ`) |
 | Dluh vládního sektoru (Kč, % HDP), projekce, srovnání zemí | `R/eurostat.R`, `R/world.R` | `eurostat_gov_10dd_edpt1.csv`; projekce `imf_weo_cze.csv` (MMF WEO, SDMX API; i inflace `PCPIPCH` pro reálný dluh v letech projekce); země mimo EU a Norsko z `imf_datamapper.csv` (`GGXWDG_NGDP`) |
+| Obsluha státního dluhu (od 1993) | `R/mf.R`, `R/eurostat.R` | `mf_obsluha_dluhu.csv` (čisté výdaje na obsluhu státního dluhu, tabulky na stránce MF), HDP `eurostat_gov_10dd_edpt1_cz.csv` (od 1995) |
 | Výběr daní podle druhu, skladba daní ve srovnání zemí | `R/world.R` | `oecd_revenue_statistics.csv` (OECD Global Revenue Statistics, SDMX API; vybrané druhy daní, všechny členské země a průměr OECD) |
 | Skladba výdajů vládního sektoru ve srovnání zemí | `R/world.R` | `oecd_cofog.csv` (OECD National Accounts, Table 11: výdaje podle funkcí COFOG, oddíly a celkem), `oecd_hdp.csv` (nominální HDP); všechny členské země OECD (pro průměr OECD) a EU27 |
 | Zdanění práce podle výše mzdy, ve srovnání zemí a od roku 2000 | `R/world.R` | `oecd_taxing_wages.csv` (OECD Taxing Wages, rozklad daňového klínu, poslední rok: 50–250 % průměrné mzdy, svobodný bez dětí, všechny členské země a průměr OECD), `oecd_taxing_wages_cz.csv` (Česko od 2000, svobodný bez dětí, 67–167 % průměrné mzdy) |
 | Inflace před rokem 1997 (ceny roku 2020 u daní) | `R/world.R` | `wdi_inflace_cz.csv` (Světová banka, FP.CPI.TOTL.ZG); od 1997 `czso_CEN0101H.csv` |
 | Nájemné (ČR, SO ORP, kraje, vůči mzdám) | `R/mf.R`, `R/czso.R` | `mf_cenova_mapa_najemneho.csv` (cenová mapa nájemného MF, všechna čtvrtletní vydání od 02/2019; Kč/m² za obce, ve městech s ORP a v Praze za katastrální území), `mf_cenova_mapa_uzemi.csv` (názvy a kraje jednotek), `mf_cenova_mapa_vymery.csv` (medián výměry nájemních bytů podle kraje a velikosti); váhy: `czso_sldb2021_obyvatele_zsj_dil.csv` + `czso_cis_zsj_dil.csv` (obyvatelé katastrálních území ze Sčítání 2021), `czso_OBY01B01.csv` (obyvatelé obcí); `czso_cis_obec_orp.csv`; před rokem 2019 (graf ČR): `czso_cpi_najemne.csv` (index spotřebitelských cen „Nájemné z bytu“, CEN0101B + CEN0101A, 2015 = 100) |
 | Ceny bytů (ČR, okresy, kraje, vůči mzdám) | `R/czso.R` | `czso_CEN0402.csv` (kupní ceny ČÚZK, od 2019), `czso_CEN0403.csv` (index MF z daňových přiznání, 2005–2019, navázaný na rok 2019); byt 54 m² (typický 2+kk); mzdy `czso_ZAMG08.csv`, `czso_WREG0404.csv` |
+| Splátka hypotéky vůči mzdě | `R/world.R`, `R/czso.R` | `ecb_sazba_hypoteky.csv` (sazba nových úvěrů na bydlení s fixací 1–5 let, ČNB přes ECB Data Portal, od 2006) + ceny bytů a mzdy jako výše; úvěr 80 % ceny, 30 let, anuita |
 | Nájemné a ceny v evropských městech | `R/deloitte.R` | `deloitte_property_index.csv` (ručně opsané z PDF Deloitte Property Index 2026, údaje za 2025; všechna města s cenou, počtem mezd i nájemným), `cnb_kurz_eur.csv` (průměrný kurz CZK/EUR ČNB za rok údajů, přepočet nájemného na Kč) |
 | Dokončené byty (od 1948) | `R/czso.R` | do 1989 `czso_byty_dokoncene_1948.csv` (retrospektivní tabulka ČSÚ 1948–2012, Excel), od 1990 `czso_STA09A.csv`; obyvatelé `czso_WOBYG.csv` |
 | Dokončené byty za 10 let podle SO ORP | `R/czso.R` | `czso_STAV799.csv` (dokončené byty v obcích, od 2002), `czso_OBY01B01.csv`, `czso_cis_obec_orp.csv` |
 | Vlastnictví bytů (Sčítání 1980–2021), stáří bytů | `R/czso.R` | `czso_SLD054.csv`, `czso_sldb2021_obybyty_obdobi_druhdomu.csv` |
+| Emise skleníkových plynů podle sektorů a celkem (od 1990) | `R/eurostat.R` | `eurostat_env_air_gge.csv` (národní inventury, sektory CRF; celkem = bez LULUCF, s mezinárodními lety z českých letišť) |
+| Emise spotřeby (uhlíková stopa, od 2010) | `R/eurostat.R` | `eurostat_cli_gge_foot.csv` (model FIGARO); spotřeba = inventura + (stopa − emise výroby podle účtů emisí), aby byla srovnatelná s inventurou |
+| Emisní náročnost HDP | `R/eurostat.R`, `R/czso.R` | emise jako výše ÷ `czso_WNUC03C.csv` (reálné HDP) |
+| Emise na obyvatele a skladba emisí, srovnání zemí | `R/world.R` | `edgar_ghg.csv` (EDGAR, Evropská komise, Excel; od 1970), `owid_kumulativni_co2.csv` (kumulativní CO₂, Global Carbon Budget přes Our World in Data), `wdi_obyvatele.csv` |
+| Mapa emisí na obyvatele v Evropě | `R/eurostat.R`, `R/world.R`, `R/geo.R` | `eurostat_env_air_gge.csv` (EU, Norsko, Island, Švýcarsko, Turecko), ostatní země `edgar_ghg.csv`; `wdi_obyvatele.csv`; hranice `geo/evropa.geojson` (souřadnice upravené pro plochojevné zobrazení, viz `R/geo.R`) |
 
 Country comparisons hold every country the source has (the OECD charts: all members). The countries shown at first are set in the chart scripts by the vectors `vychozi_*`, passed as `options$select_default`; the reader adds others in the "Výběr" menu. Czech country names come from `R/zeme.csv` (ISO codes and names from Unicode CLDR, a few adjusted), read by `R/utils.R`.
 
