@@ -1,0 +1,132 @@
+{
+  "id": "emise-mapa",
+  "data": "emise-mapa.csv",
+  "type": "map",
+  "title": "Srovnání emisí v Evropě",
+  "subtitle": "Emise skleníkových plynů na obyvatele podle sektoru v roce 2024",
+  "tabs": [
+    {
+      "id": "celkem",
+      "label": "Celkem"
+    },
+    {
+      "id": "elektrina",
+      "label": "Elektřina a teplo"
+    },
+    {
+      "id": "prumysl",
+      "label": "Průmysl"
+    },
+    {
+      "id": "doprava",
+      "label": "Doprava"
+    },
+    {
+      "id": "budovy",
+      "label": "Budovy"
+    },
+    {
+      "id": "zemedelstvi",
+      "label": "Zemědělství"
+    },
+    {
+      "id": "odpady",
+      "label": "Odpady"
+    }
+  ],
+  "aes": [
+    {
+      "type": "geometry",
+      "field": "kod",
+      "labeller": "zeme",
+      "label": "Země"
+    },
+    {
+      "type": "fill",
+      "field": "celkem",
+      "label": "Celkem",
+      "unit": "t CO₂e na obyvatele",
+      "tab": "celkem"
+    },
+    {
+      "type": "fill",
+      "field": "elektrina",
+      "label": "Elektřina a teplo",
+      "unit": "t CO₂e na obyvatele",
+      "tab": "elektrina"
+    },
+    {
+      "type": "fill",
+      "field": "prumysl",
+      "label": "Průmysl",
+      "unit": "t CO₂e na obyvatele",
+      "tab": "prumysl"
+    },
+    {
+      "type": "fill",
+      "field": "doprava",
+      "label": "Doprava",
+      "unit": "t CO₂e na obyvatele",
+      "tab": "doprava",
+      "fill_domain": [0, 3]
+    },
+    {
+      "type": "fill",
+      "field": "budovy",
+      "label": "Budovy",
+      "unit": "t CO₂e na obyvatele",
+      "tab": "budovy"
+    },
+    {
+      "type": "fill",
+      "field": "zemedelstvi",
+      "label": "Zemědělství",
+      "unit": "t CO₂e na obyvatele",
+      "tab": "zemedelstvi"
+    },
+    {
+      "type": "fill",
+      "field": "odpady",
+      "label": "Odpady",
+      "unit": "t CO₂e na obyvatele",
+      "tab": "odpady"
+    },
+    {
+      "type": "highlight",
+      "field": "cesko"
+    }
+  ],
+  "source": [
+    {
+      "name": "Eurostat",
+      "dataset": "Greenhouse gas emissions by source sector (env_air_gge)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/env_air_gge/default/table",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "name": "Evropská komise (JRC)",
+      "dataset": "EDGAR – GHG emissions of all world countries",
+      "url": "https://edgar.jrc.ec.europa.eu/",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "name": "Světová banka",
+      "dataset": "Population, total (SP.POP.TOTL)",
+      "url": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "name": "Eurostat GISCO",
+      "dataset": "Hranice států (2024) © EuroGeographics",
+      "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units/countries",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "data_note": "Emise vzniklé na území země, bez využití půdy a lesů a bez mezinárodních letů a lodní dopravy. EU, Norsko, Island, Švýcarsko a Turecko: národní inventury (Eurostat), ostatní země odhady EDGAR. Srbsko, Černá Hora a Kosovo mají společný údaj.",
+  "options": {
+    "geo": "evropa.geojson",
+    "geo_key": "kod"
+  },
+  "last_updated": "2026-12-21",
+  "rows": 41
+}

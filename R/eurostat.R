@@ -57,3 +57,20 @@ get_eurostat("gov_10dd_edpt1", filters = list(geo = "CZ", sector = "S1", na_item
              time_format = "num", cache = FALSE) |>
   filter(!is.na(values)) |>
   write_csv("data/eurostat_gov_10dd_edpt1_cz.csv")
+
+# Emise skleníkových plynů (mil. t CO2e, GWP-100 podle AR5): národní inventury podle sektorů (CRF), od 1990, všechny země
+# (EU, Norsko, Island, Švýcarsko, Turecko)
+get_eurostat("env_air_gge", filters = list(airpol = "GHG", unit = "MIO_T"), time_format = "num", cache = FALSE) |>
+  filter(!is.na(values)) |>
+  write_csv("data/eurostat_env_air_gge.csv")
+# Uhlíková stopa spotřeby (AEMIS_CONS_FP, model FIGARO) a emise výroby podle stejné metodiky (AEMIS_PRD, účty emisí,
+# rezidenční princip), Česko (tis. t CO2e), od 2010
+get_eurostat("cli_gge_foot", filters = list(geo = "CZ", airpol = "GHG", unit = "THS_T"), time_format = "num", cache = FALSE) |>
+  filter(!is.na(values)) |>
+  write_csv("data/eurostat_cli_gge_foot.csv")
+
+# Míra dlouhodobé nezaměstnanosti (nezaměstnaní 12 měsíců a déle, % pracovní síly 15–74 let), Česko, roční
+get_eurostat("une_ltu_a", filters = list(geo = "CZ", indic_em = "LTU", age = "Y15-74", sex = "T", unit = "PC_ACT"),
+             time_format = "num", cache = FALSE) |>
+  filter(!is.na(values)) |>
+  write_csv("data/eurostat_une_ltu_a.csv")

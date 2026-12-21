@@ -4,6 +4,16 @@
   "type": "map",
   "title": "Počet obyvatel v krajích",
   "subtitle": "Počet obyvatel podle kraje k 31. 12. 2025",
+  "tabs": [
+    {
+      "id": "pocet",
+      "label": "Počet obyvatel"
+    },
+    {
+      "id": "podil",
+      "label": "% obyvatel"
+    }
+  ],
   "aes": [
     {
       "type": "geometry",
@@ -16,7 +26,16 @@
       "field": "obyvatele",
       "label": "Počet obyvatel",
       "unit": "tis.",
-      "scheme": "blues"
+      "scheme": "blues",
+      "tab": "pocet"
+    },
+    {
+      "type": "fill",
+      "field": "podil",
+      "label": "% obyvatel Česka",
+      "format": "percent",
+      "scheme": "blues",
+      "tab": "podil"
     }
   ],
   "source": [
@@ -30,10 +49,10 @@
       "name": "Eurostat GISCO",
       "dataset": "Hranice krajů (NUTS 2021) © EuroGeographics",
       "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
-      "retrieved": "2026-11-23"
+      "retrieved": "2026-12-21"
     }
   ],
   "data_note": "",
-  "last_updated": "2026-11-23",
+  "last_updated": "2026-12-21",
   "rows": 14
 }

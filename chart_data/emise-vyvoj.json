@@ -1,0 +1,55 @@
+{
+  "id": "emise-vyvoj",
+  "data": "emise-vyvoj.csv",
+  "type": "line",
+  "title": "Emise skleníkových plynů",
+  "subtitle": "Emise vzniklé na území Česka (výroba) a emise spojené se spotřebou českých obyvatel (spotřeba) přepočtené na [ekvivalent CO₂::Existuje množství skleníkových plynů, pro přehlednost se jejich emise přepočítávají na množství CO₂, které by mělo obdobný dopad]",
+  "aes": [
+    {
+      "type": "x",
+      "field": "year",
+      "label": "Rok",
+      "format": "year"
+    },
+    {
+      "type": "y",
+      "field": "mt",
+      "label": "Emise",
+      "unit": "Mt CO₂e"
+    },
+    {
+      "type": "colour",
+      "field": "ucet",
+      "label": "Emise podle",
+      "colours": {
+        "Výroba": "#2F6DB5",
+        "Spotřeba": "#eb6834"
+      }
+    }
+  ],
+  "source": [
+    {
+      "name": "Eurostat",
+      "dataset": "Greenhouse gas emissions by source sector (env_air_gge)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/env_air_gge/default/table",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "name": "Eurostat",
+      "dataset": "Greenhouse gas emission footprints (cli_gge_foot)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/cli_gge_foot/default/table",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "data_note": "",
+  "options": {
+    "annotations": [
+      {
+        "y": 88,
+        "label": "Celoevropský cíl: −55 % oproti roku 1990"
+      }
+    ]
+  },
+  "last_updated": "2026-12-21",
+  "rows": 50
+}

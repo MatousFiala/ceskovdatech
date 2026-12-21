@@ -71,7 +71,8 @@ oby01b <- read_csv("./data/czso_OBY01B.csv", guess_max = 1e5) |>
 
 obyvatele_kraje <- oby01b |>
     filter(str_detect(kod, "^CZ\\d{3}$"), year == max(year)) |>
-    transmute(year, kraj_kod = kod, kraj_nazev = nazev, obyvatele = obyvatele / 1e3)
+    transmute(year, kraj_kod = kod, kraj_nazev = nazev, obyvatele = obyvatele / 1e3) |>
+    mutate(podil = round(obyvatele / sum(obyvatele), 4))
 
 write_chart(
     df = obyvatele_kraje,
@@ -81,8 +82,10 @@ write_chart(
     subtitle = str_glue("Počet obyvatel podle kraje k 31. 12. {max(obyvatele_kraje$year)}"),
     aes = list(
         list(type = "geometry", field = "kraj_kod", label = "Kraj", labeller = "kraj_nazev"),
-        list(type = "fill", field = "obyvatele", label = "Počet obyvatel", unit = "tis.", scheme = "blues")
+        list(type = "fill", field = "obyvatele", label = "Počet obyvatel", unit = "tis.", scheme = "blues", tab = "pocet"),
+        list(type = "fill", field = "podil", label = "% obyvatel Česka", format = "percent", scheme = "blues", tab = "podil")
     ),
+    tabs = list(list(id = "pocet", label = "Počet obyvatel"), list(id = "podil", label = "% obyvatel")),
     source = oby01b_source,
     data_note = "" 
 )

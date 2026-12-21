@@ -1,0 +1,53 @@
+{
+  "id": "emise-hdp",
+  "data": "emise-hdp.csv",
+  "type": "line",
+  "title": "Emisní intenzita HDP",
+  "subtitle": "Emise vyprodukované na tvorbu 1 000 Kč reálného HDP",
+  "aes": [
+    {
+      "type": "x",
+      "field": "year",
+      "label": "Rok",
+      "format": "year"
+    },
+    {
+      "type": "y",
+      "field": "na_hdp",
+      "label": "Emise",
+      "unit": "kg CO₂e na 1 000 Kč HDP"
+    },
+    {
+      "type": "colour",
+      "field": "ucet",
+      "label": "Emise podle",
+      "colours": {
+        "Výroba": "#2F6DB5",
+        "Spotřeba": "#eb6834"
+      }
+    }
+  ],
+  "source": [
+    {
+      "name": "Eurostat",
+      "dataset": "Greenhouse gas emissions by source sector (env_air_gge)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/env_air_gge/default/table",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "name": "Eurostat",
+      "dataset": "Greenhouse gas emission footprints (cli_gge_foot)",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/cli_gge_foot/default/table",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "name": "ČSÚ",
+      "dataset": "Hrubý domácí produkt – mil. Kč, srovnatelné ceny roku 2020 (WNUC03C)",
+      "url": "https://data.csu.gov.cz/datastat/data/VYBER/WNUC03CT01?vSet=1&vSel=1",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "data_note": "",
+  "last_updated": "2026-12-21",
+  "rows": 50
+}

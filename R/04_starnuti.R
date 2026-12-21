@@ -87,7 +87,6 @@ write_chart(
         list(type = "linetype", field = "data", label = "Údaj")
     ),
     source = sources,
-    options = list(y_zero = FALSE),
     data_note = "Do roku 1999 data Eurostatu, poté ČSÚ. Budoucí údaje: střední varianta projekce ČSÚ z roku 2023." # "Medián věku: polovina obyvatel je mladší, polovina starší. Spočítán z počtu obyvatel podle jednotek věku k 31. 12. (do roku 1999 Eurostat, poté ČSÚ). Od roku 2026 střední varianta projekce ČSÚ z roku 2023."
 )
 
@@ -260,7 +259,6 @@ write_chart(
         list(type = "y", field = "vek", label = "Věk", unit = "let")
     ),
     source = list(eurostat_find_source, narozeni_source),
-    options = list(y_zero = FALSE),
     data_note = "Do roku 2000 data Eurostatu, poté ČSÚ." # "Průměrný věk matky při narození prvního živě narozeného dítěte. Do roku 2000 Eurostat (od roku 1995), poté ČSÚ."
 )
 

@@ -1,0 +1,70 @@
+{
+  "id": "emise-srovnani",
+  "data": "emise-srovnani.csv",
+  "type": "bar",
+  "title": "Srovnání emisí na obyvatele s vybranými zeměmi",
+  "subtitle": "Roční a [kumulativní::Jako odhad, kolik země přispěla k celkovému světovému objemu emisí] emise skleníkových plynů na obyvatele v roce 2025",
+  "tabs": [
+    {
+      "id": "soucasne",
+      "label": "Roční emise"
+    },
+    {
+      "id": "kumulativni",
+      "label": "Kumulativní emise CO₂"
+    }
+  ],
+  "aes": [
+    {
+      "type": "x",
+      "field": "zeme",
+      "label": "Země"
+    },
+    {
+      "type": "y",
+      "field": "soucasne",
+      "label": "Roční emise",
+      "unit": "t CO₂e na obyvatele",
+      "tab": "soucasne"
+    },
+    {
+      "type": "y",
+      "field": "kumulativni",
+      "label": "Kumulativní emise CO₂",
+      "unit": "t CO₂ na obyvatele",
+      "tab": "kumulativni"
+    },
+    {
+      "type": "highlight",
+      "field": "cesko"
+    }
+  ],
+  "source": [
+    {
+      "name": "Evropská komise (JRC)",
+      "dataset": "EDGAR – GHG emissions of all world countries",
+      "url": "https://edgar.jrc.ec.europa.eu/",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "name": "Global Carbon Project",
+      "dataset": "Global Carbon Budget (přes Our World in Data)",
+      "url": "https://globalcarbonbudget.org/",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "name": "Světová banka",
+      "dataset": "Population, total (SP.POP.TOTL)",
+      "url": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "data_note": "Emise vzniklé na území země (výroba), bez využití půdy a lesů. Roční emise: všechny skleníkové plyny v roce 2025. Kumulativní emise: jen CO₂ z fosilních paliv a průmyslu, součet od počátku dat (Česko od roku 1860) do roku 2025, dělený dnešním počtem obyvatel. Historické emise dnešních států jsou spíše odhad. Mezinárodní letecká a lodní doprava je jen v součtu za svět.",
+  "options": {
+    "horizontal": true,
+    "sort": "desc",
+    "select_default": ["Česko", "Německo", "Rakousko", "Slovensko", "Polsko", "Francie", "Spojené království", "Švédsko", "Dánsko", "Finsko", "Norsko", "USA", "Čína", "Indie", "EU", "Svět"]
+  },
+  "last_updated": "2026-12-21",
+  "rows": 214
+}

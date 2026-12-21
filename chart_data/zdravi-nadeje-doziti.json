@@ -27,9 +27,6 @@
     }
   ],
   "data_note": "Vážený průměr mužů a žen podle poměru pohlaví při narození (1 028 chlapců na 1 000 dívek). ČSÚ publikuje údaje jen zvlášť za muže a ženy.",
-  "options": {
-    "y_zero": false
-  },
-  "last_updated": "2026-11-23",
+  "last_updated": "2026-12-21",
   "rows": 106
 }

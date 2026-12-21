@@ -1,0 +1,69 @@
+{
+  "id": "bydleni-hypoteka-mzda",
+  "data": "bydleni-hypoteka-mzda.csv",
+  "type": "line",
+  "title": "Splátka hypotéky jako podíl mzdy",
+  "subtitle": "Měsíční splátka hypotéky (splatnost 30 let s 20 % vlastních prostředků, typické sazby s fixací na 1–5 let) na průměrný byt o velikosti 54 m² jako podíl mediánové hrubé mzdy",
+  "aes": [
+    {
+      "type": "x",
+      "field": "year",
+      "label": "Rok",
+      "format": "year"
+    },
+    {
+      "type": "y",
+      "field": "podil",
+      "label": "Podíl mediánové mzdy",
+      "format": "percent"
+    },
+    {
+      "type": "linetype",
+      "field": "zdroj",
+      "label": "Zdroj ceny"
+    }
+  ],
+  "source": [
+    {
+      "name": "ČSÚ",
+      "dataset": "Průměrné kupní ceny nemovitostí – zdroj dat ČÚZK (CEN0402T02)",
+      "url": "https://data.csu.gov.cz/datastat/data/VYBER/CEN0402T02",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "name": "ČSÚ",
+      "dataset": "Indexy cen nemovitostí – data MF ČR (do roku 2019) (CEN0403T01)",
+      "url": "https://data.csu.gov.cz/datastat/data/VYBER/CEN0403T01",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "name": "ČNB (přes ECB Data Portal)",
+      "dataset": "Úrokové sazby nových úvěrů domácnostem na bydlení, fixace 1–5 let (MIR.M.CZ.B.A2C.I.R.A.2250.CZK.N)",
+      "url": "https://data.ecb.europa.eu/data/datasets/MIR/MIR.M.CZ.B.A2C.I.R.A.2250.CZK.N",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "name": "ČSÚ",
+      "dataset": "Průměrné hrubé měsíční mzdy a mediány mezd (ZAMG08T1)",
+      "url": "https://data.csu.gov.cz/datastat/data/VYBER/ZAMG08T1",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "data_note": "Od roku 2019 průměrná kupní cena za m² ze všech kupních smluv na byty v katastru nemovitostí (ČÚZK), nové i starší byty. Do roku 2019 vývoj podle indexu cen bytů z daňových přiznání k dani z nabytí nemovitostí (MF ČR), navázaný na úroveň roku 2019. Hypotéka na 80 % ceny bytu (20 % z vlastních zdrojů), splatnost 30 let, průměrná roční sazba nových úvěrů na bydlení s fixací 1–5 let (ČNB). Mediánová hrubá mzda zaměstnanců.",
+  "options": {
+    "table": [
+      {
+        "field": "splatka",
+        "label": "Měsíční splátka",
+        "unit": "Kč"
+      },
+      {
+        "field": "sazba",
+        "label": "Úroková sazba",
+        "format": "percent"
+      }
+    ]
+  },
+  "last_updated": "2026-12-21",
+  "rows": 15
+}

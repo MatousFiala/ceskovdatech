@@ -34,6 +34,12 @@ Na krytí schodků veřejných rozpočtů si stát půjčuje nejčastěji vydáv
 
 <figure data-chart="rozpocet-dluh"></figure>
 
+I pokud se státní dluh aktivně nesplácí, je spojený s výdaji na úroky a s poplatky. Výdaje označujeme jako **obsluhu dluhu**, potenciálně mohou vytlačovat výdaje na produktivnější aktivity státu. Výdaje na dluh závisí jednak na výši dluhu, jednak ale i na úrokových sazbách. V minulé dekádě byly peníze nezvykle levné, státy si tedy mohly půjčovat s nízkými náklady; úrokové sazby se ale po pandemii koronaviru zvedly a dluh se tak zdražil.
+
+Reálné výdaje na obsluhu dluhu se v posledních letech rychle zvyšují: z 42 miliard Kč v roce 2022 na 71 miliard Kč v roce 2025. V poměru k HDP ale Česko nepřesáhlo maximum pokrizového roku 2013, kdy obsluha státního dluhu představovala 1,2 % českého HDP.
+
+<figure data-chart="rozpocet-obsluha-dluhu"></figure>
+
 I přes růst má Česko stále relativně malý dluh – ten ale na rozdíl od EU jako celku v posledních pěti letech rychle rostl. Mnoho zemí EU se nachází nad maastrichtskou hranicí 60 % HDP, některé dokonce přes 100 % HDP.
 
 <figure data-chart="rozpocet-dluh-srovnani"></figure>
